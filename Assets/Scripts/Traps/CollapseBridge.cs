@@ -14,7 +14,6 @@ public class CollapseBridge : MonoBehaviour
             return;
 
         playerInside = true;
-        TryActivate();
     }
 
     void OnTriggerStay2D(Collider2D other)
@@ -23,6 +22,10 @@ public class CollapseBridge : MonoBehaviour
             return;
 
         playerInside = true;
+    }
+
+    public void NotifyPlayerOnTile()
+    {
         TryActivate();
     }
 

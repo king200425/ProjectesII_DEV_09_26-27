@@ -19,11 +19,14 @@ public class CollapseTile : MonoBehaviour
     private bool triggered;
     private bool fallen;
     private float timer;
+    private CollapseBridge bridge;
 
     public bool IsReady => !triggered && !fallen;
 
     void Awake()
     {
+        bridge = GetComponentInParent<CollapseBridge>();
+
         if (visual == null)
             visual = GetComponentInChildren<SpriteRenderer>();
         if (solidCollider == null)
@@ -38,7 +41,41 @@ public class CollapseTile : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
-        TryTrigger(collision.collider);
+        TryCollision(collision);
+    }
+
+    void OnCollisionStay2D(Collision2D collision)
+    {
+        TryCollision(collision);
+    }
+
+    void TryCollision(Collision2D collision)
+    {
+        if (collision.collider.GetComponentInParent<PlayerHealth>() == null)
+            return;
+
+        // Only count contact at the top surface, not brushing the side of the bridge.
+        float topY = solidCollider != null
+            ? solidCollider.bounds.max.y
+            : transform.position.y + 0.3f;
+
+        bool fromAbove = false;
+        foreach (ContactPoint2D contact in collision.contacts)
+        {
+            if (contact.point.y >= topY - 0.15f)
+            {
+                fromAbove = true;
+                break;
+            }
+        }
+
+        if (!fromAbove)
+            return;
+
+        if (bridge != null)
+            bridge.NotifyPlayerOnTile();
+        else
+            TryTrigger(collision.collider);
     }
 
     void OnTriggerEnter2D(Collider2D other)
