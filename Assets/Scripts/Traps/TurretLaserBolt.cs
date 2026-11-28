@@ -22,7 +22,40 @@ public class TurretLaserBolt : MonoBehaviour
             return;
         }
 
-        transform.position += (Vector3)(direction.normalized * speed * TimeSlow.WorldScale * Time.deltaTime);
+        float step = speed * TimeSlow.WorldScale * Time.deltaTime;
+        Vector2 dir = direction.sqrMagnitude > 0.0001f
+            ? direction.normalized
+            : (Vector2)transform.right;
+
+        if (step <= 0f)
+            return;
+
+        // Swept ray prevents fast bolts from tunneling through thin walls.
+        RaycastHit2D[] hits = Physics2D.RaycastAll(transform.position, dir, step);
+        System.Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
+
+        foreach (RaycastHit2D hit in hits)
+        {
+            if (hit.collider == null || hit.collider.transform.IsChildOf(transform))
+                continue;
+
+            PlayerHealth health = hit.collider.GetComponentInParent<PlayerHealth>();
+            if (health != null)
+            {
+                health.TakeDamage();
+                Destroy(gameObject);
+                return;
+            }
+
+            // Ignore triggers unless they are actual physical blocking geometry.
+            if (hit.collider.isTrigger)
+                continue;
+
+            Destroy(gameObject);
+            return;
+        }
+
+        transform.position += (Vector3)(dir * step);
     }
 
     void OnTriggerEnter2D(Collider2D other)
