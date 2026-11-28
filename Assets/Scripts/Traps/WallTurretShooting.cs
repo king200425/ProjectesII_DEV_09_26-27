@@ -12,13 +12,18 @@ public class WallTurretShooting : MonoBehaviour
     [Header("Fire")]
     public GameObject boltPrefab;
     public float fireInterval = 0.55f;
+    public float minFireDistance = 3f;
 
     private float phase;
     private float nextShot;
+    private Transform player;
 
     void Start()
     {
         nextShot = 0.35f;
+        PlayerHealth health = FindFirstObjectByType<PlayerHealth>();
+        if (health != null)
+            player = health.transform;
     }
 
     void Update()
@@ -38,7 +43,10 @@ public class WallTurretShooting : MonoBehaviour
 
         if (nextShot <= 0f)
         {
-            Fire();
+            if (player == null || muzzle == null ||
+                Vector2.Distance(player.position, muzzle.position) >= minFireDistance)
+                Fire();
+
             nextShot = fireInterval;
         }
     }
