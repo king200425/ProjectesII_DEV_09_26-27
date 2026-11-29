@@ -20,6 +20,9 @@ public sealed class VerticalLaser : MonoBehaviour
     [SerializeField, Range(0f, 1f), Tooltip("Brightness of the lightning that wraps around the beam.")] private float lightningIntensity = 0.85f;
     [SerializeField, Range(0f, 1f), Tooltip("Controls how many sparks fly out of the emitter.")] private float sparkDensity = 0.8f;
 
+    [Header("Occlusion")]
+    [SerializeField] private bool ghostLaser;
+
     private static readonly int BeamColor = Shader.PropertyToID("_BeamColor");
     private static readonly int CoreColor = Shader.PropertyToID("_CoreColor");
     private static readonly int BeamLength = Shader.PropertyToID("_BeamLength");
@@ -66,7 +69,56 @@ public sealed class VerticalLaser : MonoBehaviour
         if (needsRefresh)
             ApplySettings();
 
+        ApplyOcclusion();
         ApplyTimeScale();
+    }
+
+    private void ApplyOcclusion()
+    {
+        if (beam == null || hitbox == null)
+            return;
+
+        float actualLength = length;
+        RaycastHit2D[] hits = Physics2D.RaycastAll(transform.position, Vector3.down, length);
+        System.Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
+
+        foreach (RaycastHit2D hit in hits)
+        {
+            if (hit.collider == null || hit.collider.transform.IsChildOf(transform))
+                continue;
+
+            LaserBlocker blocker = hit.collider.GetComponentInParent<LaserBlocker>();
+            bool blocks;
+
+            if (blocker != null)
+            {
+                blocks = blocker.kind == LaserBlocker.Kind.Door ||
+                         (ghostLaser && blocker.kind == LaserBlocker.Kind.Echo) ||
+                         (!ghostLaser && blocker.kind == LaserBlocker.Kind.Normal);
+            }
+            else
+            {
+                blocks = !ghostLaser &&
+                         hit.collider.gameObject.layer == LayerMask.NameToLayer("Ground");
+            }
+
+            if (blocks)
+            {
+                actualLength = Mathf.Max(0.05f, hit.distance);
+                break;
+            }
+        }
+
+        beam.SetPosition(1, Vector3.down * actualLength);
+        hitbox.offset = new Vector2(0f, -actualLength * 0.5f);
+        hitbox.size = new Vector2(width, actualLength);
+
+        if (properties != null)
+        {
+            beam.GetPropertyBlock(properties);
+            properties.SetFloat(BeamLength, actualLength);
+            beam.SetPropertyBlock(properties);
+        }
     }
 
     private void ApplyTimeScale()

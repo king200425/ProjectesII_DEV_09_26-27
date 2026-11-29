@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4840125429115694887}
   - component: {fileID: 147889987786511579}
+  - component: {fileID: 7200158230170631551}
   m_Layer: 0
   m_Name: ThreeButtonTimedDoor
   m_TagString: Untagged
@@ -56,6 +57,19 @@ MonoBehaviour:
   openOffset: {x: 0, y: 4, z: 0}
   moveSpeed: 5
   windowSeconds: 0.8
+--- !u!114 &7200158230170631551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 811195348935910160}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5283b4fc03fb4d4469477d3d90de0d84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LaserBlocker
+  kind: 2
 --- !u!1 &1202800931085038809
 GameObject:
   m_ObjectHideFlags: 0

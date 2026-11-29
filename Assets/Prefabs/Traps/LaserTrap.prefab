@@ -304,6 +304,7 @@ MonoBehaviour:
   hitColor: {r: 0.5943396, g: 0, b: 0, a: 1}
   flashDuration: 0.1
   explosionDuration: 0.5
+  ghostOnly: 0
 --- !u!70 &8943787852435910738
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -709,3 +710,4 @@ MonoBehaviour:
   pixelsPerUnit: 26
   lightningIntensity: 0.85
   sparkDensity: 0.8
+  ghostLaser: 0
