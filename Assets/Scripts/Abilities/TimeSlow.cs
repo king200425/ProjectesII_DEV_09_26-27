@@ -11,6 +11,8 @@ public class TimeSlow : MonoBehaviour
     public float rechargeDuration = 5f;
     [InspectorName("低能量提醒比例"), Range(0.01f, 0.9f)]
     public float lowEnergyThreshold = 0.25f;
+    [InspectorName("需要先解锁 Q")]
+    public bool requireQUnlock;
 
     public static float WorldScale { get; private set; } = 1f;
     public bool IsTimeSlowed { get; private set; }
@@ -20,6 +22,7 @@ public class TimeSlow : MonoBehaviour
     public const float ExhaustionRecoveryThreshold = 1f / 3f;
     public float ActiveRemaining => energy * Mathf.Max(0.1f, duration);
     public bool CanActivate => isActiveAndEnabled && Time.timeScale > 0f && energy > 0f && !IsRecoveringFromEmpty &&
+        (!requireQUnlock || SkillUnlockState.QUnlocked) &&
         (playerRecorder == null || (!playerRecorder.IsRecording && !playerRecorder.IsReplaying));
 
     private PlayerRecorder playerRecorder;
