@@ -166,6 +166,9 @@ public class Bullet : MonoBehaviour
 
     private bool TryImpact(Collider2D other, RaycastHit2D hit = default)
     {
+        if (other.GetComponentInParent<GhostReplayBody>() != null)
+            return false;
+
         // Hit laser emitter
         LaserEmitter emitter =
             other.GetComponentInParent<LaserEmitter>();
