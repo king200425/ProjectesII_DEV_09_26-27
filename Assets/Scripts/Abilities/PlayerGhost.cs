@@ -23,6 +23,7 @@ public class PlayerGhost : MonoBehaviour
     private bool isReplaying = false;
 
     private PlayerRecorder playerRecorder;
+    private GhostReplayBody replayBody;
 
     void Awake()
     {
@@ -99,6 +100,10 @@ public class PlayerGhost : MonoBehaviour
             playerRecorder.SetReplaying(true);
         }
 
+        replayBody = GetComponent<GhostReplayBody>();
+        if (replayBody == null) replayBody = gameObject.AddComponent<GhostReplayBody>();
+        replayBody.BeginReplay(frames, playerRecorder);
+
         StartCoroutine(Replay());
         return true;
     }
@@ -127,12 +132,7 @@ public class PlayerGhost : MonoBehaviour
 
             float t = Mathf.InverseLerp(a.time, b.time, elapsed);
 
-            // Replay movement
-            transform.position = Vector3.Lerp(
-                a.position,
-                b.position,
-                t
-            );
+            // The solid replay body samples this route in the physics step.
 
             // Replay facing direction
             if (ghostSprite != null)
@@ -178,7 +178,8 @@ public class PlayerGhost : MonoBehaviour
         // Restore final recorded frame
         RecordedFrame lastFrame = frames[frames.Count - 1];
 
-        transform.position = lastFrame.position;
+        if (replayBody != null) replayBody.FinishReplay(lastFrame.position);
+        else transform.position = lastFrame.position;
 
         if (ghostSprite != null)
             ghostSprite.flipX = lastFrame.facingLeft;
@@ -224,6 +225,13 @@ public class PlayerGhost : MonoBehaviour
         }
 
         Destroy(gameObject);
+    }
+
+    void OnDisable()
+    {
+        if (replayBody != null) replayBody.StopSolid();
+        if (isReplaying && playerRecorder != null) playerRecorder.SetReplaying(false);
+        isReplaying = false;
     }
 
     void FireRecordedShot(RecordedShot shot)

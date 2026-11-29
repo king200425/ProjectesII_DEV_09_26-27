@@ -166,6 +166,10 @@ public class Bullet : MonoBehaviour
 
     private bool TryImpact(Collider2D other, RaycastHit2D hit = default)
     {
+        // The replay body is support for the player, not a shootable target.
+        if (other.GetComponentInParent<GhostReplayBody>() != null)
+            return false;
+
         // Hit laser emitter
         LaserEmitter emitter =
             other.GetComponentInParent<LaserEmitter>();
@@ -230,6 +234,10 @@ public class Bullet : MonoBehaviour
             timeSwitch.Activate();
             return true;
         }
+
+        // Trigger volumes only consume shots when a shootable receiver above handled them.
+        if (other.isTrigger)
+            return false;
 
         // Level doors can block shots on layers other than Ground.
         if (other.gameObject.layer != groundLayer &&

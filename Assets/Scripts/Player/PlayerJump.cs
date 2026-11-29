@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 
 [DefaultExecutionOrder(-20)]
@@ -26,10 +26,12 @@ public class PlayerJump : MonoBehaviour
     private static readonly int WallSliding = Animator.StringToHash("isWallSliding");
     private static readonly int WallJumpTrigger = Animator.StringToHash("WallJumpTrigger");
     private readonly List<RaycastHit2D> wallHits = new(4);
+    private readonly List<Collider2D> groundHits = new(8);
     private ContactFilter2D wallFilter;
     private Rigidbody2D rb;
     private Collider2D bodyCollider;
     private Transform groundCheck;
+    private Collider2D groundSurface;
     private Animator animator;
 
     [HideInInspector] public bool onLadder;
@@ -50,6 +52,7 @@ public class PlayerJump : MonoBehaviour
     private float bufferedWallJumpTime;
     private int ignoredWallSide;
 
+    public bool DidJumpThisStep { get; private set; }
     public int WallSide { get; private set; }
     public int WallLaunchDirection => launchTimeRemaining > 0f ? -launchWallSide : 0;
     public bool OverridesHorizontalMovement => WallSide != 0 || launchWallSide != 0;
@@ -71,6 +74,7 @@ public class PlayerJump : MonoBehaviour
 
     private void OnDisable()
     {
+        DidJumpThisStep = false;
         WallSide = 0;
         if (animator != null)
             animator.SetBool(WallSliding, false);
@@ -107,6 +111,7 @@ public class PlayerJump : MonoBehaviour
 
     private void FixedUpdate()
     {
+        DidJumpThisStep = false;
         if (onLadder)
         {
             rb.gravityScale = 0f;
@@ -114,7 +119,11 @@ public class PlayerJump : MonoBehaviour
         }
 
         bool isGrounded = IsGrounded();
-        bool justLanded = isGrounded && !wasGrounded && !waitingForTakeoff && rb.linearVelocity.y <= 0f;
+        // Landing is relative to the floor, which may itself be travelling upward.
+        var echoFloor = groundSurface != null ? groundSurface.GetComponent<GhostReplayBody>() : null;
+        float floorVelocity = echoFloor != null ? echoFloor.CurrentVelocity.y
+            : groundSurface != null && groundSurface.attachedRigidbody != null ? groundSurface.attachedRigidbody.linearVelocity.y : 0f;
+        bool justLanded = isGrounded && !wasGrounded && !waitingForTakeoff && rb.linearVelocity.y <= floorVelocity + 0.001f;
         if (waitingForTakeoff && !isGrounded)
         {
             waitingForTakeoff = false;
@@ -193,7 +202,10 @@ public class PlayerJump : MonoBehaviour
                 ignoredWallSide = FindWallSide(horizontal);
 
             float force = jumpsRemaining < maxJumps ? jumpForce * secondJumpMultiplier : jumpForce;
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, force);
+            float echoLift = isGrounded && groundSurface != null && groundSurface.GetComponent<GhostReplayBody>() != null
+                ? Mathf.Max(0f, floorVelocity) : 0f;
+            DidJumpThisStep = true;
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, force + echoLift);
             jumpsRemaining--;
             waitingForTakeoff = isGrounded;
             PlayJump();
@@ -235,7 +247,27 @@ public class PlayerJump : MonoBehaviour
 
     private bool IsGrounded()
     {
-        return Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer) != null;
+        groundSurface = null;
+        if (groundCheck == null) return false;
+
+        // Ground queries must ignore detection volumes, even when they share the Ground layer.
+        var filter = new ContactFilter2D { useTriggers = false };
+        filter.SetLayerMask(groundLayer.value | (1 << GhostReplayBody.CollisionLayer));
+        groundHits.Clear();
+        Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, filter, groundHits);
+        foreach (var hit in groundHits)
+        {
+            if (hit == null || hit.attachedRigidbody == rb) continue;
+            var echo = hit.GetComponent<GhostReplayBody>();
+            if (echo != null)
+            {
+                if (!echo.CanSupport(bodyCollider, groundCheck.position)) continue;
+            }
+            else if ((groundLayer.value & (1 << hit.gameObject.layer)) == 0) continue;
+            groundSurface = hit;
+            return true;
+        }
+        return false;
     }
 
     private int FindWallSide(float horizontal)
@@ -294,6 +326,7 @@ public class PlayerJump : MonoBehaviour
 
     private void StartWallJump(int wallSide, bool isGrounded, float horizontal)
     {
+        DidJumpThisStep = true;
         rb.linearVelocity = new Vector2(-wallSide * wallJumpHorizontalForce,
                                         jumpForce * wallJumpVerticalMultiplier);
         WallSide = 0;
