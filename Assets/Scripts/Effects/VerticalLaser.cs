@@ -78,33 +78,43 @@ public sealed class VerticalLaser : MonoBehaviour
         if (beam == null || hitbox == null)
             return;
 
+        // LaserBeam is scaled on Y (1.65), so raycast in world units and
+        // convert the hit distance back to the local drawn length.
+        float worldScale = Mathf.Max(0.01f, Mathf.Abs(transform.lossyScale.y));
         float actualLength = length;
-        RaycastHit2D[] hits = Physics2D.RaycastAll(transform.position, Vector3.down, length);
+        RaycastHit2D[] hits = Physics2D.RaycastAll(
+            transform.position, Vector3.down, length * worldScale);
         System.Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
 
         foreach (RaycastHit2D hit in hits)
         {
-            if (hit.collider == null || hit.collider.transform.IsChildOf(transform))
+            if (hit.collider == null)
                 continue;
 
-            LaserBlocker blocker = hit.collider.GetComponentInParent<LaserBlocker>();
-            bool blocks;
+            if (hit.collider.transform == transform ||
+                hit.collider.transform.IsChildOf(transform))
+                continue;
 
-            if (blocker != null)
-            {
-                blocks = blocker.kind == LaserBlocker.Kind.Door ||
-                         (ghostLaser && blocker.kind == LaserBlocker.Kind.Echo) ||
-                         (!ghostLaser && blocker.kind == LaserBlocker.Kind.Normal);
-            }
-            else
-            {
-                blocks = !ghostLaser &&
-                         hit.collider.gameObject.layer == LayerMask.NameToLayer("Ground");
-            }
+            // Never let the trap's own emitter collider clip the beam.
+            if (hit.collider.GetComponentInParent<LaserEmitter>() != null)
+                continue;
+
+            if (hit.collider.GetComponentInParent<PlayerHealth>() != null)
+                continue;
+
+            // Only explicitly marked doors participate in occlusion.
+            // This avoids self/background/wall false positives.
+            LaserBlocker blocker = hit.collider.GetComponentInParent<LaserBlocker>();
+            if (blocker == null)
+                continue;
+
+            bool blocks = ghostLaser
+                ? blocker.kind == LaserBlocker.Kind.EchoDoor
+                : blocker.kind == LaserBlocker.Kind.Door;
 
             if (blocks)
             {
-                actualLength = Mathf.Max(0.05f, hit.distance);
+                actualLength = Mathf.Max(0.05f, hit.distance / worldScale);
                 break;
             }
         }
