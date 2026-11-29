@@ -16041,6 +16041,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3763891877696218370, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+      propertyPath: jumpForce
+      value: 14
+      objectReference: {fileID: 0}
     - target: {fileID: 4051411173906287094, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
       propertyPath: m_Name
       value: Player
@@ -16048,6 +16052,10 @@ PrefabInstance:
     - target: {fileID: 4051411173906287094, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
       propertyPath: m_TagString
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 6926957718750859553, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+      propertyPath: moveSpeed
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
       propertyPath: m_LocalScale.x
