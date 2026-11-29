@@ -108,7 +108,7 @@ public class Bullet : MonoBehaviour
         // Sweep fast shots in every level so a thin moving switch head cannot be skipped.
         if (hitCollider != null)
         {
-            var filter = new ContactFilter2D { useTriggers = false };
+            var filter = new ContactFilter2D { useTriggers = true };
             int count = hitCollider.Cast(direction, filter, solidHits, currentSpeed * Time.fixedDeltaTime);
             for (int i = 0; i < count; i++)
             {
@@ -199,6 +199,14 @@ public class Bullet : MonoBehaviour
             return true;
         }
 
+        TimedShootingSwitch timedSwitch = other.GetComponentInParent<TimedShootingSwitch>();
+        if (timedSwitch != null)
+        {
+            FinishImpact(other, hit);
+            timedSwitch.Hit();
+            return true;
+        }
+
         CountdownDoorButton countdownButton = other.GetComponentInParent<CountdownDoorButton>();
         if (countdownButton != null)
         {
@@ -230,6 +238,10 @@ public class Bullet : MonoBehaviour
             timeSwitch.Activate();
             return true;
         }
+
+        // Trigger volumes only consume shots when a shootable receiver above handled them.
+        if (other.isTrigger)
+            return false;
 
         // Level doors can block shots on layers other than Ground.
         if (other.gameObject.layer != groundLayer &&

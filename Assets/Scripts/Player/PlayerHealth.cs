@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class PlayerHealth : MonoBehaviour
 {
+    public static event System.Action<PlayerHealth> Respawned;
     private enum HealthState
     {
         Normal,
@@ -254,6 +255,7 @@ public class PlayerHealth : MonoBehaviour
 
         currentState = HealthState.Normal;
 
+        Respawned?.Invoke(this);
         UnityEngine.Debug.Log("Player respawned!");
     }
 }

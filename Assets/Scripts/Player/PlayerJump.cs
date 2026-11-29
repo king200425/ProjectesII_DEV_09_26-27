@@ -26,10 +26,12 @@ public class PlayerJump : MonoBehaviour
     private static readonly int WallSliding = Animator.StringToHash("isWallSliding");
     private static readonly int WallJumpTrigger = Animator.StringToHash("WallJumpTrigger");
     private readonly List<RaycastHit2D> wallHits = new(4);
+    private readonly List<Collider2D> groundHits = new(8);
     private ContactFilter2D wallFilter;
     private Rigidbody2D rb;
     private Collider2D bodyCollider;
     private Transform groundCheck;
+    private Collider2D groundSurface;
     private Animator animator;
 
     [HideInInspector] public bool onLadder;
@@ -114,7 +116,10 @@ public class PlayerJump : MonoBehaviour
         }
 
         bool isGrounded = IsGrounded();
-        bool justLanded = isGrounded && !wasGrounded && !waitingForTakeoff && rb.linearVelocity.y <= 0f;
+        // Landing is relative to the floor, which may itself be travelling upward.
+        float floorVelocity = groundSurface != null && groundSurface.attachedRigidbody != null
+            ? groundSurface.attachedRigidbody.linearVelocity.y : 0f;
+        bool justLanded = isGrounded && !wasGrounded && !waitingForTakeoff && rb.linearVelocity.y <= floorVelocity + 0.001f;
         if (waitingForTakeoff && !isGrounded)
         {
             waitingForTakeoff = false;
@@ -235,7 +240,21 @@ public class PlayerJump : MonoBehaviour
 
     private bool IsGrounded()
     {
-        return Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer) != null;
+        groundSurface = null;
+        if (groundCheck == null) return false;
+
+        // Ground queries must ignore detection volumes, even when they share the Ground layer.
+        var filter = new ContactFilter2D { useTriggers = false };
+        filter.SetLayerMask(groundLayer);
+        groundHits.Clear();
+        Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, filter, groundHits);
+        foreach (var hit in groundHits)
+        {
+            if (hit == null || hit.attachedRigidbody == rb) continue;
+            groundSurface = hit;
+            return true;
+        }
+        return false;
     }
 
     private int FindWallSide(float horizontal)

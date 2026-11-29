@@ -22,6 +22,7 @@ public class CollapseTile : MonoBehaviour
     private CollapseBridge bridge;
 
     public bool IsReady => !triggered && !fallen;
+    public bool HasFallen => fallen;
 
     void Awake()
     {
@@ -73,7 +74,7 @@ public class CollapseTile : MonoBehaviour
             return;
 
         if (bridge != null)
-            bridge.NotifyPlayerOnTile();
+            bridge.NotifyPlayerOnTile(this);
         else
             TryTrigger(collision.collider);
     }
@@ -121,7 +122,7 @@ public class CollapseTile : MonoBehaviour
         if (visual != null)
         {
             visual.color = Color.Lerp(startColor, new Color(0.8f, 0.25f, 0.15f, 1f), progress * 0.55f);
-            float shake = Mathf.Sin(Time.time * 45f) * shakeAmount * progress;
+            float shake = Mathf.Sin(timer * 45f) * shakeAmount * progress;
             visual.transform.localPosition = visualStart + new Vector3(shake, 0f, 0f);
         }
 
@@ -143,7 +144,7 @@ public class CollapseTile : MonoBehaviour
 
         while (t < 0.45f)
         {
-            t += Time.deltaTime;
+            t += Time.deltaTime * Mathf.Max(0.02f, TimeSlow.WorldScale);
             if (visual != null)
                 visual.transform.localPosition = Vector3.Lerp(start, end, t / 0.45f);
             yield return null;
@@ -154,15 +155,27 @@ public class CollapseTile : MonoBehaviour
 
         yield return new WaitForSeconds(respawnDelay);
 
+        RestoreVisualAndCollision();
+        fallen = false;
+    }
+
+    public void RestoreTile()
+    {
+        StopAllCoroutines();
+        triggered = false;
+        fallen = false;
+        timer = 0f;
+        RestoreVisualAndCollision();
+    }
+
+    void RestoreVisualAndCollision()
+    {
         if (visual != null)
         {
             visual.transform.localPosition = visualStart;
             visual.color = startColor;
             visual.enabled = true;
         }
-        if (solidCollider != null)
-            solidCollider.enabled = true;
-
-        fallen = false;
+        if (solidCollider != null) solidCollider.enabled = true;
     }
 }
