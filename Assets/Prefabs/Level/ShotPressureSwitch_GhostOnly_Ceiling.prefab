@@ -32,6 +32,10 @@ PrefabInstance:
       propertyPath: ghostOnly
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6401591401875928700, guid: c01be2b06a7fe7a41bb4b806bce3c5b5, type: 3}
+      propertyPath: acceptGhostBullets
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6480051458133986969, guid: c01be2b06a7fe7a41bb4b806bce3c5b5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
