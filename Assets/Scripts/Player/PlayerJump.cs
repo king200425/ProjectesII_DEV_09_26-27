@@ -121,14 +121,21 @@ public class PlayerJump : MonoBehaviour
         bool isGrounded = IsGrounded();
         // Landing is relative to the floor, which may itself be travelling upward.
         var echoFloor = groundSurface != null ? groundSurface.GetComponent<GhostReplayBody>() : null;
+        var movingFloor = groundSurface != null ? groundSurface.GetComponent<MovingPlatform>() : null;
         float floorVelocity = echoFloor != null ? echoFloor.CurrentVelocity.y
+            : movingFloor != null ? movingFloor.CurrentVelocity.y
             : groundSurface != null && groundSurface.attachedRigidbody != null ? groundSurface.attachedRigidbody.linearVelocity.y : 0f;
-        bool justLanded = isGrounded && !wasGrounded && !waitingForTakeoff && rb.linearVelocity.y <= floorVelocity + 0.001f;
-        if (waitingForTakeoff && !isGrounded)
+        bool restingOrDescending = rb.linearVelocity.y <= floorVelocity + 0.001f;
+        bool takeoffBlocked = waitingForTakeoff && isGrounded && restingOrDescending;
+        if (waitingForTakeoff && (!isGrounded || restingOrDescending))
         {
             waitingForTakeoff = false;
-            hasBeenAirborne = true;
+            if (!isGrounded) hasBeenAirborne = true;
         }
+
+        // A nearby floor detected during ascent is not yet a completed landing.
+        bool stableGrounded = isGrounded && !waitingForTakeoff && restingOrDescending;
+        bool justLanded = stableGrounded && (!wasGrounded || takeoffBlocked);
 
         if (justLanded)
         {
@@ -148,7 +155,7 @@ public class PlayerJump : MonoBehaviour
             }
             hasBeenAirborne = false;
         }
-        wasGrounded = isGrounded;
+        wasGrounded = stableGrounded;
         bufferedWallJumpTime = Mathf.Max(0f, bufferedWallJumpTime - Time.fixedDeltaTime);
         detachGraceRemaining = Mathf.Max(0f, detachGraceRemaining - Time.fixedDeltaTime);
 
@@ -241,7 +248,7 @@ public class PlayerJump : MonoBehaviour
         }
 
         animator.SetBool(WallSliding, WallSide != 0);
-        animator.SetBool("isGrounded", isGrounded && !waitingForTakeoff);
+        animator.SetBool("isGrounded", stableGrounded && !waitingForTakeoff);
         animator.SetFloat("verticalSpeed", rb.linearVelocity.y);
     }
 

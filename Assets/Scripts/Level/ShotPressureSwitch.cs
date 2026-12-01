@@ -18,6 +18,12 @@ public sealed class ShotPressureSwitch : MonoBehaviour
     [Tooltip("允许 E 技能分身回放发射的子弹。")]
     public bool acceptGhostBullets = true;
 
+    [Header("持续射击控制（关闭时使用原来的永久激活规则）")]
+    public bool holdWhileShooting;
+    [Min(0.01f), Tooltip("容许正常连发的子弹间隔；停火超过此短间隔立即释放。")]
+    public float holdReleaseSeconds = 0.15f;
+    public UnityEvent onDeactivated = new UnityEvent();
+
     [Header("柱子部件（已在预制体中配置）")]
     public SpriteRenderer baseRenderer;
     public SpriteRenderer shaftRenderer;
@@ -64,11 +70,33 @@ public sealed class ShotPressureSwitch : MonoBehaviour
         RefreshVisuals();
     }
 
+    void OnDisable()
+    {
+        if (holdWhileShooting) ResetSwitch();
+    }
+
     // Bullet owns impact/consumption. This component never independently counts collider callbacks.
     public bool ReceiveShot(bool ghostBullet = false)
     {
-        if (!isActiveAndEnabled || latched || (ghostBullet ? !acceptGhostBullets : ghostOnly)
+        if (!isActiveAndEnabled || (ghostBullet ? !acceptGhostBullets : ghostOnly)
             || Time.timeScale <= 0f) return false;
+        if (holdWhileShooting)
+        {
+            AcceptedShots++;
+            lastShotTime = Time.time;
+            progress = progressAtLastShot = visualProgress = 1f;
+            latched = false;
+            bool firstHit = !IsActive;
+            IsActive = true;
+            RefreshVisuals();
+            if (firstHit)
+            {
+                PlayFeedback();
+                onActivated.Invoke();
+            }
+            return true;
+        }
+        if (latched) return false;
         Recover(Time.time);
         AcceptedShots++;
         progress = Mathf.Min(1f, progress + 1f / Mathf.Max(1, hitsRequired));
@@ -84,6 +112,7 @@ public sealed class ShotPressureSwitch : MonoBehaviour
 
     public void ResetSwitch()
     {
+        bool release = holdWhileShooting && IsActive;
         latched = false;
         IsActive = false;
         AcceptedShots = 0;
@@ -92,8 +121,10 @@ public sealed class ShotPressureSwitch : MonoBehaviour
         visualProgress = 0f;
         lastShotTime = float.NegativeInfinity;
         fullyPressedTime = -1f;
+        lastShotTime = float.NegativeInfinity;
         renderedCapState = -1;
         RefreshVisuals();
+        if (release) onDeactivated.Invoke();
     }
 
     void Recover(float now)
@@ -110,6 +141,19 @@ public sealed class ShotPressureSwitch : MonoBehaviour
     void Update()
     {
         if (Time.timeScale <= 0f) return;
+        if (holdWhileShooting)
+        {
+            if (IsActive && Time.time - lastShotTime > Mathf.Max(0.01f, holdReleaseSeconds))
+            {
+                IsActive = false;
+                progress = progressAtLastShot = visualProgress = 0f;
+                RefreshVisuals();
+                onDeactivated.Invoke();
+                return;
+            }
+            RefreshVisuals();
+            return;
+        }
         Recover(Time.time);
         visualProgress = Mathf.MoveTowards(visualProgress, progress,
             Time.deltaTime / Mathf.Max(0.01f, pressTravelSeconds));
@@ -120,14 +164,19 @@ public sealed class ShotPressureSwitch : MonoBehaviour
             {
                 IsActive = true;
                 RefreshVisuals();
-                if (feedback != null) feedback.Play(flat2DParts && capRenderer != null
-                    ? capRenderer.bounds.center : completedRenderer != null
-                        ? completedRenderer.bounds.center : transform.position);
+                PlayFeedback();
                 onActivated.Invoke();
                 return;
             }
         }
         RefreshVisuals();
+    }
+
+    void PlayFeedback()
+    {
+        if (feedback != null) feedback.Play(flat2DParts && capRenderer != null
+            ? capRenderer.bounds.center : completedRenderer != null
+                ? completedRenderer.bounds.center : transform.position);
     }
 
     void RefreshVisuals()
@@ -188,6 +237,7 @@ public sealed class ShotPressureSwitch : MonoBehaviour
         hitsRequired = Mathf.Max(1, hitsRequired);
         returnSeconds = Mathf.Max(0.05f, returnSeconds);
         pressTravelSeconds = Mathf.Max(0.01f, pressTravelSeconds);
+        holdReleaseSeconds = Mathf.Max(0.01f, holdReleaseSeconds);
         shotGraceSeconds = Mathf.Clamp(shotGraceSeconds, 0f, returnSeconds * 0.8f);
     }
 }
