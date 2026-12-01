@@ -710,3 +710,4 @@ MonoBehaviour:
   pixelsPerUnit: 26
   lightningIntensity: 0.85
   sparkDensity: 0.8
+  ghostLaser: 1

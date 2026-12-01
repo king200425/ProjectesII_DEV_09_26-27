@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2163216480775446552}
+  - component: {fileID: 2444991435222928770}
   m_Layer: 0
   m_Name: VerticalDoorTrap
   m_TagString: Untagged
@@ -34,6 +35,19 @@ Transform:
   - {fileID: 8472743554745732159}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2444991435222928770
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 794880220225277808}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5283b4fc03fb4d4469477d3d90de0d84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LaserBlocker
+  kind: 2
 --- !u!1 &2309745102792212240
 GameObject:
   m_ObjectHideFlags: 0
@@ -251,6 +265,7 @@ MonoBehaviour:
   - {fileID: 4746453607276074667}
   openOffset: {x: 0, y: 5.2, z: 0}
   moveSpeed: 3.2
+  closeDelay: 0.35
 --- !u!1001 &6245135009561228609
 PrefabInstance:
   m_ObjectHideFlags: 0

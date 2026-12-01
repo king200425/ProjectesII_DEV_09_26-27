@@ -166,6 +166,7 @@ public class Bullet : MonoBehaviour
 
     private bool TryImpact(Collider2D other, RaycastHit2D hit = default)
     {
+        // The replay body is support for the player, not a shootable target.
         if (other.GetComponentInParent<GhostReplayBody>() != null)
             return false;
 

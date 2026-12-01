@@ -82,7 +82,7 @@ SpriteRenderer:
   m_SortingOrder: 8
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 2b65739f9bf8f92479c7e40da0f43e09, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -216,6 +216,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
   spawnPoint: {fileID: 5778100644905712212}
+  spriteRenderer: {fileID: 0}
+  offSprite: {fileID: 0}
+  onSprite: {fileID: 0}
   visual: {fileID: 7946129440786836865}
   inactiveSprite: {fileID: 21300000, guid: 2b65739f9bf8f92479c7e40da0f43e09, type: 3}
   activeSprite: {fileID: 21300000, guid: e3ecd0494b0e9eb49a8aff3abe6aaa9e, type: 3}

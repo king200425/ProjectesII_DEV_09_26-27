@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7677385898443841114}
+  - component: {fileID: 528699562917969151}
   m_Layer: 0
   m_Name: HorizontalDoorTrap
   m_TagString: Untagged
@@ -34,6 +35,19 @@ Transform:
   - {fileID: 1717963352364330622}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &528699562917969151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 877550238037826842}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5283b4fc03fb4d4469477d3d90de0d84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LaserBlocker
+  kind: 2
 --- !u!1 &3557910662517166814
 GameObject:
   m_ObjectHideFlags: 0
@@ -251,6 +265,7 @@ MonoBehaviour:
   - {fileID: 3150841071860901409}
   openOffset: {x: 0, y: -3.2, z: 0}
   moveSpeed: 3.2
+  closeDelay: 0.35
 --- !u!1001 &3812711590722639616
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -236,7 +236,8 @@ MonoBehaviour:
   returnSeconds: 1
   shotGraceSeconds: 0.18
   pressTravelSeconds: 0.5
-  acceptGhostBullets: 1
+  ghostOnly: 0
+  acceptGhostBullets: 0
   baseRenderer: {fileID: 4532495592239868141}
   shaftRenderer: {fileID: 4971273450036188210}
   capRenderer: {fileID: 292403889286510698}

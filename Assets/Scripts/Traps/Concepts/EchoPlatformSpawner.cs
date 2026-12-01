@@ -37,5 +37,10 @@ public class EchoPlatformSpawner : MonoBehaviour
 
         if (platform != null)
             platform.SetActive(false);
+
+        if (receiver != null)
+            receiver.ResetReceiver();
+
+        used = false;
     }
 }

@@ -147,6 +147,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7796184135139402411}
+  - component: {fileID: 1379081621063515010}
   m_Layer: 0
   m_Name: EchoPlatformTrap
   m_TagString: Untagged
@@ -172,6 +173,19 @@ Transform:
   - {fileID: 3378967534370991912}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1379081621063515010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8230165709612363570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5283b4fc03fb4d4469477d3d90de0d84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LaserBlocker
+  kind: 1
 --- !u!1 &8294441203394975034
 GameObject:
   m_ObjectHideFlags: 0
