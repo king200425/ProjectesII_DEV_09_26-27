@@ -192,6 +192,15 @@ public class Bullet : MonoBehaviour
         }
 
         // Hit enemy
+        BossBodyHitbox bossBody = other.GetComponent<BossBodyHitbox>();
+        if (bossBody != null)
+        {
+            if (!bossBody.CanReceiveHits) return false;
+            FinishImpact(other, hit);
+            bossBody.TakeDamage(damage);
+            return true;
+        }
+
         EnemyHealth enemy =
             other.GetComponentInParent<EnemyHealth>();
 

@@ -1,0 +1,1418 @@
+fileFormatVersion: 2
+guid: 23c6eda0b3816d34993f791c5c7bc90e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2251442583407829898
+    second: robot_queen_turnAngry_0
+  - first:
+      213: 8367428955627540593
+    second: robot_queen_turnAngry_1
+  - first:
+      213: -903001791280096239
+    second: robot_queen_turnAngry_2
+  - first:
+      213: -3710616811290280806
+    second: robot_queen_turnAngry_3
+  - first:
+      213: 6226034135834138211
+    second: robot_queen_turnAngry_4
+  - first:
+      213: 566105330611466151
+    second: robot_queen_turnAngry_5
+  - first:
+      213: -7015944835203866428
+    second: robot_queen_turnAngry_6
+  - first:
+      213: -1232390328417000493
+    second: robot_queen_turnAngry_7
+  - first:
+      213: -434088194410645373
+    second: robot_queen_turnAngry_8
+  - first:
+      213: -8343872285336577803
+    second: robot_queen_turnAngry_9
+  - first:
+      213: 4339766449810430101
+    second: robot_queen_turnAngry_10
+  - first:
+      213: 3316571809555787305
+    second: robot_queen_turnAngry_11
+  - first:
+      213: 2292870208915451345
+    second: robot_queen_turnAngry_12
+  - first:
+      213: 6501518500536667681
+    second: robot_queen_turnAngry_13
+  - first:
+      213: -3117647337910798322
+    second: robot_queen_turnAngry_14
+  - first:
+      213: 5233841899680211504
+    second: robot_queen_turnAngry_15
+  - first:
+      213: -496866920123300807
+    second: robot_queen_turnAngry_16
+  - first:
+      213: -8675591014082252967
+    second: robot_queen_turnAngry_17
+  - first:
+      213: 4561017185007572262
+    second: robot_queen_turnAngry_18
+  - first:
+      213: 4967795060695242771
+    second: robot_queen_turnAngry_19
+  - first:
+      213: -5068276798724182705
+    second: robot_queen_turnAngry_20
+  - first:
+      213: 779940279435635161
+    second: robot_queen_turnAngry_21
+  - first:
+      213: 6954334614351260313
+    second: robot_queen_turnAngry_22
+  - first:
+      213: -5767514121484998688
+    second: robot_queen_turnAngry_23
+  - first:
+      213: 2931577256588524117
+    second: robot_queen_turnAngry_24
+  - first:
+      213: -7705676413792313476
+    second: robot_queen_turnAngry_25
+  - first:
+      213: -4164494056340874664
+    second: robot_queen_turnAngry_26
+  - first:
+      213: 5371520116609694408
+    second: robot_queen_turnAngry_27
+  - first:
+      213: 3313979890171575027
+    second: robot_queen_turnAngry_28
+  - first:
+      213: -3574958583380136083
+    second: robot_queen_turnAngry_29
+  - first:
+      213: -6073768276631805075
+    second: robot_queen_turnAngry_30
+  - first:
+      213: -4157243802683664010
+    second: robot_queen_turnAngry_31
+  - first:
+      213: 4129928173416945618
+    second: robot_queen_turnAngry_32
+  - first:
+      213: -7861609285090649177
+    second: robot_queen_turnAngry_33
+  - first:
+      213: 3200805033776897717
+    second: robot_queen_turnAngry_34
+  - first:
+      213: 5295940300745455080
+    second: robot_queen_turnAngry_35
+  - first:
+      213: 803501347884819887
+    second: robot_queen_turnAngry_36
+  - first:
+      213: 1125636097800748847
+    second: robot_queen_turnAngry_37
+  - first:
+      213: 7052891628918095122
+    second: robot_queen_turnAngry_38
+  - first:
+      213: 4742145211899005991
+    second: robot_queen_turnAngry_39
+  - first:
+      213: 550546413816121498
+    second: robot_queen_turnAngry_40
+  - first:
+      213: 1931400957393910875
+    second: robot_queen_turnAngry_41
+  - first:
+      213: -8742710353578594286
+    second: robot_queen_turnAngry_42
+  - first:
+      213: -2825813610549476013
+    second: robot_queen_turnAngry_43
+  - first:
+      213: -3855550731520652766
+    second: robot_queen_turnAngry_44
+  - first:
+      213: 5240367387732128518
+    second: robot_queen_turnAngry_45
+  - first:
+      213: -7058730444045943965
+    second: robot_queen_turnAngry_46
+  - first:
+      213: 5390618701154910312
+    second: robot_queen_turnAngry_47
+  - first:
+      213: -7134678598720593194
+    second: robot_queen_turnAngry_48
+  - first:
+      213: 1525220733369344611
+    second: robot_queen_turnAngry_49
+  - first:
+      213: 6552115907002482976
+    second: robot_queen_turnAngry_50
+  - first:
+      213: -8106486556914253034
+    second: robot_queen_turnAngry_51
+  - first:
+      213: -6043357562886364952
+    second: robot_queen_turnAngry_52
+  - first:
+      213: 4112525611419792489
+    second: robot_queen_turnAngry_53
+  - first:
+      213: 2077902055353287382
+    second: robot_queen_turnAngry_54
+  - first:
+      213: 550778887512667519
+    second: robot_queen_turnAngry_55
+  - first:
+      213: -7085125987614298142
+    second: robot_queen_turnAngry_56
+  - first:
+      213: -4404867635711104504
+    second: robot_queen_turnAngry_57
+  - first:
+      213: 2165374597630564082
+    second: robot_queen_turnAngry_58
+  - first:
+      213: -8707043001198048234
+    second: robot_queen_turnAngry_59
+  - first:
+      213: -2196271297583215474
+    second: robot_queen_turnAngry_60
+  - first:
+      213: 7958995551844935766
+    second: robot_queen_turnAngry_61
+  - first:
+      213: 2476647784128831845
+    second: robot_queen_turnAngry_62
+  - first:
+      213: 6543313937996528772
+    second: robot_queen_turnAngry_63
+  - first:
+      213: -6584726859277297038
+    second: robot_queen_turnAngry_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 396
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cd9c726e441c0e0800000000000000
+      internalID: -2251442583407829898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 396
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1705f777d441f1470800000000000000
+      internalID: 8367428955627540593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_2
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 396
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c5537b7a4e773f0800000000000000
+      internalID: -903001791280096239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_3
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 396
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c33797bad318cc0800000000000000
+      internalID: -3710616811290280806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_4
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 396
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36699d14f01576650800000000000000
+      internalID: 6226034135834138211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_5
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 396
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af2d808cc53bd700800000000000000
+      internalID: 566105330611466151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_6
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 396
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0efed285b52ae90800000000000000
+      internalID: -7015944835203866428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_7
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 396
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3e31a968ba5eee0800000000000000
+      internalID: -1232390328417000493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 317
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38876fa461fc9f9f0800000000000000
+      internalID: -434088194410645373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 317
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8594d3d5c943c80800000000000000
+      internalID: -8343872285336577803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_10
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 317
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598db11d792f93c30800000000000000
+      internalID: 4339766449810430101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_11
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 317
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ea5a42d74d60e20800000000000000
+      internalID: 3316571809555787305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_12
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 317
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd2b7e8e49e1df10800000000000000
+      internalID: 2292870208915451345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_13
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 317
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e4e1531a80a3a50800000000000000
+      internalID: 6501518500536667681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_14
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 317
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0872e0a344ebb4d0800000000000000
+      internalID: -3117647337910798322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_15
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 317
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032aef84a7752a840800000000000000
+      internalID: 5233841899680211504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 238
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934886d2b26ca19f0800000000000000
+      internalID: -496866920123300807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_17
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 238
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f6e0d10fb1a9780800000000000000
+      internalID: -8675591014082252967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_18
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 238
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62514d6e6fcfb4f30800000000000000
+      internalID: 4561017185007572262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_19
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 238
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3181ea5894721f440800000000000000
+      internalID: 4967795060695242771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_20
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 238
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4de0bcba1dd9a9b0800000000000000
+      internalID: -5068276798724182705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_21
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 238
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9a7c54d87e2da00800000000000000
+      internalID: 779940279435635161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_22
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 238
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a2c917c72c28060800000000000000
+      internalID: 6954334614351260313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_23
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 238
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e766dfc67ca5ffa0800000000000000
+      internalID: -5767514121484998688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 159
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ab2929bfd0fa820800000000000000
+      internalID: 2931577256588524117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_25
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 159
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f9dc9c020ff0590800000000000000
+      internalID: -7705676413792313476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_26
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 159
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a939e58beb436c0800000000000000
+      internalID: -4164494056340874664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_27
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 159
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cab26626197b8a40800000000000000
+      internalID: 5371520116609694408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_28
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 159
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3faf672e62f9dfd20800000000000000
+      internalID: 3313979890171575027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_29
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 159
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fa4eefb12336ec0800000000000000
+      internalID: -3574958583380136083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_30
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 159
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63235fbee3a5bba0800000000000000
+      internalID: -6073768276631805075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_31
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 159
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679985899c08e46c0800000000000000
+      internalID: -4157243802683664010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7156cdac3705930800000000000000
+      internalID: 4129928173416945618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_33
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 80
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab524ff104f5e290800000000000000
+      internalID: -7861609285090649177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_34
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 80
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bedd89383b8b6c20800000000000000
+      internalID: 3200805033776897717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_35
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 80
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5bb99f4a5fe7940800000000000000
+      internalID: 5295940300745455080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_36
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 80
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5e831083c962b00800000000000000
+      internalID: 803501347884819887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_37
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 80
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f35cb21101f9f00800000000000000
+      internalID: 1125636097800748847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_38
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 80
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d3df49197e0e160800000000000000
+      internalID: 7052891628918095122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_39
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 80
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c4f8cf1fb7fc140800000000000000
+      internalID: 4742145211899005991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9800e3eb0fe3a700800000000000000
+      internalID: 550546413816121498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_41
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c305010f6bdca10800000000000000
+      internalID: 1931400957393910875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_42
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21071d81147aba680800000000000000
+      internalID: -8742710353578594286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_43
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3550cb53e71b8c8d0800000000000000
+      internalID: -2825813610549476013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_44
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ac63a89055e7ac0800000000000000
+      internalID: -3855550731520652766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_45
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603b05edf5689b840800000000000000
+      internalID: 5240367387732128518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_46
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 1
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36bf7655f0a5a0e90800000000000000
+      internalID: -7058730444045943965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_queen_turnAngry_47
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8608ae1e5235fca40800000000000000
+      internalID: 5390618701154910312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f74dc62d94699fd4192194c2ae41982d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":111.0,"y":79.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      robot_queen_turnAngry_0: -2251442583407829898
+      robot_queen_turnAngry_1: 8367428955627540593
+      robot_queen_turnAngry_10: 4339766449810430101
+      robot_queen_turnAngry_11: 3316571809555787305
+      robot_queen_turnAngry_12: 2292870208915451345
+      robot_queen_turnAngry_13: 6501518500536667681
+      robot_queen_turnAngry_14: -3117647337910798322
+      robot_queen_turnAngry_15: 5233841899680211504
+      robot_queen_turnAngry_16: -496866920123300807
+      robot_queen_turnAngry_17: -8675591014082252967
+      robot_queen_turnAngry_18: 4561017185007572262
+      robot_queen_turnAngry_19: 4967795060695242771
+      robot_queen_turnAngry_2: -903001791280096239
+      robot_queen_turnAngry_20: -5068276798724182705
+      robot_queen_turnAngry_21: 779940279435635161
+      robot_queen_turnAngry_22: 6954334614351260313
+      robot_queen_turnAngry_23: -5767514121484998688
+      robot_queen_turnAngry_24: 2931577256588524117
+      robot_queen_turnAngry_25: -7705676413792313476
+      robot_queen_turnAngry_26: -4164494056340874664
+      robot_queen_turnAngry_27: 5371520116609694408
+      robot_queen_turnAngry_28: 3313979890171575027
+      robot_queen_turnAngry_29: -3574958583380136083
+      robot_queen_turnAngry_3: -3710616811290280806
+      robot_queen_turnAngry_30: -6073768276631805075
+      robot_queen_turnAngry_31: -4157243802683664010
+      robot_queen_turnAngry_32: 4129928173416945618
+      robot_queen_turnAngry_33: -7861609285090649177
+      robot_queen_turnAngry_34: 3200805033776897717
+      robot_queen_turnAngry_35: 5295940300745455080
+      robot_queen_turnAngry_36: 803501347884819887
+      robot_queen_turnAngry_37: 1125636097800748847
+      robot_queen_turnAngry_38: 7052891628918095122
+      robot_queen_turnAngry_39: 4742145211899005991
+      robot_queen_turnAngry_4: 6226034135834138211
+      robot_queen_turnAngry_40: 550546413816121498
+      robot_queen_turnAngry_41: 1931400957393910875
+      robot_queen_turnAngry_42: -8742710353578594286
+      robot_queen_turnAngry_43: -2825813610549476013
+      robot_queen_turnAngry_44: -3855550731520652766
+      robot_queen_turnAngry_45: 5240367387732128518
+      robot_queen_turnAngry_46: -7058730444045943965
+      robot_queen_turnAngry_47: 5390618701154910312
+      robot_queen_turnAngry_5: 566105330611466151
+      robot_queen_turnAngry_6: -7015944835203866428
+      robot_queen_turnAngry_7: -1232390328417000493
+      robot_queen_turnAngry_8: -434088194410645373
+      robot_queen_turnAngry_9: -8343872285336577803
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
