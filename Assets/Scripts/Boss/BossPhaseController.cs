@@ -39,10 +39,12 @@ public sealed class BossPhaseController : MonoBehaviour
     public bool HasLanded { get; private set; }
     public bool IsInvulnerable => IsDead || IsTransitioning;
     public float HealthFraction => (float)CurrentHealth / Mathf.Max(1,maxHealth);
+    public event System.Action Damaged;
+    public bool IsDamageFlashOn => !IsDead && flash > 0 && Mathf.Repeat(damagePulseClock,.22f) < .075f;
     Vector3 leftRest, rightRest;
     Transform[] fourHands;
     Vector3[] fourHandRest;
-    float clock, flash;
+    float clock, flash, damagePulseClock;
     Color bodyColor;
     readonly RaycastHit2D[] deathFloorHits = new RaycastHit2D[16];
 
@@ -67,7 +69,9 @@ public sealed class BossPhaseController : MonoBehaviour
     {
         if (!isActiveAndEnabled || Time.timeScale <= 0 || IsInvulnerable || amount <= 0) return false;
         CurrentHealth = Mathf.Max(0,CurrentHealth-amount);
-        flash = .09f;
+        if (flash <= 0) damagePulseClock = 0;
+        flash = .36f;
+        Damaged?.Invoke();
         if (CurrentHealth == 0)
         {
             IsDead = true;
@@ -191,8 +195,9 @@ public sealed class BossPhaseController : MonoBehaviour
         clock += delta;
         if (bodyAnimator != null && !IsDead) bodyAnimator.speed = TimeSlow.WorldScale;
         if (IsDead) return;
-        flash = Mathf.Max(0,flash-delta);
-        if (bodyRenderer != null) bodyRenderer.color = flash > 0 ? new Color(1,.4f,.4f,bodyColor.a) : bodyColor;
+        if (flash > 0) damagePulseClock += Time.deltaTime;
+        flash = Mathf.Max(0,flash-Time.deltaTime);
+        if (bodyRenderer != null) bodyRenderer.color = IsDamageFlashOn ? new Color(1,.4f,.4f,bodyColor.a) : bodyColor;
         if (CurrentPhase == 2)
         {
             if (leftHand != null) leftHand.localPosition = leftRest + Vector3.up * (Mathf.Sin(clock*2.7f)*.018f);
