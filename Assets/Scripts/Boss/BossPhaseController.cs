@@ -18,7 +18,11 @@ public sealed class BossPhaseController : MonoBehaviour
     public Transform rightHand;
     public Transform fourHandsRoot;
     [Header("Phase transitions")]
-    [Min(.01f)] public float handsAppearSeconds = .5f;
+    [Min(.1f)] public float phaseTwoHurtSeconds = .25f;
+    [Min(0)] public float phaseTwoPauseSeconds = 1f;
+    [Min(.1f)] public float phaseTwoRoarSeconds = 1.05f;
+    [Min(.01f)] public float handsAppearSeconds = 2.1f;
+    [Min(0)] public float phaseTwoSettleSeconds = .45f;
     public AnimationClip fourHandTransform;
     [Header("Defeat fall")]
     public Sprite defeatedSprite;
@@ -37,9 +41,13 @@ public sealed class BossPhaseController : MonoBehaviour
     public bool IsTransitioning { get; private set; }
     public bool IsDead { get; private set; }
     public bool HasLanded { get; private set; }
+    public bool IsTransitionHoldingPose { get; private set; }
+    public float PhaseTwoRoarDelay => Mathf.Max(.1f,phaseTwoHurtSeconds)+Mathf.Max(0,phaseTwoPauseSeconds);
+    public float PhaseTwoHandsDelay => PhaseTwoRoarDelay+Mathf.Max(.1f,phaseTwoRoarSeconds);
     public bool IsInvulnerable => IsDead || IsTransitioning;
     public float HealthFraction => (float)CurrentHealth / Mathf.Max(1,maxHealth);
     public event System.Action Damaged;
+    public event System.Action<int,float> TransformationStarted;
     public bool IsDamageFlashOn => !IsDead && flash > 0 && Mathf.Repeat(damagePulseClock,.22f) < .075f;
     Vector3 leftRest, rightRest;
     Transform[] fourHands;
@@ -101,15 +109,20 @@ public sealed class BossPhaseController : MonoBehaviour
     {
         IsTransitioning = true;
         if (bodyCollider != null) bodyCollider.enabled = false;
-        flash = 0;
+        flash = phase == 2 ? .28f : 0;
+        damagePulseClock = 0;
         if (bodyRenderer != null) bodyRenderer.color = bodyColor;
         CurrentPhase = phase;
-        float duration = phase == 2 ? Mathf.Max(.01f,handsAppearSeconds)
+        float duration = phase == 2 ? PhaseTwoHandsDelay+Mathf.Max(.01f,handsAppearSeconds)+Mathf.Max(0,phaseTwoSettleSeconds)
             : fourHandTransform != null ? Mathf.Max(.01f,fourHandTransform.length) : .5f;
+        Transform visual = bodyRenderer != null ? bodyRenderer.transform : null;
+        Quaternion restRotation = visual != null ? visual.localRotation : Quaternion.identity;
+        Vector3 restScale = visual != null ? visual.localScale : Vector3.one;
+        bool handsStarted = false;
         if (phase == 2)
         {
-            if (handsRoot != null) { handsRoot.localScale = Vector3.zero; handsRoot.gameObject.SetActive(true); }
-            if (bodyAnimator != null) bodyAnimator.Play("Phase2",0,0);
+            if (handsRoot != null) { handsRoot.localScale = Vector3.zero; handsRoot.gameObject.SetActive(false); }
+            if (bodyAnimator != null) bodyAnimator.Play("Phase1",0,0);
         }
         else
         {
@@ -117,15 +130,47 @@ public sealed class BossPhaseController : MonoBehaviour
             if (fourHandsRoot != null) fourHandsRoot.gameObject.SetActive(false);
             if (bodyAnimator != null) bodyAnimator.Play("Transform",0,0);
         }
+        TransformationStarted?.Invoke(phase,duration);
         float elapsed = 0;
         while (elapsed < duration)
         {
             elapsed += Time.deltaTime * TimeSlow.WorldScale;
-            if (phase == 2 && handsRoot != null) handsRoot.localScale = Vector3.one * Mathf.SmoothStep(0,1,Mathf.Clamp01(elapsed/duration));
+            if (phase == 2)
+            {
+                float hurtDuration = Mathf.Max(.1f,phaseTwoHurtSeconds);
+                IsTransitionHoldingPose = elapsed >= hurtDuration && elapsed < PhaseTwoRoarDelay;
+                if (elapsed < PhaseTwoHandsDelay)
+                {
+                    float t = Mathf.Clamp01(elapsed/hurtDuration);
+                    float roar = Mathf.Clamp01((elapsed-PhaseTwoRoarDelay)/Mathf.Max(.1f,phaseTwoRoarSeconds));
+                    float flinch = Mathf.Sin(t*Mathf.PI*.5f)*(1-Mathf.SmoothStep(0,1,roar));
+                    float power = Mathf.Sin(roar*Mathf.PI);
+                    if (visual != null)
+                    {
+                        float facing = Mathf.Sign(restScale.x);
+                        visual.localRotation = restRotation*Quaternion.Euler(0,0,facing*9*flinch+Mathf.Sin(t*48)*1.2f*(1-t));
+                        visual.localScale = Vector3.Scale(restScale,new Vector3(1+.045f*flinch+.035f*power,1-.06f*flinch+.06f*power,1));
+                    }
+                }
+                else
+                {
+                    if (!handsStarted)
+                    {
+                        handsStarted = true;
+                        if (visual != null) { visual.localRotation = restRotation;visual.localScale = restScale; }
+                        if (handsRoot != null) handsRoot.gameObject.SetActive(true);
+                        if (bodyAnimator != null) bodyAnimator.Play("Phase2",0,0);
+                    }
+                    float t = Mathf.Clamp01((elapsed-PhaseTwoHandsDelay)/Mathf.Max(.01f,handsAppearSeconds));
+                    if (handsRoot != null) handsRoot.localScale = Vector3.one*Mathf.SmoothStep(0,1,t);
+                }
+            }
             yield return null;
         }
+        IsTransitionHoldingPose = false;
         if (phase == 2)
         {
+            if (visual != null) { visual.localRotation = restRotation;visual.localScale = restScale; }
             if (handsRoot != null) handsRoot.localScale = Vector3.one;
             onPhaseTwo.Invoke();
         }
@@ -193,7 +238,7 @@ public sealed class BossPhaseController : MonoBehaviour
     {
         float delta = Time.deltaTime * TimeSlow.WorldScale;
         clock += delta;
-        if (bodyAnimator != null && !IsDead) bodyAnimator.speed = TimeSlow.WorldScale;
+        if (bodyAnimator != null && !IsDead) bodyAnimator.speed = IsTransitionHoldingPose ? 0 : TimeSlow.WorldScale;
         if (IsDead) return;
         if (flash > 0) damagePulseClock += Time.deltaTime;
         flash = Mathf.Max(0,flash-Time.deltaTime);

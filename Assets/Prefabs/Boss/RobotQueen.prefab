@@ -546,6 +546,37 @@ Transform:
   - {fileID: 4216296775955154495}
   m_Father: {fileID: 4634621014645284884}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4324416276589013147
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6916961128590899768}
+  m_Layer: 0
+  m_Name: EyeOrigin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6916961128590899768
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4324416276589013147}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.05, y: 0.2, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4634621014645284884}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4469867673823506613
 GameObject:
   m_ObjectHideFlags: 0
@@ -672,6 +703,7 @@ Transform:
   - {fileID: 3098659961266196804}
   - {fileID: 219073726341143497}
   - {fileID: 7170790386437438548}
+  - {fileID: 6916961128590899768}
   m_Father: {fileID: 7891869491678156325}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &9050126306280767411
@@ -947,6 +979,9 @@ GameObject:
   m_Component:
   - component: {fileID: 7891869491678156325}
   - component: {fileID: 8586817790123817613}
+  - component: {fileID: 3385942398715532026}
+  - component: {fileID: 2496254288003491626}
+  - component: {fileID: 6509507411822796127}
   m_Layer: 0
   m_Name: RobotQueen
   m_TagString: Untagged
@@ -993,7 +1028,11 @@ MonoBehaviour:
   leftHand: {fileID: 4307103658093634745}
   rightHand: {fileID: 1152462698226428449}
   fourHandsRoot: {fileID: 7170790386437438548}
-  handsAppearSeconds: 0.5
+  phaseTwoHurtSeconds: 0.25
+  phaseTwoPauseSeconds: 1
+  phaseTwoRoarSeconds: 1.05
+  handsAppearSeconds: 2.1
+  phaseTwoSettleSeconds: 0.4
   fourHandTransform: {fileID: 7400000, guid: 5743414890d7cd44fb4e440dd791ee86, type: 2}
   defeatedSprite: {fileID: -7655828948611424036, guid: 6e94826699a708b46880378963155508, type: 3}
   deathGravity: 24
@@ -1012,6 +1051,84 @@ MonoBehaviour:
   onDefeated:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &3385942398715532026
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169378024490522255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a816067b822d7bc43b1d9da03bd2598a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossPhaseOneAttack
+  boss: {fileID: 8586817790123817613}
+  eyeOrigin: {fileID: 6916961128590899768}
+  projectilePrefab: {fileID: 7448632413843050643, guid: 2f0773e7a2dfdaa4080ac03a30fca15a, type: 3}
+  target: {fileID: 0}
+  chargeSeconds: 1
+  shotInterval: 1
+  burstRecovery: 0.5
+  projectileSpeed: 8
+  aimLockSeconds: 0.2
+  tripleShotInterval: 0.55
+  finalShotInterval: 0.35
+  finalBurstRecovery: 0.35
+  finalVolleyCount: 4
+  volleyAngleStep: 24
+  hoverHeight: 0.12
+  hoverFrequency: 0.3
+--- !u!114 &2496254288003491626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169378024490522255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 870440397a9b0db4b8412bb660cad0d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossFacingTarget
+  boss: {fileID: 8586817790123817613}
+  target: {fileID: 0}
+  turnDeadZone: 0.4
+  artworkFacesRight: 1
+--- !u!114 &6509507411822796127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169378024490522255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6ef2f677e114a945ad4a002c81b9899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossTransformationFX
+  boss: {fileID: 8586817790123817613}
+  haloSprite: {fileID: 21300000, guid: 4e4e8730b098cec43b3afaa5da953a5f, type: 3}
+  lightningFrames:
+  - {fileID: 21300000, guid: f1966340dfb42d043bc7dd6d941c50b8, type: 3}
+  - {fileID: 21300000, guid: 5ba7f80d2ce882243ab08b0da7ea1b4a, type: 3}
+  - {fileID: 21300000, guid: 5b2b39b6f0ce4374ba10ff269307176e, type: 3}
+  - {fileID: 21300000, guid: 7fb02a74bc9ebb440866761e3ca60979, type: 3}
+  - {fileID: 21300000, guid: 54e144e31aad7de4097e54ad0132a27d, type: 3}
+  - {fileID: 21300000, guid: e96df5cb2808d24428806f53db7b3bac, type: 3}
+  effectMaterial: {fileID: 2100000, guid: 2e6cc2045dca19e4ca0f0817d9535d48, type: 2}
+  roarClip: {fileID: 8300000, guid: 589d94ee20cd7a2488f546a4066d395a, type: 3}
+  crackleClip: {fileID: 8300000, guid: 1528e306696cdca46ad223ebe38c58fc, type: 3}
+  haloLocalOffset: {x: 0.027714878, y: 0.25391707}
+  phaseTwoDiameter: 4.8
+  phaseThreeDiameter: 6.4
+  rotationSpeed: 12
+  haloOpacity: 0.4
+  roarDistortionDuration: 1.2
+  roarAccentOpacity: 0.18
+  lightningAfterglow: 1
+  soundVolume: 0.4
+  shakeCamera: 1
 --- !u!1 &7430001501016523755
 GameObject:
   m_ObjectHideFlags: 0
