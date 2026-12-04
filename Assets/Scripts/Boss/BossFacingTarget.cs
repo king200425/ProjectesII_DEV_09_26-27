@@ -12,7 +12,7 @@ public sealed class BossFacingTarget : MonoBehaviour
     void Awake() { if (boss == null) boss = GetComponent<BossPhaseController>(); }
     void Update()
     {
-        if (Time.timeScale <= 0 || boss == null || boss.IsDead || boss.IsTransitioning || boss.bodyRenderer == null) return;
+        if (Time.timeScale <= 0 || boss == null || boss.IsDead || boss.IsTransitioning || boss.IsPhaseTwoAttacking || boss.bodyRenderer == null) return;
         if (target == null) target = FindFirstObjectByType<PlayerHealth>();
         if (target == null || !target.isActiveAndEnabled) return;
         Transform visual = boss.bodyRenderer.transform;

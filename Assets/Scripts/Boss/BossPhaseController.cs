@@ -41,6 +41,7 @@ public sealed class BossPhaseController : MonoBehaviour
     public bool IsTransitioning { get; private set; }
     public bool IsDead { get; private set; }
     public bool HasLanded { get; private set; }
+    public bool IsPhaseTwoAttacking { get; internal set; }
     public bool IsTransitionHoldingPose { get; private set; }
     public float PhaseTwoRoarDelay => Mathf.Max(.1f,phaseTwoHurtSeconds)+Mathf.Max(0,phaseTwoPauseSeconds);
     public float PhaseTwoHandsDelay => PhaseTwoRoarDelay+Mathf.Max(.1f,phaseTwoRoarSeconds);
@@ -243,7 +244,7 @@ public sealed class BossPhaseController : MonoBehaviour
         if (flash > 0) damagePulseClock += Time.deltaTime;
         flash = Mathf.Max(0,flash-Time.deltaTime);
         if (bodyRenderer != null) bodyRenderer.color = IsDamageFlashOn ? new Color(1,.4f,.4f,bodyColor.a) : bodyColor;
-        if (CurrentPhase == 2)
+        if (CurrentPhase == 2 && !IsPhaseTwoAttacking)
         {
             if (leftHand != null) leftHand.localPosition = leftRest + Vector3.up * (Mathf.Sin(clock*2.7f)*.018f);
             if (rightHand != null) rightHand.localPosition = rightRest + Vector3.up * (Mathf.Sin(clock*2.7f+.7f)*.018f);

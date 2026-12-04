@@ -982,6 +982,7 @@ GameObject:
   - component: {fileID: 3385942398715532026}
   - component: {fileID: 2496254288003491626}
   - component: {fileID: 6509507411822796127}
+  - component: {fileID: 5121864270336725906}
   m_Layer: 0
   m_Name: RobotQueen
   m_TagString: Untagged
@@ -1129,6 +1130,42 @@ MonoBehaviour:
   lightningAfterglow: 1
   soundVolume: 0.4
   shakeCamera: 1
+--- !u!114 &5121864270336725906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7169378024490522255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1934cc538c676d948abcb26225322fb5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossPhaseTwoSlam
+  boss: {fileID: 8586817790123817613}
+  shockwavePrefab: {fileID: 8112712358894075186, guid: 4accd6756c10b9b4896d81cef1b25cfe, type: 3}
+  impactMaterial: {fileID: 2100000, guid: 2e6cc2045dca19e4ca0f0817d9535d48, type: 2}
+  impactClip: {fileID: 8300000, guid: 0f653e2bbb71d8d459d6652b9ba8b877, type: 3}
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 8
+  bodyDropSpeed: 22
+  riseSeconds: 0.85
+  groundSearchDistance: 20
+  landingPause: 0.3
+  handWindupSeconds: 0.42
+  rapidWindupSeconds: 0.14
+  rapidHandDropSpeed: 26
+  rapidImpactPause: 0.05
+  rapidRecoverySeconds: 0.12
+  handLiftHeight: 0.6
+  handDropSpeed: 18
+  impactPause: 0.12
+  handRecoverySeconds: 0.24
+  betweenHands: 0.18
+  betweenDoubleStrikes: 0.04
+  tripleWindupSeconds: 0.7
+  tripleWindupHeight: 0.8
 --- !u!1 &7430001501016523755
 GameObject:
   m_ObjectHideFlags: 0
