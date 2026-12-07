@@ -79,6 +79,8 @@ public class PlayerHealth : MonoBehaviour
             return;
         }
 
+        if (TryGetComponent<PlayerDodge>(out var dodge) && dodge.IsInvincible) return;
+
         // Shake camera when taking damage
         if (cameraShake != null)
         {
@@ -167,6 +169,7 @@ public class PlayerHealth : MonoBehaviour
         if (currentState == HealthState.Dead)
             return;
 
+        GetComponent<PlayerDodge>()?.CancelDodge();
         StopAllCoroutines();
         currentState = HealthState.Dead;
 

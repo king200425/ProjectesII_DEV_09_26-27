@@ -107,6 +107,7 @@ GameObject:
   - component: {fileID: 6686790291930863993}
   - component: {fileID: 3761644022436753964}
   - component: {fileID: 5629599151262173237}
+  - component: {fileID: 4595217655128171807}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -305,6 +306,7 @@ MonoBehaviour:
   wallJumpHorizontalForce: 9
   wallJumpVerticalMultiplier: 0.85
   wallJumpInputBuffer: 0.16
+  onLadder: 0
 --- !u!114 &7836211694041405227
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -377,6 +379,22 @@ MonoBehaviour:
   playerSprite: {fileID: 672144978062563988}
   gunPivot: {fileID: 3190269250265076927}
   recordingHUD: {fileID: 0}
+--- !u!114 &4595217655128171807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4051411173906287094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de26abadffe1db44181c35c61170ce50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDodge
+  distance: 2.2
+  duration: 0.18
+  cooldown: 0.8
+  invincibleDuration: 0.14
 --- !u!1 &4307079072467724428
 GameObject:
   m_ObjectHideFlags: 0

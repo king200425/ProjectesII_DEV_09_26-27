@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 5815bde89051ec34f9e4169e3c021d05
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -382227684728124122
+    second: boss_3_skill_4_effect_1_7_0
+  - first:
+      213: -1336422250263167644
+    second: boss_3_skill_4_effect_1_7_1
+  - first:
+      213: 2404687802352214523
+    second: boss_3_skill_4_effect_1_7_2
+  - first:
+      213: 7526207263169252299
+    second: boss_3_skill_4_effect_1_7_3
+  - first:
+      213: -7538916380836233904
+    second: boss_3_skill_4_effect_1_7_4
+  - first:
+      213: 1079745532320461063
+    second: boss_3_skill_4_effect_1_7_5
+  - first:
+      213: 5808657749515635090
+    second: boss_3_skill_4_effect_1_7_6
+  - first:
+      213: 2349117530075227516
+    second: boss_3_skill_4_effect_1_7_7
+  - first:
+      213: -8425527852088911781
+    second: boss_3_skill_4_effect_1_7_8
+  - first:
+      213: -3640208318687061077
+    second: boss_3_skill_4_effect_1_7_9
+  - first:
+      213: 2030803094659406909
+    second: boss_3_skill_4_effect_1_7_10
+  - first:
+      213: 1343465865023399672
+    second: boss_3_skill_4_effect_1_7_11
+  - first:
+      213: 7861288846987533429
+    second: boss_3_skill_4_effect_1_7_12
+  - first:
+      213: -5875640726233595786
+    second: boss_3_skill_4_effect_1_7_13
+  - first:
+      213: -4193041294735203620
+    second: boss_3_skill_4_effect_1_7_14
+  - first:
+      213: 6034661262922161011
+    second: boss_3_skill_4_effect_1_7_15
+  - first:
+      213: -3125970679160695303
+    second: boss_3_skill_4_effect_1_7_16
+  - first:
+      213: -2280130539053234022
+    second: boss_3_skill_4_effect_1_7_17
+  - first:
+      213: 4996508959522500334
+    second: boss_3_skill_4_effect_1_7_18
+  - first:
+      213: -7117902739217481819
+    second: boss_3_skill_4_effect_1_7_19
+  - first:
+      213: -5072490131415412777
+    second: boss_3_skill_4_effect_1_7_20
+  - first:
+      213: -1381500404100594863
+    second: boss_3_skill_4_effect_1_7_21
+  - first:
+      213: -7468427794060189606
+    second: boss_3_skill_4_effect_1_7_22
+  - first:
+      213: 1183868281068454642
+    second: boss_3_skill_4_effect_1_7_23
+  - first:
+      213: 7757130042440128983
+    second: boss_3_skill_4_effect_1_7_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.48550725, y: 0}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62dc57422fd02baf0800000000000000
+      internalID: -382227684728124122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46db2274b03147de0800000000000000
+      internalID: -1336422250263167644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_2
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 36
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf12beec0da2f5120800000000000000
+      internalID: 2404687802352214523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_3
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 9
+        width: 24
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb0b2b51a5727860800000000000000
+      internalID: 7526207263169252299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_4
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 30
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05df1e89e73606790800000000000000
+      internalID: -7538916380836233904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_5
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 6
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701b6c547d60cfe00800000000000000
+      internalID: 1079745532320461063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_6
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 41
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29903b5927f7c9050800000000000000
+      internalID: 5808657749515635090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_7
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 8
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75e6cb82fdb99020800000000000000
+      internalID: 2349117530075227516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_8
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 18
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5894131f03821b80800000000000000
+      internalID: -8425527852088911781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_9
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 3
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab5c3022d16b7dc0800000000000000
+      internalID: -3640208318687061077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 32
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c10f9a7acde2c10800000000000000
+      internalID: 2030803094659406909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_11
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 39
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f625941613f4a210800000000000000
+      internalID: 1343465865023399672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_12
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 10
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c9e613e88e81d60800000000000000
+      internalID: 7861288846987533429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 28
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6704705d3e7857ea0800000000000000
+      internalID: -5875640726233595786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_14
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 4
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2a3ca78235fc5c0800000000000000
+      internalID: -4193041294735203620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 20
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b1944127c6fb350800000000000000
+      internalID: 6034661262922161011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_16
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 6
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5175aba325e94d0800000000000000
+      internalID: -3125970679160695303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_17
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 50
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98463afa595b50e0800000000000000
+      internalID: -2280130539053234022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_18
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 19
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee25611d6a275540800000000000000
+      internalID: 4996508959522500334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_19
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 14
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af7923cb21283d90800000000000000
+      internalID: -7117902739217481819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_20
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 2
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df4f46c915ea99b0800000000000000
+      internalID: -5072490131415412777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_21
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 31
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1538684b3bce3dce0800000000000000
+      internalID: -1381500404100594863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_22
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 12
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a506360ad70da5890800000000000000
+      internalID: -7468427794060189606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_23
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 39
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f200f1ede1fd6010800000000000000
+      internalID: 1183868281068454642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_3_skill_4_effect_1_7_24
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d99720bcacd6ab60800000000000000
+      internalID: 7757130042440128983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boss_3_skill_4_effect_1_7_0: -382227684728124122
+      boss_3_skill_4_effect_1_7_1: -1336422250263167644
+      boss_3_skill_4_effect_1_7_10: 2030803094659406909
+      boss_3_skill_4_effect_1_7_11: 1343465865023399672
+      boss_3_skill_4_effect_1_7_12: 7861288846987533429
+      boss_3_skill_4_effect_1_7_13: -5875640726233595786
+      boss_3_skill_4_effect_1_7_14: -4193041294735203620
+      boss_3_skill_4_effect_1_7_15: 6034661262922161011
+      boss_3_skill_4_effect_1_7_16: -3125970679160695303
+      boss_3_skill_4_effect_1_7_17: -2280130539053234022
+      boss_3_skill_4_effect_1_7_18: 4996508959522500334
+      boss_3_skill_4_effect_1_7_19: -7117902739217481819
+      boss_3_skill_4_effect_1_7_2: 2404687802352214523
+      boss_3_skill_4_effect_1_7_20: -5072490131415412777
+      boss_3_skill_4_effect_1_7_21: -1381500404100594863
+      boss_3_skill_4_effect_1_7_22: -7468427794060189606
+      boss_3_skill_4_effect_1_7_23: 1183868281068454642
+      boss_3_skill_4_effect_1_7_24: 7757130042440128983
+      boss_3_skill_4_effect_1_7_3: 7526207263169252299
+      boss_3_skill_4_effect_1_7_4: -7538916380836233904
+      boss_3_skill_4_effect_1_7_5: 1079745532320461063
+      boss_3_skill_4_effect_1_7_6: 5808657749515635090
+      boss_3_skill_4_effect_1_7_7: 2349117530075227516
+      boss_3_skill_4_effect_1_7_8: -8425527852088911781
+      boss_3_skill_4_effect_1_7_9: -3640208318687061077
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

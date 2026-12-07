@@ -10,12 +10,21 @@ public sealed class LuBuAttackDamage : MonoBehaviour
     [Min(0)] public float stepDistance = 0.2f;
     [Min(0.01f)] public float stepDuration = 1f / 12f;
     public LayerMask blockingLayers = 9; // Default + Ground in this project.
+    [Header("Wall clearance (not the attack area)")]
     public Vector2 bodyOffset = new Vector2(0, 0.26f);
     public Vector2 bodySize = new Vector2(0.28f, 0.48f);
 
-    [Header("Melee area, relative to the foot pivot")]
-    public Vector2 hitOffset = new Vector2(0.28f, 0.3f);
-    public Vector2 hitSize = new Vector2(0.8f, 0.65f);
+    [Header("Edit each AttackRange child separately for its strike")]
+    [InspectorName("Hit 1 Area (0:04)")]
+    public PolygonCollider2D hitArea;
+    [InspectorName("Hit 2 Area (0:07)")]
+    public PolygonCollider2D secondHitArea;
+    [InspectorName("Hit 3 Area (Slam)")]
+    public PolygonCollider2D thirdHitArea;
+    [Header("Ground impact (third strike only)")]
+    public PolygonCollider2D groundImpactArea;
+    [Header("Jump landing only")]
+    public PolygonCollider2D jumpLandingArea;
     public LayerMask targetLayers = ~0;
 
     readonly List<RaycastHit2D> obstacles = new List<RaycastHit2D>();
@@ -32,6 +41,32 @@ public sealed class LuBuAttackDamage : MonoBehaviour
         visual = GetComponent<SpriteRenderer>();
         body = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+        SyncHitAreaFacing();
+    }
+
+    void LateUpdate() { SyncHitAreaFacing(); }
+
+    void SyncHitAreaFacing()
+    {
+        if (visual == null) visual = GetComponent<SpriteRenderer>();
+        float sign = visual != null && visual.flipX ? -1 : 1;
+        var flash = GetComponent<LuBuBladeFlash>();
+        if (flash != null) flash.SyncFacing();
+        // A hit area parented beneath its slash inherits the same position, rotation,
+        // scale and facing. Do not mirror it a second time.
+        bool followsSlash = flash != null && flash.firstSlash != null && hitArea != null &&
+            hitArea.transform.IsChildOf(flash.firstSlash.transform);
+        if (!followsSlash) MirrorArea(hitArea, sign);
+        MirrorArea(secondHitArea, sign);
+        MirrorArea(thirdHitArea, sign);
+    }
+
+    static void MirrorArea(PolygonCollider2D area, float sign)
+    {
+        if (area == null) return;
+        Vector3 scale = area.transform.localScale;
+        scale.x = Mathf.Abs(scale.x) * sign;
+        area.transform.localScale = scale;
     }
 
     Vector2 Facing
@@ -96,24 +131,40 @@ public sealed class LuBuAttackDamage : MonoBehaviour
     public void OnLuBuHit(int strike)
     {
         if (!Application.isPlaying || !isActiveAndEnabled) return;
-        if (strike != 1 && strike != 2) return;
+        if (strike < 1 || strike > 3) return;
+        GetComponent<LuBuBladeFlash>()?.Play(strike);
         Advance(remainingStep);
-        float facingSign = visual != null && visual.flipX ? -1 : 1;
-        Vector2 center = transform.TransformPoint(
-            new Vector2(hitOffset.x * facingSign, hitOffset.y));
-        Vector3 scale = transform.lossyScale;
-        Vector2 size = Vector2.Scale(hitSize,
-            new Vector2(Mathf.Abs(scale.x), Mathf.Abs(scale.y)));
+        PolygonCollider2D area = strike == 1 ? hitArea : strike == 2 ? secondHitArea : thirdHitArea;
+        SyncHitAreaFacing();
         var filter = new ContactFilter2D { useLayerMask = true,
             layerMask = targetLayers, useTriggers = true };
         Physics2D.SyncTransforms();
-        int count = Physics2D.OverlapBox(center, size, transform.eulerAngles.z, filter, overlaps);
         victims.Clear();
+        CollectPlayers(area, filter);
+        if (strike == 3) CollectPlayers(groundImpactArea, filter);
+        // Both shapes contribute to one set, so overlapping players take only one hit.
+        foreach (PlayerHealth player in victims) player.TakeDamage();
+    }
+
+    public void OnLuBuJumpLand()
+    {
+        if (!Application.isPlaying || !isActiveAndEnabled) return;
+        Physics2D.SyncTransforms();
+        victims.Clear();
+        var filter = new ContactFilter2D { useLayerMask = true,
+            layerMask = targetLayers, useTriggers = true };
+        CollectPlayers(jumpLandingArea, filter);
+        foreach (PlayerHealth player in victims) player.TakeDamage();
+    }
+
+    void CollectPlayers(PolygonCollider2D area, ContactFilter2D filter)
+    {
+        if (area == null || !area.isActiveAndEnabled) return;
+        int count = Physics2D.OverlapCollider(area, filter, overlaps);
         for (int i = 0; i < count; i++)
         {
             PlayerHealth player = overlaps[i].GetComponentInParent<PlayerHealth>();
-            if (player != null && player.isActiveAndEnabled && victims.Add(player))
-                player.TakeDamage();
+            if (player != null && player.isActiveAndEnabled) victims.Add(player);
         }
     }
 
@@ -121,12 +172,28 @@ public sealed class LuBuAttackDamage : MonoBehaviour
 
     void OnDrawGizmosSelected()
     {
-        if (visual == null) visual = GetComponent<SpriteRenderer>();
-        float sign = visual != null && visual.flipX ? -1 : 1;
+        DrawArea(hitArea, new Color(1, 0.35f, 0, 0.8f));
+        DrawArea(secondHitArea, new Color(0, 0.8f, 1, 0.8f));
+        DrawArea(thirdHitArea, new Color(1, .9f, .2f, .8f));
+        DrawArea(jumpLandingArea, new Color(1, .2f, .5f, .8f));
+        DrawArea(groundImpactArea, new Color(1, .3f, .1f, .8f));
+    }
+
+    static void DrawArea(PolygonCollider2D area, Color color)
+    {
+        if (area == null) return;
         Matrix4x4 previous = Gizmos.matrix;
-        Gizmos.matrix = transform.localToWorldMatrix;
-        Gizmos.color = new Color(1, 0.35f, 0, 0.8f);
-        Gizmos.DrawWireCube(new Vector3(hitOffset.x * sign, hitOffset.y, 0), hitSize);
+        Gizmos.matrix = area.transform.localToWorldMatrix;
+        Gizmos.color = color;
+        for (int path = 0; path < area.pathCount; path++)
+        {
+            Vector2[] points = area.GetPath(path);
+            for (int i = 0; i < points.Length; i++)
+                Gizmos.DrawLine(points[i] + area.offset,
+                    points[(i + 1) % points.Length] + area.offset);
+        }
         Gizmos.matrix = previous;
     }
 }
+
+
