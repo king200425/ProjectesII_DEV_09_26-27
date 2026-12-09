@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 7405681383766150805}
   - component: {fileID: 4923444927628381214}
   - component: {fileID: 3094045175606889500}
+  - component: {fileID: 3094045175606889501}
   m_Layer: 0
   m_Name: TutorialPlayer
   m_TagString: Player
@@ -193,21 +194,86 @@ MonoBehaviour:
   cooldown: 0.45
   invincibleDuration: 0.14
   inputBufferTime: 0.12
-  neutralBackstep: 1
+  alwaysBackstep: 1
   alternateKey: 304
   enableAfterimages: 1
   dodgeTint: {r: 0.72, g: 0.95, b: 1, a: 0.78}
-  afterimageColor: {r: 0.45, g: 0.9, b: 1, a: 0.55}
-  afterimageInterval: 0.055
-  afterimageLifetime: 0.16
+  afterimageColor: {r: 0.45, g: 0.92, b: 1, a: 0.7}
+  afterimageInterval: 0.03
+  afterimageLifetime: 0.28
+  perfectDodgeVfxFrames:
+  - {fileID: 21300000, guid: b1000000000040008000000000000000, type: 3}
+  - {fileID: 21300000, guid: b1000000000040008000000000000001, type: 3}
+  - {fileID: 21300000, guid: b1000000000040008000000000000002, type: 3}
+  - {fileID: 21300000, guid: b1000000000040008000000000000003, type: 3}
+  - {fileID: 21300000, guid: b1000000000040008000000000000004, type: 3}
+  - {fileID: 21300000, guid: b1000000000040008000000000000005, type: 3}
+  - {fileID: 21300000, guid: b1000000000040008000000000000006, type: 3}
+  - {fileID: 21300000, guid: b1000000000040008000000000000007, type: 3}
+  perfectDodgeGlowMaterial: {fileID: 2100000, guid: c2000000000040008000000000000002, type: 2}
+  perfectDodgeVfxFps: 20
+  perfectDodgeVfxSlowMultiplier: 0.45
+  perfectDodgeVfxScale: {x: 2.3, y: 0.95}
+  perfectDodgeVfxOffset: {x: 0, y: 0.2}
+  perfectDodgeSparkCount: 18
   enablePerfectDodgeSlowMo: 1
-  perfectDodgeTimeScale: 0.22
-  perfectDodgeSlowDuration: 1.5
-  perfectDodgeFlashColor: {r: 0.55, g: 1, b: 0.95, a: 1}
+  perfectDodgeTimeScale: 0.2
+  perfectDodgeSlowDuration: 0.55
+  perfectDodgeSlowRecoverDuration: 0.13
+  empoweredDuration: 2.5
+  empoweredTrailColor: {r: 0.35, g: 0.92, b: 1, a: 0.82}
+  empoweredTrailGoldColor: {r: 1, g: 0.86, b: 0.28, a: 0.78}
+  empoweredTrailInterval: 0.032
+  empoweredTrailLifetime: 0.32
   hitFlashColor: {r: 1, g: 0.22, b: 0.22, a: 1}
   hitFlashDuration: 0.14
   hitKnockbackSpeed: 4.2
   hitKnockbackDuration: 0.08
+--- !u!114 &3094045175606889501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3750438292841403835}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3000000000040008000000000000099, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialEmpoweredAttackVFX
+  previewKey: 107
+  autoLockBossRange: 5.5
+  bossHitOffset: {x: 0, y: 0.85}
+  forwardFallbackOffset: {x: 1.6, y: 0.3}
+  glowMaterial: {fileID: 2100000, guid: c2000000000040008000000000000002, type: 2}
+  slashFrames:
+  - {fileID: 21300000, guid: d3000000000040008000000000000000, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000001, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000002, type: 3}
+  slashTint: {r: 1, g: 0.88, b: 1, a: 1}
+  slashScale: {x: 1.2, y: 0.82}
+  slashFps: 22
+  secondSlashDelay: 0.08
+  vortexFrames:
+  - {fileID: 21300000, guid: d3000000000040008000000000000010, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000011, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000012, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000013, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000014, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000015, type: 3}
+  vortexScale: {x: 2.6, y: 2.6}
+  vortexFps: 20
+  vortexStartDelay: 0.15
+  burstFrames:
+  - {fileID: 21300000, guid: d3000000000040008000000000000020, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000021, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000022, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000023, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000024, type: 3}
+  - {fileID: 21300000, guid: d3000000000040008000000000000025, type: 3}
+  burstScale: {x: 6.8, y: 1.8}
+  burstFps: 18
+  explosionSparkCount: 20
 --- !u!1 &7150800735812670180
 GameObject:
   m_ObjectHideFlags: 0
