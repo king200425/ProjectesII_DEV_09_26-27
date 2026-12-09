@@ -27,6 +27,10 @@ public class PlayerHealth : MonoBehaviour
     public GameObject lightningObject;
     public GameObject gunPivot;
 
+    [Header("Debug / Cheat")]
+    public bool cheatInvincible = false;
+    public KeyCode cheatInvincibleKey = KeyCode.F1;
+
     private HealthState currentState = HealthState.Normal;
     private Color originalColor;
 
@@ -65,6 +69,34 @@ public class PlayerHealth : MonoBehaviour
             lightningObject.SetActive(false);
     }
 
+    void Update()
+    {
+        if (Input.GetKeyDown(cheatInvincibleKey))
+        {
+            cheatInvincible = !cheatInvincible;
+            UnityEngine.Debug.Log($"[Cheat] Invincibility: {(cheatInvincible ? "ON" : "OFF")}");
+
+            if (cheatInvincible && currentState != HealthState.Dead && currentState != HealthState.Normal)
+            {
+                StopAllCoroutines();
+
+                if (lightningObject != null)
+                    lightningObject.SetActive(false);
+
+                if (damageScreenFX != null)
+                    damageScreenFX.Recover();
+
+                if (playerSprite != null)
+                {
+                    playerSprite.enabled = true;
+                    playerSprite.color = originalColor;
+                }
+
+                currentState = HealthState.Normal;
+            }
+        }
+    }
+
     public void SetCheckpoint(Vector3 position)
     {
         checkpointPosition = position;
@@ -73,7 +105,8 @@ public class PlayerHealth : MonoBehaviour
 
     public void TakeDamage()
     {
-        if (currentState == HealthState.Dead ||
+        if (cheatInvincible ||
+            currentState == HealthState.Dead ||
             currentState == HealthState.Invincible)
         {
             return;
@@ -166,7 +199,7 @@ public class PlayerHealth : MonoBehaviour
 
     public void Die()
     {
-        if (currentState == HealthState.Dead)
+        if (cheatInvincible || currentState == HealthState.Dead)
             return;
 
         GetComponent<PlayerDodge>()?.CancelDodge();

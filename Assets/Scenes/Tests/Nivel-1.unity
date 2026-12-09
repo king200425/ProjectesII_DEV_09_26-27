@@ -2881,7 +2881,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d8acab677fbb9244ba4328acdd70495, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ESkillHUD
-  playerRecorder: {fileID: 2116205070}
+  playerRecorder: {fileID: 0}
   skillImage: {fileID: 348141572}
   countdownText: {fileID: 1695332001}
   recordingColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
@@ -15053,59 +15053,59 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 4051411173906287094, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 3750438292841403835, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_Name
-      value: Player
+      value: TutorialPlayer
       objectReference: {fileID: 0}
-    - target: {fileID: 4051411173906287094, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 3750438292841403835, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.5
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalPosition.x
       value: -7.78
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalPosition.y
       value: -3.13
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalPosition.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalRotation.w
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalRotation.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalRotation.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalRotation.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - target: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
@@ -15113,18 +15113,18 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4051411173906287094, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 3750438292841403835, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2116205069}
-  m_SourcePrefab: {fileID: 100100000, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+  m_SourcePrefab: {fileID: 100100000, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
 --- !u!4 &2116205067 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 8208031890325973881, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+  m_CorrespondingSourceObject: {fileID: 2705025658680828526, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
   m_PrefabInstance: {fileID: 2116205066}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &2116205068 stripped
 GameObject:
-  m_CorrespondingSourceObject: {fileID: 4051411173906287094, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
+  m_CorrespondingSourceObject: {fileID: 3750438292841403835, guid: cc99b63c1b57a6a4f9404911dfb7a156, type: 3}
   m_PrefabInstance: {fileID: 2116205066}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &2116205069
@@ -15143,17 +15143,6 @@ MonoBehaviour:
   slowMultiplier: 0.02
   rechargeDuration: 5
   lowEnergyThreshold: 0.25
---- !u!114 &2116205070 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5629599151262173237, guid: f0b10c53a9b586e4897486a1b285d7bf, type: 3}
-  m_PrefabInstance: {fileID: 2116205066}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2116205068}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 39a1435af4b1c7940b94e668f38fde36, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerRecorder
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

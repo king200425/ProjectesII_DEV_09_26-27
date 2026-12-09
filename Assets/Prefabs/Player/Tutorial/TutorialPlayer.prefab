@@ -188,10 +188,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b7fef484b2861734ca147d67d487cb80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TutorialPlayerDodge
-  distance: 0.8
-  duration: 0.12
-  cooldown: 0.6
-  invincibleDuration: 0.1
+  distance: 1
+  duration: 0.14
+  cooldown: 0.45
+  invincibleDuration: 0.14
+  inputBufferTime: 0.12
+  neutralBackstep: 1
+  alternateKey: 304
+  enableAfterimages: 1
+  dodgeTint: {r: 0.72, g: 0.95, b: 1, a: 0.78}
+  afterimageColor: {r: 0.45, g: 0.9, b: 1, a: 0.55}
+  afterimageInterval: 0.055
+  afterimageLifetime: 0.16
+  enablePerfectDodgeSlowMo: 1
+  perfectDodgeTimeScale: 0.22
+  perfectDodgeSlowDuration: 1.5
+  perfectDodgeFlashColor: {r: 0.55, g: 1, b: 0.95, a: 1}
+  hitFlashColor: {r: 1, g: 0.22, b: 0.22, a: 1}
+  hitFlashDuration: 0.14
+  hitKnockbackSpeed: 4.2
+  hitKnockbackDuration: 0.08
 --- !u!1 &7150800735812670180
 GameObject:
   m_ObjectHideFlags: 0
@@ -272,7 +288,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4399229771266113538, guid: 7af8f20411dba3b4aa5d3e23149bc7f9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

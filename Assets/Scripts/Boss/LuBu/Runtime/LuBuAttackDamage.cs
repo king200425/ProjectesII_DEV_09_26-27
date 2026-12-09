@@ -26,13 +26,18 @@ public sealed class LuBuAttackDamage : MonoBehaviour
     [Header("Jump landing only")]
     public PolygonCollider2D jumpLandingArea;
     public LayerMask targetLayers = ~0;
+    [Header("Tutorial / Invincible Player Feedback")]
+    public bool feedbackOnInvinciblePlayer = true;
 
     readonly List<RaycastHit2D> obstacles = new List<RaycastHit2D>();
     readonly List<Collider2D> overlaps = new List<Collider2D>();
     readonly HashSet<PlayerHealth> victims = new HashSet<PlayerHealth>();
+    readonly HashSet<GameObject> invincibleVictims = new HashSet<GameObject>();
     SpriteRenderer visual;
     Rigidbody2D body;
     Animator animator;
+    CameraShake cameraShake;
+    LuBuCombatVFX combatVFX;
     Vector2 stepDirection;
     float remainingStep;
 
@@ -41,6 +46,8 @@ public sealed class LuBuAttackDamage : MonoBehaviour
         visual = GetComponent<SpriteRenderer>();
         body = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+        cameraShake = FindFirstObjectByType<CameraShake>();
+        combatVFX = GetComponent<LuBuCombatVFX>();
         SyncHitAreaFacing();
     }
 
@@ -86,6 +93,7 @@ public sealed class LuBuAttackDamage : MonoBehaviour
         if (!Application.isPlaying || !isActiveAndEnabled) return;
         stepDirection = Facing;
         remainingStep = stepDistance;
+        combatVFX?.PlayLunge();
     }
 
     void Update()
@@ -99,7 +107,7 @@ public sealed class LuBuAttackDamage : MonoBehaviour
             return;
         }
         Advance(Mathf.Min(remainingStep,
-            stepDistance * Time.deltaTime / Mathf.Max(0.01f, stepDuration)));
+            stepDistance * Time.deltaTime * TimeSlow.WorldScale / Mathf.Max(0.01f, stepDuration)));
     }
 
     void Advance(float requested)
@@ -118,6 +126,7 @@ public sealed class LuBuAttackDamage : MonoBehaviour
         {
             Collider2D obstacle = obstacles[i].collider;
             if (obstacle == null || obstacle.transform.IsChildOf(transform) ||
+                obstacle.CompareTag("Player") ||
                 obstacle.GetComponentInParent<PlayerHealth>() != null) continue;
             allowed = Mathf.Min(allowed, Mathf.Max(0, obstacles[i].distance - skin));
         }
@@ -133,6 +142,7 @@ public sealed class LuBuAttackDamage : MonoBehaviour
         if (!Application.isPlaying || !isActiveAndEnabled) return;
         if (strike < 1 || strike > 3) return;
         GetComponent<LuBuBladeFlash>()?.Play(strike);
+        combatVFX?.PlaySlashSparks(strike);
         Advance(remainingStep);
         PolygonCollider2D area = strike == 1 ? hitArea : strike == 2 ? secondHitArea : thirdHitArea;
         SyncHitAreaFacing();
@@ -140,21 +150,29 @@ public sealed class LuBuAttackDamage : MonoBehaviour
             layerMask = targetLayers, useTriggers = true };
         Physics2D.SyncTransforms();
         victims.Clear();
+        invincibleVictims.Clear();
         CollectPlayers(area, filter);
         if (strike == 3) CollectPlayers(groundImpactArea, filter);
         // Both shapes contribute to one set, so overlapping players take only one hit.
         foreach (PlayerHealth player in victims) player.TakeDamage();
+        NotifyInvinciblePlayers(strike);
     }
 
     public void OnLuBuJumpLand()
     {
         if (!Application.isPlaying || !isActiveAndEnabled) return;
+        SyncHitAreaFacing();
         Physics2D.SyncTransforms();
         victims.Clear();
+        invincibleVictims.Clear();
         var filter = new ContactFilter2D { useLayerMask = true,
             layerMask = targetLayers, useTriggers = true };
         CollectPlayers(jumpLandingArea, filter);
         foreach (PlayerHealth player in victims) player.TakeDamage();
+        NotifyInvinciblePlayers(0);
+        if (cameraShake == null) cameraShake = FindFirstObjectByType<CameraShake>();
+        if (cameraShake != null) cameraShake.Shake();
+        combatVFX?.PlayJumpLanding();
     }
 
     void CollectPlayers(PolygonCollider2D area, ContactFilter2D filter)
@@ -164,7 +182,44 @@ public sealed class LuBuAttackDamage : MonoBehaviour
         for (int i = 0; i < count; i++)
         {
             PlayerHealth player = overlaps[i].GetComponentInParent<PlayerHealth>();
-            if (player != null && player.isActiveAndEnabled) victims.Add(player);
+            if (player != null && player.isActiveAndEnabled)
+            {
+                victims.Add(player);
+                continue;
+            }
+
+            if (feedbackOnInvinciblePlayer)
+            {
+                Transform root = overlaps[i].attachedRigidbody != null
+                    ? overlaps[i].attachedRigidbody.transform
+                    : overlaps[i].transform;
+                if (root.CompareTag("Player"))
+                    invincibleVictims.Add(root.gameObject);
+            }
+        }
+    }
+
+    void NotifyInvinciblePlayers(int strike)
+    {
+        if (!feedbackOnInvinciblePlayer || invincibleVictims.Count == 0) return;
+
+        string label = strike == 3 ? "第3击重击" : strike > 0 ? $"第{strike}击普攻" : "跳砸";
+        foreach (GameObject playerObj in invincibleVictims)
+        {
+            var dodge = playerObj.GetComponent<TutorialPlayerDodge>();
+            if (dodge != null && dodge.IsInvincible)
+            {
+                dodge.OnPerfectDodge(label);
+                continue;
+            }
+
+            if (dodge != null)
+                dodge.OnInvincibleHit(transform.position, label);
+            else
+                UnityEngine.Debug.Log($"[LuBu] {label}命中玩家（当前无敌测试中，未扣血）");
+
+            if (cameraShake == null) cameraShake = FindFirstObjectByType<CameraShake>();
+            if (cameraShake != null) cameraShake.Shake();
         }
     }
 
