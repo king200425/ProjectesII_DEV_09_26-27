@@ -45,6 +45,12 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
     [Range(10f, 40f)] public float burstFps = 20f;
     [Range(0, 30)] public int explosionSparkCount = 12;
 
+    [Header("Damage (强化反击伤害与破防)")]
+    public float slashDamage = 10f;
+    public float slashPostureDamage = 10f;
+    public float burstDamage = 35f;
+    public float burstPostureDamage = 25f;
+
     [Header("Camera Shake, Zoom & Hitstop (克制精准的打击感)")]
     [Min(0f)] public float slashShakeDuration = 0.09f;
     [Min(0f)] public float slashShakeStrength = 0.14f;
@@ -111,11 +117,13 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
         if (dodge != null) dodge.SetExternalInvincible(true);
 
         var boss = FindFirstObjectByType<LuBuBossAI>();
+        LuBuHealth bossHealth = null;
         SpriteRenderer bossRenderer = null;
         Vector3 impactCenter;
 
         if (boss != null && Vector2.Distance(transform.position, boss.transform.position) <= autoLockBossRange)
         {
+            bossHealth = boss.GetComponent<LuBuHealth>();
             bossRenderer = boss.GetComponent<SpriteRenderer>();
 
             // Face the boss and dash rapidly right up to him with glowing afterimages.
@@ -166,10 +174,10 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
         if (dodge != null) dodge.SetExternalInvincible(false);
         isExecuting = false;
 
-        yield return StartCoroutine(PlaySequenceRoutine(impactCenter, bossRenderer));
+        yield return StartCoroutine(PlaySequenceRoutine(impactCenter, bossHealth, bossRenderer));
     }
 
-    IEnumerator PlaySequenceRoutine(Vector3 center, SpriteRenderer bossRenderer)
+    IEnumerator PlaySequenceRoutine(Vector3 center, LuBuHealth bossHealth, SpriteRenderer bossRenderer)
     {
         int order = (playerVisual != null ? playerVisual.sortingOrder : 10) + 6;
         int layerId = playerVisual != null ? playerVisual.sortingLayerID : 0;
@@ -185,21 +193,23 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
 
         if (slashFrames != null && slashFrames.Length > 0)
         {
-            // Slash 1 -> Shake #1 + boss flash
+            // Slash 1 -> Shake #1 + boss damage & flash
             StartCoroutine(PlaySpriteBurst(
                 "EmpoweredSlash_1", slashFrames, center + new Vector3(Random.Range(-0.12f, 0.12f), Random.Range(-0.12f, 0.12f), 0f),
                 slashScale, angle1, slashFps, slashTint, layerId, order));
             TriggerShake(slashShakeDuration, slashShakeStrength);
-            if (bossRenderer != null) StartCoroutine(FlashBossRoutine(bossRenderer, new Color(1f, 0.72f, 1f, 1f), 0.06f));
+            if (bossHealth != null) bossHealth.TakeDamage(slashDamage, slashPostureDamage, isHeavy: false);
+            else if (bossRenderer != null) StartCoroutine(FlashBossRoutine(bossRenderer, new Color(1f, 0.72f, 1f, 1f), 0.06f));
 
             yield return new WaitForSecondsRealtime(secondSlashDelay);
 
-            // Slash 2 -> Shake #2 + boss flash
+            // Slash 2 -> Shake #2 + boss damage & flash
             StartCoroutine(PlaySpriteBurst(
                 "EmpoweredSlash_2", slashFrames, center + new Vector3(Random.Range(-0.14f, 0.14f), Random.Range(-0.14f, 0.14f), 0f),
                 slashScale, angle2, slashFps, slashTint, layerId, order + 1));
             TriggerShake(slashShakeDuration * 1.15f, slashShakeStrength * 1.15f);
-            if (bossRenderer != null) StartCoroutine(FlashBossRoutine(bossRenderer, Color.white, 0.06f));
+            if (bossHealth != null) bossHealth.TakeDamage(slashDamage, slashPostureDamage, isHeavy: false);
+            else if (bossRenderer != null) StartCoroutine(FlashBossRoutine(bossRenderer, Color.white, 0.06f));
         }
 
         float remainingToVortex = Mathf.Max(0f, vortexStartDelay - secondSlashDelay);
@@ -217,12 +227,14 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
                 vortexScale, 0f, vortexFps, Color.white, layerId, order + 1, vortexPeakHold));
         }
 
-        // ===== STAGE 3: Seamless Cross-Star Detonation (Smooth Zoom Punch + Heavy Shake + Hitstop) =====
+        // ===== STAGE 3: Seamless Cross-Star Detonation (Smooth Zoom Punch + Heavy Shake + Hitstop + Big Damage) =====
         StartCoroutine(ZoomPunchAndRecoverRoutine());
         TriggerShake(burstShakeDuration, burstShakeStrength);
         if (burstHitstopDuration > 0f)
             StartCoroutine(HitstopRoutine(burstHitstopDuration));
-        if (bossRenderer != null)
+        if (bossHealth != null)
+            bossHealth.TakeDamage(burstDamage, burstPostureDamage, isHeavy: true);
+        else if (bossRenderer != null)
             StartCoroutine(FlashBossRoutine(bossRenderer, new Color(1f, 0.85f, 1f, 1f), 0.11f));
         EmitExplosionSparks(center, layerId, order + 3);
 
@@ -289,10 +301,9 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
     IEnumerator FlashBossRoutine(SpriteRenderer sr, Color flashColor, float duration)
     {
         if (sr == null) yield break;
-        Color prev = sr.color;
         sr.color = flashColor;
         yield return new WaitForSecondsRealtime(duration);
-        if (sr != null) sr.color = prev;
+        if (sr != null) sr.color = Color.white;
     }
 
     IEnumerator PlaySpriteBurst(

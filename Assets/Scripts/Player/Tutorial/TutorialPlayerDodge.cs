@@ -220,7 +220,8 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
             return false;
 
         bool hasInput = Mathf.Abs(horizontal) > .01f;
-        if (hasInput && visual != null)
+        bool lockedToBoss = movement != null && movement.IsFacingBoss;
+        if (hasInput && !lockedToBoss && visual != null)
             visual.flipX = horizontal < 0f;
 
         float facing = visual != null && visual.flipX ? -1f : 1f;

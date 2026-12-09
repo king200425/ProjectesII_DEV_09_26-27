@@ -20,7 +20,9 @@ public sealed class LuBuBossAI : MonoBehaviour
         JumpAnticipation,
         JumpAirborne,
         JumpLand,
-        Recover
+        Recover,
+        Staggered,
+        Defeated
     }
 
     [Header("Target")]
@@ -192,7 +194,51 @@ public sealed class LuBuBossAI : MonoBehaviour
             case State.Recover:
                 UpdateRecover();
                 break;
+            case State.Staggered:
+                UpdateStaggered();
+                break;
+            case State.Defeated:
+                break;
         }
+    }
+
+    public void EnterStagger(float duration)
+    {
+        if (CurrentState == State.Defeated) return;
+        combatVFX?.StopJumpTrail();
+        if (body != null)
+        {
+            body.gravityScale = defaultGravityScale;
+            body.linearVelocity = new Vector2(0f, body.linearVelocity.y);
+        }
+        if (animator != null)
+        {
+            animator.ResetTrigger(AttackTriggerHash);
+            animator.speed = TimeSlow.WorldScale;
+            animator.Play(IdleStateHash, 0, 0f);
+        }
+        currentRecoveryDuration = Mathf.Max(0.2f, duration);
+        CurrentState = State.Staggered;
+        stateTimer = 0f;
+    }
+
+    public void OnBossDefeated()
+    {
+        combatVFX?.StopJumpTrail();
+        CurrentState = State.Defeated;
+        if (animator != null)
+        {
+            animator.ResetTrigger(AttackTriggerHash);
+            animator.Play(IdleStateHash, 0, 0f);
+        }
+    }
+
+    void UpdateStaggered()
+    {
+        PlayLocomotionState(IdleStateHash);
+        stateTimer += Time.deltaTime * TimeSlow.WorldScale;
+        if (stateTimer >= currentRecoveryDuration)
+            EnterState(State.Idle);
     }
 
     void ResolveTarget()

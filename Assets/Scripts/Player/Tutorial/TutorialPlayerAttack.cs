@@ -46,10 +46,14 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
     [Min(0.1f)] public float returnToIdleDuration = 0.42f;
     [Min(0f)] public float inputBufferTime = 0.16f;
 
-    [Header("Hitbox & Feedback")]
-    public Vector2 hitBoxOffset = new Vector2(1.05f, 0.15f);
-    public Vector2 hitBoxSize = new Vector2(1.7f, 1.35f);
-    public int attackDamage = 10;
+    [Header("Hitbox (直接选中子物体 AttackRange 拖拽编辑大小)")]
+    public BoxCollider2D attackRangeCollider;
+    public Vector2 hitBoxOffset = new Vector2(0.75f, 0.15f);
+    public Vector2 hitBoxSize = new Vector2(1.1f, 1.0f);
+    public bool showHitBoxGizmo = true;
+    public bool showHitBoxInGame = false;
+    public int attackDamage = 12;
+    public float postureDamage = 10f;
     [Min(0f)] public float hitShakeDuration = 0.05f;
     [Min(0f)] public float hitShakeStrength = 0.045f;
 
@@ -59,6 +63,8 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
 
     Transform katanaPivot;
     SpriteRenderer katanaRenderer;
+    LineRenderer debugHitBoxLine;
+    float hitBoxFlashUntil;
 
     BladePhase bladePhase = BladePhase.Idle;
     float currentAngle;
@@ -73,6 +79,7 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
     int comboCounter;
 
     readonly HashSet<Component> hitTargets = new HashSet<Component>();
+    readonly List<Collider2D> overlapResults = new List<Collider2D>();
 
     void Awake()
     {
@@ -80,6 +87,15 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
         var move = GetComponent<TutorialPlayerMovement>();
         playerVisual = move != null ? move.playerSprite : GetComponentInChildren<SpriteRenderer>();
         cameraShake = FindFirstObjectByType<CameraShake>();
+        if (attackRangeCollider == null)
+        {
+            Transform rangeTf = transform.Find("AttackRange");
+            if (rangeTf != null) attackRangeCollider = rangeTf.GetComponent<BoxCollider2D>();
+        }
+        // Hide the editor-only slash alignment guide when entering Play Mode.
+        Transform previewTf = transform.Find("SlashPreview");
+        if (previewTf != null) previewTf.gameObject.SetActive(false);
+
         currentAngle = idleGuardAngle;
         SetupKatanaVisual();
     }
@@ -144,6 +160,69 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
         }
 
         UpdateKatanaTransform();
+        SyncAttackRangeFacing();
+        UpdateDebugHitBoxVisual();
+    }
+
+    void SyncAttackRangeFacing()
+    {
+        if (attackRangeCollider == null) return;
+        float sign = playerVisual != null && playerVisual.flipX ? -1f : 1f;
+        Vector3 s = attackRangeCollider.transform.localScale;
+        s.x = Mathf.Abs(s.x) * sign;
+        attackRangeCollider.transform.localScale = s;
+    }
+
+    void UpdateDebugHitBoxVisual()
+    {
+        if (!showHitBoxInGame)
+        {
+            if (debugHitBoxLine != null && debugHitBoxLine.enabled)
+                debugHitBoxLine.enabled = false;
+            return;
+        }
+
+        if (debugHitBoxLine == null)
+        {
+            var go = new GameObject("Debug_AttackHitBox");
+            go.transform.SetParent(transform, false);
+            debugHitBoxLine = go.AddComponent<LineRenderer>();
+            debugHitBoxLine.useWorldSpace = true;
+            debugHitBoxLine.loop = true;
+            debugHitBoxLine.positionCount = 4;
+            debugHitBoxLine.startWidth = 0.035f;
+            debugHitBoxLine.endWidth = 0.035f;
+            debugHitBoxLine.material = new Material(Shader.Find("Sprites/Default"));
+            debugHitBoxLine.sortingLayerID = playerVisual != null ? playerVisual.sortingLayerID : 0;
+            debugHitBoxLine.sortingOrder = (playerVisual != null ? playerVisual.sortingOrder : 10) + 20;
+        }
+
+        debugHitBoxLine.enabled = true;
+        bool activeFlash = Time.time < hitBoxFlashUntil;
+        Color col = activeFlash ? new Color(1f, 0.25f, 0.2f, 0.95f) : new Color(0.2f, 0.95f, 1f, 0.75f);
+        debugHitBoxLine.startColor = col;
+        debugHitBoxLine.endColor = col;
+
+        Vector3 c;
+        Vector2 size;
+        if (attackRangeCollider != null)
+        {
+            Bounds b = attackRangeCollider.bounds;
+            c = b.center;
+            size = b.size;
+        }
+        else
+        {
+            float sign = playerVisual != null && playerVisual.flipX ? -1f : 1f;
+            c = transform.position + new Vector3(hitBoxOffset.x * sign, hitBoxOffset.y, 0f);
+            size = hitBoxSize;
+        }
+        float hx = size.x * 0.5f;
+        float hy = size.y * 0.5f;
+        debugHitBoxLine.SetPosition(0, new Vector3(c.x - hx, c.y - hy, 0f));
+        debugHitBoxLine.SetPosition(1, new Vector3(c.x + hx, c.y - hy, 0f));
+        debugHitBoxLine.SetPosition(2, new Vector3(c.x + hx, c.y + hy, 0f));
+        debugHitBoxLine.SetPosition(3, new Vector3(c.x - hx, c.y + hy, 0f));
     }
 
     void UpdateKatanaTransform()
@@ -327,23 +406,43 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
 
     void CheckMeleeHits()
     {
-        bool facingLeft = playerVisual != null && playerVisual.flipX;
-        float sign = facingLeft ? -1f : 1f;
-        Vector2 center = (Vector2)transform.position + new Vector2(hitBoxOffset.x * sign, hitBoxOffset.y);
+        hitBoxFlashUntil = Time.time + 0.12f;
+        SyncAttackRangeFacing();
+        Physics2D.SyncTransforms();
 
-        Collider2D[] cols = Physics2D.OverlapBoxAll(center, hitBoxSize, 0f);
+        overlapResults.Clear();
+        if (attackRangeCollider != null && attackRangeCollider.isActiveAndEnabled)
+        {
+            var filter = new ContactFilter2D { useTriggers = true, useLayerMask = false };
+            Physics2D.OverlapCollider(attackRangeCollider, filter, overlapResults);
+        }
+        else
+        {
+            bool facingLeft = playerVisual != null && playerVisual.flipX;
+            float sign = facingLeft ? -1f : 1f;
+            Vector2 center = (Vector2)transform.position + new Vector2(hitBoxOffset.x * sign, hitBoxOffset.y);
+            overlapResults.AddRange(Physics2D.OverlapBoxAll(center, hitBoxSize, 0f));
+        }
+
         hitTargets.Clear();
         bool landedAnyHit = false;
 
-        foreach (Collider2D col in cols)
+        foreach (Collider2D col in overlapResults)
         {
             if (col == null || col.transform.IsChildOf(transform)) continue;
+
+            var lubuHealth = col.GetComponentInParent<LuBuHealth>();
+            if (lubuHealth != null && !lubuHealth.IsDead && hitTargets.Add(lubuHealth))
+            {
+                landedAnyHit = true;
+                lubuHealth.TakeDamage(attackDamage, postureDamage, isHeavy: false);
+                continue;
+            }
 
             var lubu = col.GetComponentInParent<LuBuBossAI>();
             if (lubu != null && hitTargets.Add(lubu))
             {
                 landedAnyHit = true;
-                UnityEngine.Debug.Log($"[PlayerAttack] 第 {comboCounter} 刀普通斩击命中吕布！(预计伤害: {attackDamage})");
                 var bossSr = lubu.GetComponent<SpriteRenderer>();
                 if (bossSr != null) StartCoroutine(FlashTargetRoutine(bossSr));
                 continue;
@@ -375,17 +474,39 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
     IEnumerator FlashTargetRoutine(SpriteRenderer targetSr)
     {
         if (targetSr == null) yield break;
-        Color prev = targetSr.color;
-        targetSr.color = new Color(1f, 0.55f, 0.55f, 1f);
+        targetSr.color = new Color(1f, 0.72f, 0.72f, 1f);
         yield return new WaitForSeconds(0.07f);
-        if (targetSr != null) targetSr.color = prev;
+        if (targetSr != null) targetSr.color = Color.white;
     }
 
-    void OnDrawGizmosSelected()
+    void OnDrawGizmos()
     {
-        float sign = playerVisual != null && playerVisual.flipX ? -1f : 1f;
-        Vector3 center = transform.position + new Vector3(hitBoxOffset.x * sign, hitBoxOffset.y, 0f);
-        Gizmos.color = new Color(0.4f, 0.9f, 1f, 0.65f);
-        Gizmos.DrawWireCube(center, hitBoxSize);
+        if (!showHitBoxGizmo) return;
+        if (playerVisual == null)
+        {
+            var move = GetComponent<TutorialPlayerMovement>();
+            playerVisual = move != null ? move.playerSprite : GetComponentInChildren<SpriteRenderer>();
+        }
+
+        Vector3 center;
+        Vector2 size;
+        if (attackRangeCollider != null)
+        {
+            Bounds b = attackRangeCollider.bounds;
+            center = b.center;
+            size = b.size;
+        }
+        else
+        {
+            float sign = playerVisual != null && playerVisual.flipX ? -1f : 1f;
+            center = transform.position + new Vector3(hitBoxOffset.x * sign, hitBoxOffset.y, 0f);
+            size = hitBoxSize;
+        }
+
+        bool activeFlash = Application.isPlaying && Time.time < hitBoxFlashUntil;
+        Gizmos.color = activeFlash ? new Color(1f, 0.25f, 0.2f, 0.22f) : new Color(0.2f, 0.95f, 1f, 0.14f);
+        Gizmos.DrawCube(center, size);
+        Gizmos.color = activeFlash ? new Color(1f, 0.25f, 0.2f, 0.95f) : new Color(0.2f, 0.95f, 1f, 0.9f);
+        Gizmos.DrawWireCube(center, size);
     }
 }

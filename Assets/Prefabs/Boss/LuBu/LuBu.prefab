@@ -19,6 +19,8 @@ GameObject:
   - component: {fileID: 7182936450123456790}
   - component: {fileID: 7182936450123456791}
   - component: {fileID: 7182936450123456792}
+  - component: {fileID: 7182936450123456793}
+  - component: {fileID: 7182936450123456794}
   m_Layer: 0
   m_Name: LuBu
   m_TagString: Untagged
@@ -294,6 +296,43 @@ MonoBehaviour:
   takeoffDustCount: 10
   landingDustCount: 14
   landingSparkCount: 12
+--- !u!114 &7182936450123456793
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5000000000040008000000000000001, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LuBuHealth
+  maxHealth: 1000
+  maxPosture: 150
+  staggerDuration: 3
+  staggeredDamageMultiplier: 1.5
+  postureRegenDelay: 3.5
+  postureRegenRate: 18
+  retryKey: 114
+--- !u!114 &7182936450123456794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5000000000040008000000000000002, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LuBuBossHUD
+  bossTitle: LU BU, WARLORD OF RUIN
+  staggerText: "STAGGERED  \xB7  BONUS DAMAGE"
+  defeatTitle: BOSS DEFEATED
+  retryHint: PRESS R TO RETRY
+  trailDelay: 0.25
+  trailDrainSpeed: 0.55
 --- !u!114 &1742348750436081779
 MonoBehaviour:
   m_ObjectHideFlags: 0
