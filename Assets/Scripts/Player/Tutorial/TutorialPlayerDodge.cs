@@ -15,8 +15,8 @@ using UnityEngine;
 public sealed class TutorialPlayerDodge : MonoBehaviour
 {
     [Header("Dodge Feel (短距后撤步)")]
-    [Min(.01f)] public float distance = 1.0f;
-    [Min(.02f)] public float duration = .14f;
+    [Min(.01f)] public float distance = 0.65f;
+    [Min(.02f)] public float duration = .13f;
     [Min(0)] public float cooldown = .45f;
     [Min(0)] public float invincibleDuration = .14f;
     [Min(0)] public float inputBufferTime = .12f;
@@ -61,10 +61,18 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
     [Min(0)] public float hitKnockbackDuration = .08f;
 
     public bool IsDodging => isActiveAndEnabled && remaining > 0;
-    public bool IsInvincible => IsDodging && elapsed < Mathf.Min(invincibleDuration, duration);
+    public bool IsInvincible => (IsDodging && elapsed < Mathf.Min(invincibleDuration, duration)) || externalInvincible;
     public float CooldownRemaining => Mathf.Max(0, readyAt - Time.time);
     /// <summary>True after a Perfect Dodge until consumed by the next normal attack or timer expires.</summary>
     public bool HasEmpoweredAttack => empoweredRemaining > 0f;
+    public float TimeSincePerfectDodge => Time.unscaledTime - lastPerfectDodgeAt;
+
+    public void SetExternalInvincible(bool value) => externalInvincible = value;
+
+    public void SpawnTrailGhost(Color tint, float life)
+    {
+        if (enableAfterimages) SpawnAfterimage(tint, life);
+    }
 
     public bool ConsumeEmpoweredAttack()
     {
@@ -107,6 +115,7 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
     float knockbackRemaining, knockbackDir;
     bool inSlowMo;
     bool inHitFlash;
+    bool externalInvincible;
     float defaultFixedDeltaTime = 0.02f;
     Coroutine slowMoCoroutine;
     Vector3 lastTrailPos;
@@ -146,7 +155,13 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
             return;
         }
 
-        if (Input.GetMouseButtonDown(1) || (alternateKey != KeyCode.None && Input.GetKeyDown(alternateKey)))
+        bool rightClickReservedForCounter =
+            HasEmpoweredAttack && TimeSincePerfectDodge >= 0.22f &&
+            TryGetComponent<TutorialEmpoweredAttackVFX>(out var empoweredVfx) &&
+            empoweredVfx.isActiveAndEnabled && empoweredVfx.triggerOnRightClick;
+
+        if ((!rightClickReservedForCounter && Input.GetMouseButtonDown(1)) ||
+            (alternateKey != KeyCode.None && Input.GetKeyDown(alternateKey)))
             bufferUntil = Time.time + inputBufferTime;
 
         if (!CanControl()) CancelDodge();

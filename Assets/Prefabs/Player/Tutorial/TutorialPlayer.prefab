@@ -46,6 +46,7 @@ GameObject:
   - component: {fileID: 4923444927628381214}
   - component: {fileID: 3094045175606889500}
   - component: {fileID: 3094045175606889501}
+  - component: {fileID: 3094045175606889502}
   m_Layer: 0
   m_Name: TutorialPlayer
   m_TagString: Player
@@ -189,8 +190,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b7fef484b2861734ca147d67d487cb80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TutorialPlayerDodge
-  distance: 1
-  duration: 0.14
+  distance: 0.65
+  duration: 0.13
   cooldown: 0.45
   invincibleDuration: 0.14
   inputBufferTime: 0.12
@@ -241,8 +242,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3000000000040008000000000000099, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TutorialEmpoweredAttackVFX
+  triggerOnRightClick: 1
+  triggerOnLeftClick: 1
   previewKey: 107
-  autoLockBossRange: 5.5
+  autoLockBossRange: 10
+  stopDistanceFromBoss: 1.35
+  trackDashDuration: 0.1
   bossHitOffset: {x: 0, y: 0.85}
   forwardFallbackOffset: {x: 1.6, y: 0.3}
   glowMaterial: {fileID: 2100000, guid: c2000000000040008000000000000002, type: 2}
@@ -252,8 +257,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: d3000000000040008000000000000002, type: 3}
   slashTint: {r: 1, g: 0.88, b: 1, a: 1}
   slashScale: {x: 1.2, y: 0.82}
-  slashFps: 22
-  secondSlashDelay: 0.08
+  slashFps: 24
+  secondSlashDelay: 0.1
   vortexFrames:
   - {fileID: 21300000, guid: d3000000000040008000000000000010, type: 3}
   - {fileID: 21300000, guid: d3000000000040008000000000000011, type: 3}
@@ -261,9 +266,10 @@ MonoBehaviour:
   - {fileID: 21300000, guid: d3000000000040008000000000000013, type: 3}
   - {fileID: 21300000, guid: d3000000000040008000000000000014, type: 3}
   - {fileID: 21300000, guid: d3000000000040008000000000000015, type: 3}
-  vortexScale: {x: 2.6, y: 2.6}
-  vortexFps: 20
-  vortexStartDelay: 0.15
+  vortexScale: {x: 2.5, y: 2.5}
+  vortexFps: 22
+  vortexStartDelay: 0.21
+  vortexPeakHold: 0.045
   burstFrames:
   - {fileID: 21300000, guid: d3000000000040008000000000000020, type: 3}
   - {fileID: 21300000, guid: d3000000000040008000000000000021, type: 3}
@@ -271,9 +277,56 @@ MonoBehaviour:
   - {fileID: 21300000, guid: d3000000000040008000000000000023, type: 3}
   - {fileID: 21300000, guid: d3000000000040008000000000000024, type: 3}
   - {fileID: 21300000, guid: d3000000000040008000000000000025, type: 3}
-  burstScale: {x: 6.8, y: 1.8}
-  burstFps: 18
-  explosionSparkCount: 20
+  burstScale: {x: 3.8, y: 1.85}
+  burstFps: 20
+  explosionSparkCount: 12
+  slashShakeDuration: 0.09
+  slashShakeStrength: 0.14
+  vortexZoomInRatio: 0.965
+  burstZoomPunchRatio: 1.015
+  zoomRecoverDuration: 0.2
+  burstShakeDuration: 0.25
+  burstShakeStrength: 0.28
+  burstHitstopDuration: 0.06
+--- !u!114 &3094045175606889502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3750438292841403835}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4000000000040008000000000000099, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialPlayerAttack
+  katanaSprite: {fileID: 21300000, guid: e4000000000040008000000000000000, type: 3}
+  handLocalOffset: {x: 0.18, y: -0.05}
+  katanaScale: {x: 1.45, y: 1.45}
+  idleGuardAngle: -32
+  upSwingEndAngle: 88
+  downSwingEndAngle: -78
+  slashArcSprites:
+  - {fileID: 21300000, guid: e4000000000040008000000000000001, type: 3}
+  - {fileID: 21300000, guid: e4000000000040008000000000000002, type: 3}
+  - {fileID: 21300000, guid: e4000000000040008000000000000003, type: 3}
+  - {fileID: 21300000, guid: e4000000000040008000000000000004, type: 3}
+  slashGlowMaterial: {fileID: 2100000, guid: c2000000000040008000000000000002, type: 2}
+  slashColor: {r: 0.86, g: 0.96, b: 1, a: 0.95}
+  slashOffset: {x: 0.95, y: 0.14}
+  slashScale: {x: 1.65, y: 1.45}
+  slashLifetime: 0.18
+  randomAngleJitter: 10
+  swingDuration: 0.22
+  attackCooldown: 0.28
+  holdAfterSwingDuration: 0.18
+  returnToIdleDuration: 0.42
+  inputBufferTime: 0.16
+  hitBoxOffset: {x: 1.05, y: 0.15}
+  hitBoxSize: {x: 1.7, y: 1.35}
+  attackDamage: 10
+  hitShakeDuration: 0.05
+  hitShakeStrength: 0.045
 --- !u!1 &7150800735812670180
 GameObject:
   m_ObjectHideFlags: 0
