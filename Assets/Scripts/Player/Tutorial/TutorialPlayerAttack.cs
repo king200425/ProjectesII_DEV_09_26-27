@@ -54,10 +54,12 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
     public bool showHitBoxInGame = false;
     public int attackDamage = 12;
     public float postureDamage = 10f;
-    [Min(0f)] public float hitShakeDuration = 0.05f;
-    [Min(0f)] public float hitShakeStrength = 0.045f;
+    [Min(0f)] public float hitStopDuration = 0.055f;
+    [Min(0f)] public float hitShakeDuration = 0.075f;
+    [Min(0f)] public float hitShakeStrength = 0.085f;
 
     TutorialPlayerDodge dodge;
+    TutorialEmpoweredAttackVFX counter;
     SpriteRenderer playerVisual;
     CameraShake cameraShake;
 
@@ -84,6 +86,7 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
     void Awake()
     {
         dodge = GetComponent<TutorialPlayerDodge>();
+        counter = GetComponent<TutorialEmpoweredAttackVFX>();
         var move = GetComponent<TutorialPlayerMovement>();
         playerVisual = move != null ? move.playerSprite : GetComponentInChildren<SpriteRenderer>();
         cameraShake = FindFirstObjectByType<CameraShake>();
@@ -134,6 +137,11 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
 
     void Update()
     {
+        if (counter != null && (counter.ClaimedAttackThisFrame || counter.IsTracking))
+        {
+            bufferUntil = 0f;
+            return;
+        }
         if (Time.timeScale <= 0f)
         {
             bufferUntil = 0f;
@@ -313,6 +321,7 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
         comboCounter = (comboCounter % 3) + 1;
 
         StartBladeSwing(upward);
+        CombatHitFeel.PlaySlashWhoosh();
         SpawnRandomSlashArc(upward);
         CheckMeleeHits();
     }
@@ -426,16 +435,20 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
 
         hitTargets.Clear();
         bool landedAnyHit = false;
+        float swingDir = playerVisual != null && playerVisual.flipX ? -1f : 1f;
 
         foreach (Collider2D col in overlapResults)
         {
             if (col == null || col.transform.IsChildOf(transform)) continue;
 
             var lubuHealth = col.GetComponentInParent<LuBuHealth>();
+            // Offensive child colliders are not part of LuBu's damageable body.
+            if (lubuHealth != null && col.gameObject != lubuHealth.gameObject) continue;
             if (lubuHealth != null && !lubuHealth.IsDead && hitTargets.Add(lubuHealth))
             {
                 landedAnyHit = true;
-                lubuHealth.TakeDamage(attackDamage, postureDamage, isHeavy: false);
+                Vector3 contact = col.ClosestPoint(transform.position + new Vector3(swingDir * 0.6f, 0.3f, 0f));
+                lubuHealth.TakeDamage(attackDamage, postureDamage, isHeavy: false, hitPoint: contact, hitDirX: swingDir);
                 continue;
             }
 
@@ -466,6 +479,7 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
 
         if (landedAnyHit)
         {
+            CombatHitFeel.HitStop(hitStopDuration);
             if (cameraShake == null) cameraShake = FindFirstObjectByType<CameraShake>();
             if (cameraShake != null) cameraShake.Shake(hitShakeDuration, hitShakeStrength);
         }
@@ -478,6 +492,13 @@ public sealed class TutorialPlayerAttack : MonoBehaviour
         yield return new WaitForSeconds(0.07f);
         if (targetSr != null) targetSr.color = Color.white;
     }
+
+    void OnApplicationFocus(bool focused)
+    {
+        if (!focused) bufferUntil = 0f;
+    }
+
+    void OnDisable() => bufferUntil = 0f;
 
     void OnDrawGizmos()
     {

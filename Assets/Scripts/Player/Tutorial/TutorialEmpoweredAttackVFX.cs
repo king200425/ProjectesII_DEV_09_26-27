@@ -7,6 +7,7 @@ using UnityEngine;
 /// 2. 6-frame converging vortex (silent tension + camera micro zoom-in + inward-sucking sparks + breath-hold)
 /// 3. 6-frame cross-star explosion (camera zoom punch + heavy shake + hitstop + boss flash + outward sparks)
 /// </summary>
+[DefaultExecutionOrder(-5)]
 [DisallowMultipleComponent]
 public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
 {
@@ -20,6 +21,17 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
     [Min(0.03f)] public float trackDashDuration = 0.10f;
     public Vector2 bossHitOffset = new Vector2(0f, 0.85f);
     public Vector2 forwardFallbackOffset = new Vector2(1.6f, 0.3f);
+
+    [Header("Simple Steel Sword Qi (简洁冷冽剑气 - pixelfx)")]
+    public bool useSimpleSwordQi = true;
+    public Sprite[] swordQiFrames;
+    [Range(12f, 45f)] public float swordQiFps = 28f;
+    public Vector2 swordQiScale = new Vector2(1.35f, 1.35f);
+    public Vector2 swordQiOffset = new Vector2(0f, 0.1f);
+    public float swordQiFirstHitDamage = 20f;
+    public float swordQiFirstHitPosture = 15f;
+    public float swordQiSecondHitDamage = 35f;
+    public float swordQiSecondHitPosture = 30f;
 
     [Header("Glow Material")]
     public Material glowMaterial;
@@ -59,7 +71,7 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
     [Min(0.05f)] public float zoomRecoverDuration = 0.20f;
     [Min(0f)] public float burstShakeDuration = 0.25f;
     [Min(0f)] public float burstShakeStrength = 0.28f;
-    [Min(0f)] public float burstHitstopDuration = 0.06f;
+    [Min(0f)] public float burstHitstopDuration = 0.095f;
 
     TutorialPlayerDodge dodge;
     Rigidbody2D body;
@@ -69,6 +81,11 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
     ParticleSystem sparkSystem;
 
     bool isExecuting;
+    bool isTracking;
+    bool hasInputFocus = true;
+    int claimedInputFrame = -1;
+    public bool IsTracking => isTracking;
+    public bool ClaimedAttackThisFrame => claimedInputFrame == Time.frameCount;
     bool isZooming;
     float baseOrthoSize = 5f;
 
@@ -86,7 +103,7 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
 
     void Update()
     {
-        if (Time.timeScale <= 0f || isExecuting) return;
+        if (!hasInputFocus || Time.timeScale <= 0f || isExecuting) return;
 
         bool hasBuff = dodge != null && dodge.HasEmpoweredAttack;
         bool triggeredByRight = triggerOnRightClick && hasBuff &&
@@ -107,74 +124,137 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
 
     public void TriggerEmpoweredVFX()
     {
-        if (isExecuting) return;
+        if (!isActiveAndEnabled || !hasInputFocus || isExecuting) return;
+        claimedInputFrame = Time.frameCount;
+        if (dodge != null) dodge.CancelDodge();
         StartCoroutine(TrackAndStrikeRoutine());
     }
 
     IEnumerator TrackAndStrikeRoutine()
     {
         isExecuting = true;
+        isTracking = true;
         if (dodge != null) dodge.SetExternalInvincible(true);
-
-        var boss = FindFirstObjectByType<LuBuBossAI>();
-        LuBuHealth bossHealth = null;
-        SpriteRenderer bossRenderer = null;
-        Vector3 impactCenter;
-
-        if (boss != null && Vector2.Distance(transform.position, boss.transform.position) <= autoLockBossRange)
+        try
         {
-            bossHealth = boss.GetComponent<LuBuHealth>();
-            bossRenderer = boss.GetComponent<SpriteRenderer>();
 
-            // Face the boss and dash rapidly right up to him with glowing afterimages.
-            float dx = boss.transform.position.x - transform.position.x;
-            float sideSign = Mathf.Abs(dx) > 0.05f ? Mathf.Sign(dx) : (playerVisual != null && playerVisual.flipX ? -1f : 1f);
-            if (playerVisual != null) playerVisual.flipX = sideSign < 0f;
+            var boss = FindFirstObjectByType<LuBuBossAI>();
+            LuBuHealth bossHealth = null;
+            SpriteRenderer bossRenderer = null;
+            Vector3 impactCenter;
 
-            Vector3 startPos = transform.position;
-            float targetX = boss.transform.position.x - sideSign * stopDistanceFromBoss;
-            Vector3 destPos = new Vector3(targetX, startPos.y, startPos.z);
-
-            if (Mathf.Abs(destPos.x - startPos.x) > 0.2f)
+            if (boss != null && Vector2.Distance(transform.position, boss.transform.position) <= autoLockBossRange)
             {
-                float elapsed = 0f;
-                int ghostsSpawned = 0;
-                while (elapsed < trackDashDuration)
-                {
-                    elapsed += Time.unscaledDeltaTime;
-                    float t = Mathf.Clamp01(elapsed / Mathf.Max(0.02f, trackDashDuration));
-                    float eased = 1f - (1f - t) * (1f - t);
-                    Vector3 nextPos = Vector3.Lerp(startPos, destPos, eased);
-                    if (body != null)
-                    {
-                        body.linearVelocity = Vector2.zero;
-                        body.position = nextPos;
-                    }
-                    transform.position = nextPos;
+                bossHealth = boss.GetComponent<LuBuHealth>();
+                bossRenderer = boss.GetComponent<SpriteRenderer>();
 
-                    if (dodge != null && ghostsSpawned < 4 && t >= ghostsSpawned * 0.25f)
+                // Face the boss and dash rapidly right up to him with glowing afterimages.
+                float dx = boss.transform.position.x - transform.position.x;
+                float sideSign = Mathf.Abs(dx) > 0.05f ? Mathf.Sign(dx) : (playerVisual != null && playerVisual.flipX ? -1f : 1f);
+                if (playerVisual != null) playerVisual.flipX = sideSign < 0f;
+
+                Vector3 startPos = transform.position;
+                float targetX = boss.transform.position.x - sideSign * stopDistanceFromBoss;
+                Vector3 destPos = new Vector3(targetX, startPos.y, startPos.z);
+
+                if (Mathf.Abs(destPos.x - startPos.x) > 0.2f)
+                {
+                    float elapsed = 0f;
+                    int ghostsSpawned = 0;
+                    while (elapsed < trackDashDuration)
                     {
-                        ghostsSpawned++;
-                        Color c = (ghostsSpawned % 2 == 0) ? dodge.empoweredTrailGoldColor : dodge.empoweredTrailColor;
-                        dodge.SpawnTrailGhost(c, 0.26f);
+                        elapsed += Time.unscaledDeltaTime;
+                        float t = Mathf.Clamp01(elapsed / Mathf.Max(0.02f, trackDashDuration));
+                        float eased = 1f - (1f - t) * (1f - t);
+                        Vector3 nextPos = Vector3.Lerp(startPos, destPos, eased);
+                        if (body != null)
+                        {
+                            body.linearVelocity = Vector2.zero;
+                            body.position = nextPos;
+                        }
+                        transform.position = nextPos;
+
+                        if (dodge != null && ghostsSpawned < 4 && t >= ghostsSpawned * 0.25f)
+                        {
+                            ghostsSpawned++;
+                            Color c = (ghostsSpawned % 2 == 0) ? dodge.empoweredTrailGoldColor : dodge.empoweredTrailColor;
+                            dodge.SpawnTrailGhost(c, 0.26f);
+                        }
+                        yield return null;
                     }
-                    yield return null;
                 }
+
+                impactCenter = boss.transform.position + (Vector3)bossHitOffset;
+                UnityEngine.Debug.Log("[EmpoweredAttack] 追踪强化反击命中吕布！");
+            }
+            else
+            {
+                float facing = playerVisual != null && playerVisual.flipX ? -1f : 1f;
+                impactCenter = transform.position + new Vector3(forwardFallbackOffset.x * facing, forwardFallbackOffset.y, 0f);
             }
 
-            impactCenter = boss.transform.position + (Vector3)bossHitOffset;
-            UnityEngine.Debug.Log("[EmpoweredAttack] 追踪强化反击命中吕布！");
+            if (dodge != null) dodge.SetExternalInvincible(false);
+            isTracking = false;
+            if (body != null) body.linearVelocity = new Vector2(0f, body.linearVelocity.y);
+
+            if (useSimpleSwordQi && swordQiFrames != null && swordQiFrames.Length > 0)
+                yield return StartCoroutine(PlaySimpleSwordQiRoutine(impactCenter, bossHealth, bossRenderer));
+            else
+                yield return StartCoroutine(PlaySequenceRoutine(impactCenter, bossHealth, bossRenderer));
         }
-        else
+        finally
         {
-            float facing = playerVisual != null && playerVisual.flipX ? -1f : 1f;
-            impactCenter = transform.position + new Vector3(forwardFallbackOffset.x * facing, forwardFallbackOffset.y, 0f);
+            ReleaseCounterControl();
+        }
+    }
+
+    IEnumerator PlaySimpleSwordQiRoutine(Vector3 center, LuBuHealth bossHealth, SpriteRenderer bossRenderer)
+    {
+        int order = (playerVisual != null ? playerVisual.sortingOrder : 10) + 6;
+        int layerId = playerVisual != null ? playerVisual.sortingLayerID : 0;
+        float facing = playerVisual != null && playerVisual.flipX ? -1f : 1f;
+
+        var go = new GameObject("Empowered_SteelSwordQi");
+        go.transform.SetPositionAndRotation(center + new Vector3(swordQiOffset.x * facing, swordQiOffset.y, 0f), Quaternion.identity);
+        go.transform.localScale = new Vector3(swordQiScale.x * facing, swordQiScale.y, 1f);
+
+        var sr = go.AddComponent<SpriteRenderer>();
+        sr.color = Color.white;
+        sr.sortingLayerID = layerId;
+        sr.sortingOrder = order;
+
+        CombatHitFeel.PlaySlashWhoosh();
+
+        float frameStep = 1f / Mathf.Max(1f, swordQiFps);
+        for (int i = 0; i < swordQiFrames.Length; i++)
+        {
+            sr.sprite = swordQiFrames[i];
+
+            // Frame 1: First downward steel slash connects!
+            if (i == 1)
+            {
+                TriggerShake(slashShakeDuration, slashShakeStrength);
+                if (bossHealth != null)
+                    bossHealth.TakeDamage(swordQiFirstHitDamage, swordQiFirstHitPosture, isHeavy: false, hitPoint: center, hitDirX: facing);
+                else if (bossRenderer != null)
+                    StartCoroutine(FlashBossRoutine(bossRenderer, Color.white, 0.06f));
+            }
+            // Frame 4: Crossing return slash connects with heavy punch + hit-stop!
+            else if (i == 4)
+            {
+                TriggerShake(burstShakeDuration, burstShakeStrength * 0.85f);
+                if (burstHitstopDuration > 0f)
+                    CombatHitFeel.HitStop(burstHitstopDuration);
+                if (bossHealth != null)
+                    bossHealth.TakeDamage(swordQiSecondHitDamage, swordQiSecondHitPosture, isHeavy: true, hitPoint: center, hitDirX: facing);
+                else if (bossRenderer != null)
+                    StartCoroutine(FlashBossRoutine(bossRenderer, Color.white, 0.10f));
+            }
+
+            yield return new WaitForSecondsRealtime(frameStep);
         }
 
-        if (dodge != null) dodge.SetExternalInvincible(false);
-        isExecuting = false;
-
-        yield return StartCoroutine(PlaySequenceRoutine(impactCenter, bossHealth, bossRenderer));
+        Destroy(go);
     }
 
     IEnumerator PlaySequenceRoutine(Vector3 center, LuBuHealth bossHealth, SpriteRenderer bossRenderer)
@@ -193,22 +273,23 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
 
         if (slashFrames != null && slashFrames.Length > 0)
         {
-            // Slash 1 -> Shake #1 + boss damage & flash
+            float hitDir = playerVisual != null && playerVisual.flipX ? -1f : 1f;
+            // Slash 1 -> Shake #1 + boss damage & pure-white flash
             StartCoroutine(PlaySpriteBurst(
                 "EmpoweredSlash_1", slashFrames, center + new Vector3(Random.Range(-0.12f, 0.12f), Random.Range(-0.12f, 0.12f), 0f),
                 slashScale, angle1, slashFps, slashTint, layerId, order));
             TriggerShake(slashShakeDuration, slashShakeStrength);
-            if (bossHealth != null) bossHealth.TakeDamage(slashDamage, slashPostureDamage, isHeavy: false);
+            if (bossHealth != null) bossHealth.TakeDamage(slashDamage, slashPostureDamage, isHeavy: false, hitPoint: center, hitDirX: hitDir);
             else if (bossRenderer != null) StartCoroutine(FlashBossRoutine(bossRenderer, new Color(1f, 0.72f, 1f, 1f), 0.06f));
 
             yield return new WaitForSecondsRealtime(secondSlashDelay);
 
-            // Slash 2 -> Shake #2 + boss damage & flash
+            // Slash 2 -> Shake #2 + boss damage & pure-white flash
             StartCoroutine(PlaySpriteBurst(
                 "EmpoweredSlash_2", slashFrames, center + new Vector3(Random.Range(-0.14f, 0.14f), Random.Range(-0.14f, 0.14f), 0f),
                 slashScale, angle2, slashFps, slashTint, layerId, order + 1));
             TriggerShake(slashShakeDuration * 1.15f, slashShakeStrength * 1.15f);
-            if (bossHealth != null) bossHealth.TakeDamage(slashDamage, slashPostureDamage, isHeavy: false);
+            if (bossHealth != null) bossHealth.TakeDamage(slashDamage, slashPostureDamage, isHeavy: false, hitPoint: center, hitDirX: hitDir);
             else if (bossRenderer != null) StartCoroutine(FlashBossRoutine(bossRenderer, Color.white, 0.06f));
         }
 
@@ -227,13 +308,14 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
                 vortexScale, 0f, vortexFps, Color.white, layerId, order + 1, vortexPeakHold));
         }
 
-        // ===== STAGE 3: Seamless Cross-Star Detonation (Smooth Zoom Punch + Heavy Shake + Hitstop + Big Damage) =====
+        // ===== STAGE 3: Seamless Cross-Star Detonation (Smooth Zoom Punch + Heavy Shake + True Hitstop + Big Damage) =====
         StartCoroutine(ZoomPunchAndRecoverRoutine());
         TriggerShake(burstShakeDuration, burstShakeStrength);
         if (burstHitstopDuration > 0f)
-            StartCoroutine(HitstopRoutine(burstHitstopDuration));
+            CombatHitFeel.HitStop(burstHitstopDuration);
+        float burstDir = playerVisual != null && playerVisual.flipX ? -1f : 1f;
         if (bossHealth != null)
-            bossHealth.TakeDamage(burstDamage, burstPostureDamage, isHeavy: true);
+            bossHealth.TakeDamage(burstDamage, burstPostureDamage, isHeavy: true, hitPoint: center, hitDirX: burstDir);
         else if (bossRenderer != null)
             StartCoroutine(FlashBossRoutine(bossRenderer, new Color(1f, 0.85f, 1f, 1f), 0.11f));
         EmitExplosionSparks(center, layerId, order + 3);
@@ -421,9 +503,29 @@ public sealed class TutorialEmpoweredAttackVFX : MonoBehaviour
         }
     }
 
-    void OnDisable()
+    void ReleaseCounterControl()
     {
+        if (isTracking && body != null) body.linearVelocity = new Vector2(0f, body.linearVelocity.y);
+        isTracking = false;
         isExecuting = false;
+        if (dodge != null) dodge.SetExternalInvincible(false);
+    }
+
+    void OnEnable() => hasInputFocus = Application.isFocused;
+
+    void OnApplicationFocus(bool focused)
+    {
+        hasInputFocus = focused;
+        if (!focused) CancelCounter();
+    }
+
+    void OnDisable() => CancelCounter();
+
+    void CancelCounter()
+    {
+        StopAllCoroutines();
+        ReleaseCounterControl();
+        claimedInputFrame = -1;
         if (isZooming && mainCamera != null && mainCamera.orthographic)
         {
             mainCamera.orthographicSize = baseOrthoSize;

@@ -134,6 +134,8 @@ public sealed class LuBuBossAI : MonoBehaviour
         EnterState(State.Idle);
     }
 
+    float EffectiveWorldScale => TimeSlow.WorldScale * CombatHitFeel.EnemyTimeScale;
+
     void FixedUpdate()
     {
         if (body == null || body.bodyType != RigidbodyType2D.Dynamic) return;
@@ -144,7 +146,7 @@ public sealed class LuBuBossAI : MonoBehaviour
         }
         else
         {
-            float ws = Mathf.Clamp(TimeSlow.WorldScale, 0.01f, 1f);
+            float ws = Mathf.Clamp(EffectiveWorldScale, 0.01f, 1f);
             body.gravityScale = defaultGravityScale * ws * ws;
             body.linearVelocity = new Vector2(0f, body.linearVelocity.y);
         }
@@ -154,9 +156,9 @@ public sealed class LuBuBossAI : MonoBehaviour
     {
         if (Time.timeScale <= 0f) return;
 
-        // Keep Lu Bu synced with TimeSlow.WorldScale (Q skill & Perfect Dodge slow-mo).
+        // Keep Lu Bu synced with TimeSlow.WorldScale * CombatHitFeel.EnemyTimeScale (decoupled slow-mo).
         if (CurrentState != State.ComboAttacking && animator != null)
-            animator.speed = TimeSlow.WorldScale;
+            animator.speed = EffectiveWorldScale;
 
         if (target == null)
         {
@@ -236,7 +238,7 @@ public sealed class LuBuBossAI : MonoBehaviour
     void UpdateStaggered()
     {
         PlayLocomotionState(IdleStateHash);
-        stateTimer += Time.deltaTime * TimeSlow.WorldScale;
+        stateTimer += Time.deltaTime * EffectiveWorldScale;
         if (stateTimer >= currentRecoveryDuration)
             EnterState(State.Idle);
     }
@@ -363,7 +365,7 @@ public sealed class LuBuBossAI : MonoBehaviour
         PlayLocomotionState(WalkStateHash);
 
         float dir = Mathf.Sign(dx);
-        float step = Mathf.Min(moveSpeed * Time.deltaTime * TimeSlow.WorldScale, absDx - attackRange * 0.9f);
+        float step = Mathf.Min(moveSpeed * Time.deltaTime * EffectiveWorldScale, absDx - attackRange * 0.9f);
         if (step > 0f)
             MoveHorizontal(dir, step);
     }
@@ -375,7 +377,7 @@ public sealed class LuBuBossAI : MonoBehaviour
 
         if (absDx >= jumpMinRange && absDx <= jumpMaxRange && dy <= maxVerticalDiff)
         {
-            farRangeTimer += Time.deltaTime * TimeSlow.WorldScale;
+            farRangeTimer += Time.deltaTime * EffectiveWorldScale;
             if (farRangeTimer >= jumpDistanceHoldTime)
             {
                 farRangeTimer = 0f;
@@ -387,7 +389,7 @@ public sealed class LuBuBossAI : MonoBehaviour
         }
         else
         {
-            farRangeTimer = Mathf.Max(0f, farRangeTimer - Time.deltaTime * TimeSlow.WorldScale * 2f);
+            farRangeTimer = Mathf.Max(0f, farRangeTimer - Time.deltaTime * EffectiveWorldScale * 2f);
         }
 
         return false;
@@ -395,7 +397,7 @@ public sealed class LuBuBossAI : MonoBehaviour
 
     void UpdateJumpAnticipation()
     {
-        stateTimer += Time.deltaTime * TimeSlow.WorldScale;
+        stateTimer += Time.deltaTime * EffectiveWorldScale;
         if (stateTimer >= jumpAnticipationDuration)
             EnterState(State.JumpAirborne);
     }
@@ -404,7 +406,7 @@ public sealed class LuBuBossAI : MonoBehaviour
     {
         jumpFalling = false;
         jumpAirTimer = 0f;
-        float ws = Mathf.Clamp(TimeSlow.WorldScale, 0.01f, 1f);
+        float ws = Mathf.Clamp(EffectiveWorldScale, 0.01f, 1f);
         lastJumpWorldScale = ws;
 
         float gUp = Mathf.Abs(Physics2D.gravity.y) * defaultGravityScale;
@@ -433,7 +435,7 @@ public sealed class LuBuBossAI : MonoBehaviour
 
     void FixedUpdateJumpAirborne()
     {
-        float ws = Mathf.Clamp(TimeSlow.WorldScale, 0.01f, 1f);
+        float ws = Mathf.Clamp(EffectiveWorldScale, 0.01f, 1f);
         if (!Mathf.Approximately(ws, lastJumpWorldScale))
         {
             float ratio = ws / Mathf.Max(0.01f, lastJumpWorldScale);
@@ -472,14 +474,14 @@ public sealed class LuBuBossAI : MonoBehaviour
     void UpdateJumpAirborne()
     {
         // Safety fallback in case physics fails to detect ground.
-        stateTimer += Time.deltaTime * TimeSlow.WorldScale;
+        stateTimer += Time.deltaTime * EffectiveWorldScale;
         if (stateTimer > 2.5f)
             EnterState(State.JumpLand);
     }
 
     void UpdateJumpLand()
     {
-        stateTimer += Time.deltaTime * TimeSlow.WorldScale;
+        stateTimer += Time.deltaTime * EffectiveWorldScale;
         if (stateTimer >= jumpLandDuration)
             EnterState(State.Recover);
     }
@@ -553,14 +555,14 @@ public sealed class LuBuBossAI : MonoBehaviour
 
     void UpdateWindup()
     {
-        stateTimer += Time.deltaTime * TimeSlow.WorldScale;
+        stateTimer += Time.deltaTime * EffectiveWorldScale;
         if (stateTimer >= attackWindup)
             EnterState(State.ComboAttacking);
     }
 
     void UpdateComboAttacking()
     {
-        stateTimer += Time.deltaTime * TimeSlow.WorldScale;
+        stateTimer += Time.deltaTime * EffectiveWorldScale;
         AnimatorStateInfo info = animator.GetCurrentAnimatorStateInfo(0);
         bool inAttack1Or2 = info.shortNameHash == AttackStateHash;
         bool inAttack3 = info.shortNameHash == Attack3StateHash;
@@ -568,8 +570,8 @@ public sealed class LuBuBossAI : MonoBehaviour
         if (inAttack1Or2 || inAttack3)
             hasEnteredAttackAnim = true;
 
-        // Slow down only the 2 fast opening slashes for tutorial readability; also respect TimeSlow.WorldScale.
-        animator.speed = (inAttack1Or2 ? normalComboAnimSpeed : 1f) * TimeSlow.WorldScale;
+        // Slow down only the 2 fast opening slashes for tutorial readability; also respect decoupled enemy slow-mo.
+        animator.speed = (inAttack1Or2 ? normalComboAnimSpeed : 1f) * EffectiveWorldScale;
 
         if (inAttack3 && refaceOnThirdAttack && !refacedThird)
         {
@@ -592,7 +594,7 @@ public sealed class LuBuBossAI : MonoBehaviour
     void UpdateRecover()
     {
         PlayLocomotionState(IdleStateHash);
-        stateTimer += Time.deltaTime * TimeSlow.WorldScale;
+        stateTimer += Time.deltaTime * EffectiveWorldScale;
 
         if (stateTimer >= turnDelayAfterCombo)
             FaceTarget();

@@ -20,6 +20,8 @@ public sealed class TutorialPlayerMovement : MonoBehaviour
     Rigidbody2D rb;
     Animator animator;
     TutorialPlayerDodge dodge;
+    TutorialEmpoweredAttackVFX counter;
+    bool hasInputFocus = true;
     Transform bossTarget;
     float horizontal;
 
@@ -28,6 +30,7 @@ public sealed class TutorialPlayerMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponentInChildren<Animator>();
         dodge = GetComponent<TutorialPlayerDodge>();
+        counter = GetComponent<TutorialEmpoweredAttackVFX>();
     }
 
     void Start()
@@ -43,7 +46,7 @@ public sealed class TutorialPlayerMovement : MonoBehaviour
 
     void Update()
     {
-        if (Time.timeScale <= 0f) { horizontal = 0f; return; }
+        if (!hasInputFocus || Time.timeScale <= 0f) { horizontal = 0f; return; }
 
         horizontal = (Input.GetKey(KeyCode.D) ? 1f : 0f) -
                      (Input.GetKey(KeyCode.A) ? 1f : 0f);
@@ -81,7 +84,25 @@ public sealed class TutorialPlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
+        if (!hasInputFocus) { ClearMovement(); return; }
+        if (counter != null && counter.IsTracking) return;
         if (dodge != null && dodge.IsDodging) return;
         rb.linearVelocity = new Vector2(horizontal * moveSpeed, rb.linearVelocity.y);
     }
+
+    void ClearMovement()
+    {
+        horizontal = 0f;
+        if (rb != null) rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+    }
+
+    void OnEnable() => hasInputFocus = Application.isFocused;
+
+    void OnApplicationFocus(bool focused)
+    {
+        hasInputFocus = focused;
+        ClearMovement();
+    }
+
+    void OnDisable() => ClearMovement();
 }

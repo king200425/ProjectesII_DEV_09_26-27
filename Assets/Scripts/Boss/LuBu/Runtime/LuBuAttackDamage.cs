@@ -107,7 +107,7 @@ public sealed class LuBuAttackDamage : MonoBehaviour
             return;
         }
         Advance(Mathf.Min(remainingStep,
-            stepDistance * Time.deltaTime * TimeSlow.WorldScale / Mathf.Max(0.01f, stepDuration)));
+            stepDistance * Time.deltaTime * TimeSlow.WorldScale * CombatHitFeel.EnemyTimeScale / Mathf.Max(0.01f, stepDuration)));
     }
 
     void Advance(float requested)

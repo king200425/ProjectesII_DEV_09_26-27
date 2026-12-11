@@ -41,10 +41,19 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
     public Vector2 perfectDodgeVfxScale = new Vector2(2.3f, 0.95f);
     public Vector2 perfectDodgeVfxOffset = new Vector2(0f, 0.2f);
     [Range(0, 40)] public int perfectDodgeSparkCount = 18;
+    [Header("Decoupled Slow-Mo (0.1x 骤降→逐步提速→玩家先恢复敌人后恢复)")]
     public bool enablePerfectDodgeSlowMo = true;
-    [Range(.05f, 1f)] public float perfectDodgeTimeScale = .20f;
-    [Min(0)] public float perfectDodgeSlowDuration = .55f;
-    [Min(0)] public float perfectDodgeSlowRecoverDuration = .13f;
+    [Range(.05f, 1f)] public float perfectDodgeTimeScale = .10f;
+    [Min(0)] public float perfectDodgeSlowDuration = .10f;
+    [Min(0.05f)] public float perfectDodgeSlowRecoverDuration = .28f;
+    [Range(.05f, 1f)] public float enemyDecoupledSlowScale = .22f;
+    [Min(0)] public float enemyExtraSlowDuration = .52f;
+    [Min(0.05f)] public float enemySlowRecoverDuration = .25f;
+
+    [Header("Pinned Decoy & Trajectory Streak (原地虚影 + 钉屏位移轨迹)")]
+    public Color pinnedDecoyColor = new Color(.55f, .96f, 1f, .92f);
+    [Min(0.1f)] public float pinnedDecoyLifetime = .68f;
+    [Min(0.1f)] public float pinnedTrajectoryLifetime = .58f;
 
     [Header("Post-Perfect-Dodge Empowered Trail (闪避结束后强化拖影)")]
     [Tooltip("How long the empowered trail & next-attack buff lasts after a Perfect Dodge.")]
@@ -101,6 +110,8 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
 
     Rigidbody2D body;
     TutorialPlayerMovement movement;
+    TutorialEmpoweredAttackVFX counter;
+    bool hasInputFocus = true;
     SpriteRenderer visual;
     ParticleSystem dodgeSparkSystem;
     Color originalSpriteColor = Color.white;
@@ -113,12 +124,13 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
     int empoweredTrailToggle;
     float lastPerfectDodgeAt = -10f;
     float knockbackRemaining, knockbackDir;
-    bool inSlowMo;
     bool inHitFlash;
     bool externalInvincible;
-    float defaultFixedDeltaTime = 0.02f;
-    Coroutine slowMoCoroutine;
     Vector3 lastTrailPos;
+    Vector3 dodgeStartPos;
+    LineRenderer activeTrajectoryLine;
+    float trajectoryAge;
+    bool trackingTrajectory;
 
     CollisionDetectionMode2D previousCollisionMode;
     readonly List<RaycastHit2D> hits = new List<RaycastHit2D>();
@@ -127,9 +139,9 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
 
     void Awake()
     {
-        defaultFixedDeltaTime = Time.fixedDeltaTime;
         body = GetComponent<Rigidbody2D>();
         movement = GetComponent<TutorialPlayerMovement>();
+        counter = GetComponent<TutorialEmpoweredAttackVFX>();
         visual = movement != null ? movement.playerSprite : GetComponentInChildren<SpriteRenderer>();
         if (visual != null) originalSpriteColor = visual.color;
         lastTrailPos = transform.position;
@@ -137,25 +149,29 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
 
     void Update()
     {
+        if (!hasInputFocus) return;
         float unscaledDt = Time.unscaledDeltaTime;
-        float vfxDt = inSlowMo ? unscaledDt * perfectDodgeVfxSlowMultiplier : unscaledDt;
+        bool slowActive = CombatHitFeel.IsInSlowMo;
+        float vfxDt = slowActive ? unscaledDt * perfectDodgeVfxSlowMultiplier : unscaledDt;
 
         UpdateGhosts(unscaledDt);
         UpdatePerfectDodgeVfx(vfxDt);
+        UpdatePinnedTrajectory(unscaledDt);
 
         if (dodgeSparkSystem != null)
         {
             var sparkMain = dodgeSparkSystem.main;
-            sparkMain.simulationSpeed = inSlowMo ? perfectDodgeVfxSlowMultiplier : 1f;
+            sparkMain.simulationSpeed = slowActive ? perfectDodgeVfxSlowMultiplier : 1f;
         }
 
-        if (Time.timeScale <= 0f && !inSlowMo)
+        if (Time.timeScale <= 0f && !slowActive && !CombatHitFeel.IsInHitStop)
         {
             bufferUntil = 0f;
             return;
         }
 
         bool rightClickReservedForCounter =
+            (counter != null && (counter.ClaimedAttackThisFrame || counter.IsTracking)) ||
             HasEmpoweredAttack && TimeSincePerfectDodge >= 0.22f &&
             TryGetComponent<TutorialEmpoweredAttackVFX>(out var empoweredVfx) &&
             empoweredVfx.isActiveAndEnabled && empoweredVfx.triggerOnRightClick;
@@ -216,7 +232,7 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
 
     public bool TryDodge(float horizontal)
     {
-        if (!CanControl() || (Time.timeScale <= 0f && !inSlowMo) || IsDodging || Time.time < readyAt)
+        if (!hasInputFocus || (counter != null && (counter.IsTracking || counter.ClaimedAttackThisFrame)) || !CanControl() || (Time.timeScale <= 0f && !CombatHitFeel.IsInSlowMo && !CombatHitFeel.IsInHitStop) || IsDodging || Time.time < readyAt)
             return false;
 
         bool hasInput = Mathf.Abs(horizontal) > .01f;
@@ -232,6 +248,7 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
         readyAt = Time.time + remaining + Mathf.Max(0f, cooldown);
         afterimageTimer = 0f;
         knockbackRemaining = 0f;
+        dodgeStartPos = transform.position;
 
         previousCollisionMode = body.collisionDetectionMode;
         body.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
@@ -243,6 +260,11 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
 
     void FixedUpdate()
     {
+        if (!hasInputFocus || (counter != null && counter.IsTracking))
+        {
+            CancelDodge();
+            return;
+        }
         if (bufferUntil >= Time.time)
         {
             float inputX = (Input.GetKey(KeyCode.D) ? 1f : 0f) - (Input.GetKey(KeyCode.A) ? 1f : 0f);
@@ -292,29 +314,112 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
         if (Time.unscaledTime - lastPerfectDodgeAt < 0.22f) return;
         lastPerfectDodgeAt = Time.unscaledTime;
 
-        UnityEngine.Debug.Log($"[Dodge] 完美闪避了{attackLabel}！（下一次普攻已强化）");
+        // 1. Layer 5: Fire 3-layer Perfect Dodge SFX at the exact moment time drops to 0.1x!
+        CombatHitFeel.PlayPerfectDodgeChime();
 
-        // 1. Spawn the 8-frame glowing pixel cross-burst VFX + crisp spark burst right at the player.
+        // 2. Layers 1-3: Decoupled slow-mo (0.1x snap -> player ramps up first -> boss stays slowed longer!).
+        if (enablePerfectDodgeSlowMo)
+        {
+            CombatHitFeel.DecoupledPerfectDodgeSlowMo(
+                perfectDodgeTimeScale,
+                perfectDodgeSlowDuration,
+                perfectDodgeSlowRecoverDuration,
+                enemyDecoupledSlowScale,
+                enemyExtraSlowDuration,
+                enemySlowRecoverDuration);
+        }
+
+        // 3. Layer 4: Pin glowing decoy silhouette at the dodge spot + nail displacement trajectory into screen!
+        SpawnPinnedDecoy();
+        StartPinnedTrajectory(dodgeStartPos, transform.position);
+
+        // 4. Spawn the 8-frame glowing pixel cross-burst VFX + crisp spark burst.
         SpawnPerfectDodgeVfx();
         EmitPerfectDodgeSparks();
 
-        // 2. Activate empowered post-dodge trail (ready for future empowered normal attack).
+        // 5. Activate empowered post-dodge trail (ready for tracking counter-attack).
         empoweredRemaining = empoweredDuration;
         empoweredTrailTimer = 0f;
         lastTrailPos = transform.position;
+    }
 
-        if (enableAfterimages)
+    void SpawnPinnedDecoy()
+    {
+        if (!enableAfterimages || visual == null || visual.sprite == null) return;
+        // Leave a luminous glowing silhouette pinned right where the blade missed!
+        var go = new GameObject("PerfectDodge_PinnedDecoy");
+        go.transform.SetPositionAndRotation(visual.transform.position, visual.transform.rotation);
+        go.transform.localScale = visual.transform.lossyScale;
+        var sr = go.AddComponent<SpriteRenderer>();
+        sr.sprite = visual.sprite;
+        sr.flipX = visual.flipX;
+        sr.flipY = visual.flipY;
+        if (perfectDodgeGlowMaterial != null) sr.sharedMaterial = perfectDodgeGlowMaterial;
+        sr.color = pinnedDecoyColor;
+        sr.sortingLayerID = visual.sortingLayerID;
+        sr.sortingOrder = visual.sortingOrder - 1;
+
+        var ghost = new GhostInstance
         {
-            SpawnAfterimage(empoweredTrailColor, empoweredTrailLifetime * 1.35f);
-            SpawnAfterimage(empoweredTrailGoldColor, empoweredTrailLifetime);
+            go = go,
+            renderer = sr,
+            baseColor = pinnedDecoyColor,
+            age = 0f,
+            duration = pinnedDecoyLifetime,
+            active = true
+        };
+        ghostPool.Add(ghost);
+    }
+
+    void StartPinnedTrajectory(Vector3 startWorld, Vector3 currentWorld)
+    {
+        if (activeTrajectoryLine == null)
+        {
+            var go = new GameObject("PerfectDodge_Trajectory");
+            activeTrajectoryLine = go.AddComponent<LineRenderer>();
+            activeTrajectoryLine.useWorldSpace = true;
+            activeTrajectoryLine.positionCount = 2;
+            activeTrajectoryLine.numCapVertices = 2;
+            activeTrajectoryLine.material = perfectDodgeGlowMaterial != null
+                ? perfectDodgeGlowMaterial
+                : new Material(Shader.Find("Sprites/Default"));
+            activeTrajectoryLine.sortingLayerID = visual != null ? visual.sortingLayerID : 0;
+            activeTrajectoryLine.sortingOrder = (visual != null ? visual.sortingOrder : 10) + 2;
         }
 
-        // 3. Clear, silky-smooth slow-mo on Perfect Dodge (no gray full-screen overlay).
-        if (enablePerfectDodgeSlowMo && Time.timeScale > 0f)
+        Vector3 offset = new Vector3(0f, 0.2f, 0f);
+        activeTrajectoryLine.enabled = true;
+        activeTrajectoryLine.SetPosition(0, startWorld + offset);
+        activeTrajectoryLine.SetPosition(1, currentWorld + offset);
+        activeTrajectoryLine.startWidth = 0.08f;
+        activeTrajectoryLine.endWidth = 0.22f;
+        activeTrajectoryLine.startColor = new Color(0.45f, 0.92f, 1f, 0.95f);
+        activeTrajectoryLine.endColor = new Color(1f, 0.96f, 0.85f, 1f);
+        trajectoryAge = 0f;
+        trackingTrajectory = true;
+    }
+
+    void UpdatePinnedTrajectory(float unscaledDt)
+    {
+        if (activeTrajectoryLine == null || !activeTrajectoryLine.enabled) return;
+
+        // Keep extending the endpoint until the dodge step finishes, then nail it in place!
+        if (trackingTrajectory)
         {
-            if (slowMoCoroutine != null) StopCoroutine(slowMoCoroutine);
-            slowMoCoroutine = StartCoroutine(PerfectDodgeSlowMoRoutine());
+            activeTrajectoryLine.SetPosition(1, transform.position + new Vector3(0f, 0.2f, 0f));
+            if (!IsDodging) trackingTrajectory = false;
         }
+
+        trajectoryAge += unscaledDt;
+        float t = Mathf.Clamp01(trajectoryAge / Mathf.Max(0.05f, pinnedTrajectoryLifetime));
+        float alpha = (1f - t) * (1f - t);
+        activeTrajectoryLine.startColor = new Color(0.45f, 0.92f, 1f, 0.95f * alpha);
+        activeTrajectoryLine.endColor = new Color(1f, 0.96f, 0.85f, alpha);
+        activeTrajectoryLine.startWidth = 0.08f * (1f - t * 0.6f);
+        activeTrajectoryLine.endWidth = 0.22f * (1f - t * 0.7f);
+
+        if (t >= 1f)
+            activeTrajectoryLine.enabled = false;
     }
 
     /// <summary>Called when an attack hits the player while invincible (tutorial practice feedback).</summary>
@@ -458,37 +563,6 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
         }
     }
 
-    IEnumerator PerfectDodgeSlowMoRoutine()
-    {
-        inSlowMo = true;
-        float targetScale = Mathf.Clamp(perfectDodgeTimeScale, 0.05f, 1f);
-        Time.timeScale = targetScale;
-        Time.fixedDeltaTime = defaultFixedDeltaTime * Time.timeScale;
-
-        yield return new WaitForSecondsRealtime(perfectDodgeSlowDuration);
-
-        // Smoothly ramp back to 1.0x speed so exiting slow-mo feels cinematic.
-        float recover = Mathf.Max(0.01f, perfectDodgeSlowRecoverDuration);
-        float elapsedRecover = 0f;
-        while (elapsedRecover < recover)
-        {
-            if (Time.timeScale <= 0f) break; // Respect pause menu.
-            elapsedRecover += Time.unscaledDeltaTime;
-            float t = Mathf.Clamp01(elapsedRecover / recover);
-            Time.timeScale = Mathf.Lerp(targetScale, 1f, t * t);
-            Time.fixedDeltaTime = defaultFixedDeltaTime * Time.timeScale;
-            yield return null;
-        }
-
-        if (Time.timeScale > 0f)
-        {
-            Time.timeScale = 1f;
-            Time.fixedDeltaTime = defaultFixedDeltaTime;
-        }
-        inSlowMo = false;
-        slowMoCoroutine = null;
-    }
-
     IEnumerator HitFlashRoutine()
     {
         inHitFlash = true;
@@ -559,29 +633,25 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
             body.collisionDetectionMode = previousCollisionMode;
         }
         remaining = 0f;
+        knockbackRemaining = 0f;
         elapsed = 0f;
         bufferUntil = 0f;
         if (visual != null && !inHitFlash) visual.color = originalSpriteColor;
     }
 
+    void OnEnable() => hasInputFocus = Application.isFocused;
+
+    void OnApplicationFocus(bool focused)
+    {
+        hasInputFocus = focused;
+        if (!focused) CancelDodge();
+    }
+
     void OnDisable()
     {
+        externalInvincible = false;
         CancelDodge();
         empoweredRemaining = 0f;
-        if (slowMoCoroutine != null)
-        {
-            StopCoroutine(slowMoCoroutine);
-            slowMoCoroutine = null;
-        }
-        if (inSlowMo)
-        {
-            if (Time.timeScale > 0f)
-            {
-                Time.timeScale = 1f;
-                Time.fixedDeltaTime = defaultFixedDeltaTime;
-            }
-            inSlowMo = false;
-        }
         inHitFlash = false;
     }
 
@@ -591,5 +661,6 @@ public sealed class TutorialPlayerDodge : MonoBehaviour
             if (ghostPool[i].go != null) Destroy(ghostPool[i].go);
         for (int i = 0; i < vfxPool.Count; i++)
             if (vfxPool[i].go != null) Destroy(vfxPool[i].go);
+        if (activeTrajectoryLine != null) Destroy(activeTrajectoryLine.gameObject);
     }
 }

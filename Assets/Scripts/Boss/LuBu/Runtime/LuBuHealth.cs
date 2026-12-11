@@ -20,6 +20,11 @@ public sealed class LuBuHealth : MonoBehaviour
     [Min(0f)] public float postureRegenDelay = 3.5f;
     [Min(0f)] public float postureRegenRate = 18f;
 
+    [Header("Hit Feel (受击闪白与击退)")]
+    [Min(0f)] public float lightKnockback = 0.14f;
+    [Min(0f)] public float heavyKnockback = 0.34f;
+    [Min(0.02f)] public float knockbackDuration = 0.09f;
+
     [Header("Defeat Presentation")]
     public KeyCode retryKey = KeyCode.R;
 
@@ -35,17 +40,23 @@ public sealed class LuBuHealth : MonoBehaviour
     public event Action StaggerRecovered;
     public event Action Defeated;
 
+    static readonly int PropFlashAmount = Shader.PropertyToID("_FlashAmount");
+    static readonly int PropFlashColor = Shader.PropertyToID("_FlashColor");
+
     LuBuBossAI bossAI;
     SpriteRenderer visual;
     Animator animator;
     Rigidbody2D body;
     CameraShake cameraShake;
+    MaterialPropertyBlock flashBlock;
 
     Color baseColor = Color.white;
     float lastDamageTime = -10f;
     float staggerRemaining;
     float flashRemaining;
     Color currentFlashColor = Color.white;
+    float knockbackRemaining;
+    float knockbackVelocityX;
 
     void Awake()
     {
@@ -56,8 +67,19 @@ public sealed class LuBuHealth : MonoBehaviour
         animator = GetComponent<Animator>();
         body = GetComponent<Rigidbody2D>();
         cameraShake = FindFirstObjectByType<CameraShake>();
+        flashBlock = new MaterialPropertyBlock();
         baseColor = Color.white;
         if (visual != null) visual.color = baseColor;
+        ApplyFlash(0f, Color.white);
+    }
+
+    void ApplyFlash(float amount, Color color)
+    {
+        if (visual == null || flashBlock == null) return;
+        visual.GetPropertyBlock(flashBlock);
+        flashBlock.SetFloat(PropFlashAmount, amount);
+        flashBlock.SetColor(PropFlashColor, color);
+        visual.SetPropertyBlock(flashBlock);
     }
 
     void Update()
@@ -72,15 +94,24 @@ public sealed class LuBuHealth : MonoBehaviour
             return;
         }
 
-        // Handle brief hit-flash deterministically so visual.color can NEVER get stuck tinted!
+        // Handle pure-white hit flash via shader _FlashAmount (runs on unscaled time so it shines during hit-stop!).
         if (flashRemaining > 0f)
         {
             flashRemaining = Mathf.Max(0f, flashRemaining - Time.unscaledDeltaTime);
-            if (visual != null)
-                visual.color = flashRemaining > 0f ? currentFlashColor : baseColor;
+            ApplyFlash(flashRemaining > 0f ? 1f : 0f, currentFlashColor);
         }
 
         if (Time.timeScale <= 0f) return;
+
+        // Smooth directional hit recoil / knockback.
+        if (knockbackRemaining > 0f)
+        {
+            float dt = Time.deltaTime;
+            float step = knockbackVelocityX * (knockbackRemaining / Mathf.Max(0.02f, knockbackDuration)) * dt;
+            knockbackRemaining = Mathf.Max(0f, knockbackRemaining - dt);
+            if (body != null) body.position += new Vector2(step, 0f);
+            else transform.position += new Vector3(step, 0f, 0f);
+        }
 
         if (IsStaggered)
         {
@@ -88,22 +119,18 @@ public sealed class LuBuHealth : MonoBehaviour
             if (visual != null && flashRemaining <= 0f)
             {
                 float pulse = 0.5f + 0.5f * Mathf.Sin(Time.time * 10f);
-                visual.color = Color.Lerp(baseColor, new Color(1f, 0.88f, 0.65f, 1f), pulse * 0.35f);
+                ApplyFlash(pulse * 0.25f, new Color(1f, 0.82f, 0.32f, 1f));
             }
 
             if (staggerRemaining <= 0f)
             {
                 IsStaggered = false;
                 CurrentPosture = maxPosture;
-                if (visual != null) visual.color = baseColor;
+                ApplyFlash(0f, Color.white);
                 StaggerRecovered?.Invoke();
             }
             return;
         }
-
-        // Ensure normal color when neither flashing nor staggered.
-        if (visual != null && flashRemaining <= 0f && visual.color != baseColor)
-            visual.color = baseColor;
 
         // Regenerate posture if not hit recently.
         if (CurrentPosture < maxPosture && Time.time - lastDamageTime >= postureRegenDelay)
@@ -112,18 +139,33 @@ public sealed class LuBuHealth : MonoBehaviour
         }
     }
 
-    public void TakeDamage(float healthDamage, float postureDamage = 10f, bool isHeavy = false)
+    public void TakeDamage(float healthDamage, float postureDamage = 10f, bool isHeavy = false, Vector3? hitPoint = null, float hitDirX = 0f)
     {
         if (IsDead || healthDamage <= 0f) return;
 
         lastDamageTime = Time.time;
-        float finalDamage = IsStaggered ? healthDamage * staggeredDamageMultiplier : healthDamage;
+        bool staggerBonus = IsStaggered;
+        float finalDamage = staggerBonus ? healthDamage * staggeredDamageMultiplier : healthDamage;
         CurrentHealth = Mathf.Max(0f, CurrentHealth - finalDamage);
 
-        // Brief crisp hit flash that always resets to pure white.
-        currentFlashColor = isHeavy ? new Color(1f, 0.88f, 1f, 1f) : new Color(1f, 0.72f, 0.72f, 1f);
-        flashRemaining = isHeavy ? 0.10f : 0.065f;
-        if (visual != null) visual.color = currentFlashColor;
+        // 03. Pure-white silhouette flash!
+        currentFlashColor = Color.white;
+        flashRemaining = isHeavy ? 0.11f : 0.075f;
+        ApplyFlash(1f, currentFlashColor);
+
+        // 04. Directional micro-knockback recoil!
+        if (Mathf.Abs(hitDirX) > 0.01f && knockbackDuration > 0f)
+        {
+            float dist = isHeavy ? heavyKnockback : lightKnockback;
+            knockbackVelocityX = Mathf.Sign(hitDirX) * (dist * 2f / knockbackDuration);
+            knockbackRemaining = knockbackDuration;
+        }
+
+        // 05 & 06. Sparks + Floating Damage Number + Layered Impact SFX!
+        Vector3 fxPos = hitPoint ?? (transform.position + new Vector3(0f, 0.9f, 0f));
+        CombatHitFeel.SpawnHitSparks(fxPos, hitDirX, isHeavy);
+        CombatHitFeel.SpawnDamageNumber(fxPos, finalDamage, isHeavy, staggerBonus);
+        CombatHitFeel.PlayHitImpact(isHeavy);
 
         Damaged?.Invoke(finalDamage, isHeavy);
 
@@ -147,8 +189,11 @@ public sealed class LuBuHealth : MonoBehaviour
         staggerRemaining = staggerDuration;
         if (bossAI != null) bossAI.EnterStagger(staggerDuration);
 
+        CombatHitFeel.HitStop(0.11f);
+        CombatHitFeel.PlayStaggerBreak();
+
         if (cameraShake == null) cameraShake = FindFirstObjectByType<CameraShake>();
-        if (cameraShake != null) cameraShake.Shake(0.22f, 0.22f);
+        if (cameraShake != null) cameraShake.Shake(0.24f, 0.24f);
 
         UnityEngine.Debug.Log("[LuBu] 架势条已破！进入破防硬直（伤害提升）！");
         Staggered?.Invoke();

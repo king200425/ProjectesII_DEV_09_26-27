@@ -220,9 +220,15 @@ MonoBehaviour:
   perfectDodgeVfxOffset: {x: 0, y: 0.2}
   perfectDodgeSparkCount: 18
   enablePerfectDodgeSlowMo: 1
-  perfectDodgeTimeScale: 0.2
-  perfectDodgeSlowDuration: 0.55
-  perfectDodgeSlowRecoverDuration: 0.13
+  perfectDodgeTimeScale: 0.1
+  perfectDodgeSlowDuration: 0.1
+  perfectDodgeSlowRecoverDuration: 0.28
+  enemyDecoupledSlowScale: 0.22
+  enemyExtraSlowDuration: 0.52
+  enemySlowRecoverDuration: 0.25
+  pinnedDecoyColor: {r: 0.55, g: 0.96, b: 1, a: 0.92}
+  pinnedDecoyLifetime: 0.68
+  pinnedTrajectoryLifetime: 0.58
   empoweredDuration: 2.5
   empoweredTrailColor: {r: 0.35, g: 0.92, b: 1, a: 0.82}
   empoweredTrailGoldColor: {r: 1, g: 0.86, b: 0.28, a: 0.78}
@@ -252,6 +258,33 @@ MonoBehaviour:
   trackDashDuration: 0.1
   bossHitOffset: {x: 0, y: 0.85}
   forwardFallbackOffset: {x: 1.6, y: 0.3}
+  useSimpleSwordQi: 1
+  swordQiFrames:
+  - {fileID: 21300000, guid: a9000000000040008000000000000000, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000001, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000002, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000003, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000004, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000005, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000006, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000007, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000008, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000009, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000010, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000011, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000012, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000013, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000014, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000015, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000016, type: 3}
+  - {fileID: 21300000, guid: a9000000000040008000000000000017, type: 3}
+  swordQiFps: 28
+  swordQiScale: {x: 1.35, y: 1.35}
+  swordQiOffset: {x: 0, y: 0.1}
+  swordQiFirstHitDamage: 20
+  swordQiFirstHitPosture: 15
+  swordQiSecondHitDamage: 35
+  swordQiSecondHitPosture: 30
   glowMaterial: {fileID: 2100000, guid: c2000000000040008000000000000002, type: 2}
   slashFrames:
   - {fileID: 21300000, guid: d3000000000040008000000000000000, type: 3}
@@ -289,7 +322,7 @@ MonoBehaviour:
   zoomRecoverDuration: 0.2
   burstShakeDuration: 0.25
   burstShakeStrength: 0.28
-  burstHitstopDuration: 0.06
+  burstHitstopDuration: 0.095
 --- !u!114 &3094045175606889502
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -329,9 +362,11 @@ MonoBehaviour:
   hitBoxSize: {x: 1.1, y: 1}
   showHitBoxGizmo: 1
   showHitBoxInGame: 0
-  attackDamage: 10
-  hitShakeDuration: 0.05
-  hitShakeStrength: 0.045
+  attackDamage: 12
+  postureDamage: 10
+  hitStopDuration: 0.055
+  hitShakeDuration: 0.075
+  hitShakeStrength: 0.085
 --- !u!1 &3094045175606889510
 GameObject:
   m_ObjectHideFlags: 0
