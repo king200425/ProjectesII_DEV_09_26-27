@@ -27,6 +27,9 @@ public class TimeSlow : MonoBehaviour
 
     private PlayerRecorder playerRecorder;
     private float energy = 1f;
+    private bool isManualSlow;
+    private float bonusSlowRemaining;
+    private float bonusSlowScale = 1f;
 
     void Awake()
     {
@@ -41,13 +44,20 @@ public class TimeSlow : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Q))
             ToggleTimeSlow();
 
-        if (IsTimeSlowed)
+        if (bonusSlowRemaining > 0f)
+        {
+            bonusSlowRemaining = Mathf.Max(0f, bonusSlowRemaining - Time.unscaledDeltaTime);
+            if (bonusSlowRemaining <= 0f)
+                RefreshWorldScale();
+        }
+
+        if (isManualSlow)
         {
             energy = Mathf.Max(0f, energy - Time.deltaTime / Mathf.Max(0.1f, duration));
             if (energy <= 0f)
             {
                 IsRecoveringFromEmpty = true;
-                StopTimeSlow();
+                StopManualTimeSlow();
             }
         }
         else
@@ -64,24 +74,59 @@ public class TimeSlow : MonoBehaviour
             return false;
 
         // Closing Q is always allowed; the E interlock only prevents opening it.
-        if (IsTimeSlowed)
+        if (isManualSlow)
         {
-            StopTimeSlow();
+            StopManualTimeSlow();
             return true;
         }
 
         if (!CanActivate)
             return false;
 
-        IsTimeSlowed = true;
-        WorldScale = Mathf.Clamp(slowMultiplier, 0.001f, 1f);
+        isManualSlow = true;
+        RefreshWorldScale();
         return true;
+    }
+
+    /// <summary>Triggers a free temporary time-slow domain (e.g. on Perfect Dodge) without draining Q energy.</summary>
+    public void TriggerPerfectDodgeSlow(float scale, float durationSeconds)
+    {
+        if (!isActiveAndEnabled || Time.timeScale <= 0f || durationSeconds <= 0f)
+            return;
+
+        bonusSlowScale = Mathf.Clamp(scale, 0.01f, 1f);
+        bonusSlowRemaining = Mathf.Max(bonusSlowRemaining, durationSeconds);
+        RefreshWorldScale();
+    }
+
+    void StopManualTimeSlow()
+    {
+        isManualSlow = false;
+        RefreshWorldScale();
     }
 
     public void StopTimeSlow()
     {
-        IsTimeSlowed = false;
-        WorldScale = 1f;
+        isManualSlow = false;
+        bonusSlowRemaining = 0f;
+        RefreshWorldScale();
+    }
+
+    void RefreshWorldScale()
+    {
+        bool active = isManualSlow || bonusSlowRemaining > 0f;
+        IsTimeSlowed = active;
+
+        if (!active)
+        {
+            WorldScale = 1f;
+            return;
+        }
+
+        float scale = 1f;
+        if (isManualSlow) scale = Mathf.Min(scale, Mathf.Clamp(slowMultiplier, 0.001f, 1f));
+        if (bonusSlowRemaining > 0f) scale = Mathf.Min(scale, bonusSlowScale);
+        WorldScale = scale;
     }
 
     void OnDisable()

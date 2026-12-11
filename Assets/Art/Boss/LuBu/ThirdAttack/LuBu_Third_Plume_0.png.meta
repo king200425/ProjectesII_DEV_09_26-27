@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: bd9e247a24160de469038f6231da3fb8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8107673074634746044
+    second: LuBu_Third_Plume_0_0
+  - first:
+      213: 965416386861233749
+    second: LuBu_Third_Plume_0_1
+  - first:
+      213: 2442288301162063708
+    second: LuBu_Third_Plume_0_2
+  - first:
+      213: 2042829711289981325
+    second: LuBu_Third_Plume_0_3
+  - first:
+      213: -8990839174566337141
+    second: LuBu_Third_Plume_0_4
+  - first:
+      213: 5914105977481885747
+    second: LuBu_Third_Plume_0_5
+  - first:
+      213: 4601491175575987692
+    second: LuBu_Third_Plume_0_6
+  - first:
+      213: 601094750290965875
+    second: LuBu_Third_Plume_0_7
+  - first:
+      213: 8058436523997677577
+    second: LuBu_Third_Plume_0_8
+  - first:
+      213: 1448231842134385042
+    second: LuBu_Third_Plume_0_9
+  - first:
+      213: 8192820392116794496
+    second: LuBu_Third_Plume_0_10
+  - first:
+      213: -5130204100542354981
+    second: LuBu_Third_Plume_0_11
+  - first:
+      213: 8627442181318237904
+    second: LuBu_Third_Plume_0_12
+  - first:
+      213: -4890969545580999507
+    second: LuBu_Third_Plume_0_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.6551724, y: 0.02631579}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 62
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447956f7b42cb7f80800000000000000
+      internalID: -8107673074634746044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_1
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 68
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556743fb619d56d00800000000000000
+      internalID: 965416386861233749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_2
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 62
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c576bd52540c4e120800000000000000
+      internalID: 2442288301162063708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_3
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 59
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d899d0e8cc6995c10800000000000000
+      internalID: 2042829711289981325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_4
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 65
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85ae4ff76f1a3380800000000000000
+      internalID: -8990839174566337141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_5
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 59
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33872df5d00231250800000000000000
+      internalID: 5914105977481885747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_6
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 44
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce52d4d28d7cbdf30800000000000000
+      internalID: 4601491175575987692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_7
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 54
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375f17b9d74875800800000000000000
+      internalID: 601094750290965875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_8
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 44
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9084ae9b25155df60800000000000000
+      internalID: 8058436523997677577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_9
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 54
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29164d6ff27291410800000000000000
+      internalID: 1448231842134385042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 23
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084b2bc3dbeb2b170800000000000000
+      internalID: 8192820392116794496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_11
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 34
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9abe13d8addc8b0800000000000000
+      internalID: -5130204100542354981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 23
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ded1b924f4dab770800000000000000
+      internalID: 8627442181318237904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuBu_Third_Plume_0_13
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 19
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac046c9c19cf1cb0800000000000000
+      internalID: -4890969545580999507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LuBu_Third_Plume_0_0: -8107673074634746044
+      LuBu_Third_Plume_0_1: 965416386861233749
+      LuBu_Third_Plume_0_10: 8192820392116794496
+      LuBu_Third_Plume_0_11: -5130204100542354981
+      LuBu_Third_Plume_0_12: 8627442181318237904
+      LuBu_Third_Plume_0_13: -4890969545580999507
+      LuBu_Third_Plume_0_2: 2442288301162063708
+      LuBu_Third_Plume_0_3: 2042829711289981325
+      LuBu_Third_Plume_0_4: -8990839174566337141
+      LuBu_Third_Plume_0_5: 5914105977481885747
+      LuBu_Third_Plume_0_6: 4601491175575987692
+      LuBu_Third_Plume_0_7: 601094750290965875
+      LuBu_Third_Plume_0_8: 8058436523997677577
+      LuBu_Third_Plume_0_9: 1448231842134385042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

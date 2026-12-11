@@ -1,0 +1,6279 @@
+fileFormatVersion: 2
+guid: 84ef3a79c2e589b48be71f655634da21
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7121113842480964503
+    second: EchoLava_Atlas_0
+  - first:
+      213: -2231048238520171845
+    second: EchoLava_Atlas_1
+  - first:
+      213: 8856485476733631294
+    second: EchoLava_Atlas_2
+  - first:
+      213: -2459835583834639468
+    second: EchoLava_Atlas_3
+  - first:
+      213: -7228531843988741156
+    second: EchoLava_Atlas_4
+  - first:
+      213: -5100735426280665543
+    second: EchoLava_Atlas_5
+  - first:
+      213: 4192334998286423032
+    second: EchoLava_Atlas_6
+  - first:
+      213: 1724910232358268523
+    second: EchoLava_Atlas_7
+  - first:
+      213: -8690709525531358352
+    second: EchoLava_Atlas_8
+  - first:
+      213: 2372919266957931568
+    second: EchoLava_Atlas_9
+  - first:
+      213: 8742533887197086789
+    second: EchoLava_Atlas_10
+  - first:
+      213: 4437242953124932513
+    second: EchoLava_Atlas_11
+  - first:
+      213: -8094074992667187536
+    second: EchoLava_Atlas_12
+  - first:
+      213: -4069075456565873180
+    second: EchoLava_Atlas_13
+  - first:
+      213: -4589394517058009704
+    second: EchoLava_Atlas_14
+  - first:
+      213: 7641432194872486794
+    second: EchoLava_Atlas_15
+  - first:
+      213: -5138748995886073971
+    second: EchoLava_Atlas_16
+  - first:
+      213: 4838475514812705934
+    second: EchoLava_Atlas_17
+  - first:
+      213: 72315220634277945
+    second: EchoLava_Atlas_18
+  - first:
+      213: -5851311846703091869
+    second: EchoLava_Atlas_19
+  - first:
+      213: 3532269415024820291
+    second: EchoLava_Atlas_20
+  - first:
+      213: 8328688988652682694
+    second: EchoLava_Atlas_21
+  - first:
+      213: 5679186008143521674
+    second: EchoLava_Atlas_22
+  - first:
+      213: -6886295407847832324
+    second: EchoLava_Atlas_23
+  - first:
+      213: -5225617885603274891
+    second: EchoLava_Atlas_24
+  - first:
+      213: -542897354966701822
+    second: EchoLava_Atlas_25
+  - first:
+      213: -6817017252935673747
+    second: EchoLava_Atlas_26
+  - first:
+      213: -7802129433706238537
+    second: EchoLava_Atlas_27
+  - first:
+      213: -8121922940090369905
+    second: EchoLava_Atlas_28
+  - first:
+      213: -3563878853274250271
+    second: EchoLava_Atlas_29
+  - first:
+      213: 7651975885589627196
+    second: EchoLava_Atlas_30
+  - first:
+      213: 3003822441117074024
+    second: EchoLava_Atlas_31
+  - first:
+      213: -5271328319655791246
+    second: EchoLava_Atlas_32
+  - first:
+      213: 6021585456677792251
+    second: EchoLava_Atlas_33
+  - first:
+      213: 1971179978388810650
+    second: EchoLava_Atlas_34
+  - first:
+      213: 5680311804948850402
+    second: EchoLava_Atlas_35
+  - first:
+      213: -2972754192082563352
+    second: EchoLava_Atlas_36
+  - first:
+      213: -8473105000017231496
+    second: EchoLava_Atlas_37
+  - first:
+      213: 6065069138459870966
+    second: EchoLava_Atlas_38
+  - first:
+      213: -9185414771619016616
+    second: EchoLava_Atlas_39
+  - first:
+      213: 6443899554759181102
+    second: EchoLava_Atlas_40
+  - first:
+      213: -568048652414949094
+    second: EchoLava_Atlas_41
+  - first:
+      213: 5534579684665044424
+    second: EchoLava_Atlas_42
+  - first:
+      213: 4974166242002921123
+    second: EchoLava_Atlas_43
+  - first:
+      213: -7796488430231558009
+    second: EchoLava_Atlas_44
+  - first:
+      213: 4839875526181938775
+    second: EchoLava_Atlas_45
+  - first:
+      213: 5027424711907511774
+    second: EchoLava_Atlas_46
+  - first:
+      213: -2821131776182639703
+    second: EchoLava_Atlas_47
+  - first:
+      213: 2892057582220079517
+    second: EchoLava_Atlas_48
+  - first:
+      213: 2750484022909466027
+    second: EchoLava_Atlas_49
+  - first:
+      213: -640105062087376245
+    second: EchoLava_Atlas_50
+  - first:
+      213: -1665483667723162801
+    second: EchoLava_Atlas_51
+  - first:
+      213: -5062532823075814537
+    second: EchoLava_Atlas_52
+  - first:
+      213: -1701911855489857179
+    second: EchoLava_Atlas_53
+  - first:
+      213: -1733172577298456197
+    second: EchoLava_Atlas_54
+  - first:
+      213: -5732721536096619918
+    second: EchoLava_Atlas_55
+  - first:
+      213: -4548837041541108472
+    second: EchoLava_Atlas_56
+  - first:
+      213: -5664148373697277835
+    second: EchoLava_Atlas_57
+  - first:
+      213: -6537815582373499469
+    second: EchoLava_Atlas_58
+  - first:
+      213: 5656401771530715304
+    second: EchoLava_Atlas_59
+  - first:
+      213: 2123948965282727803
+    second: EchoLava_Atlas_60
+  - first:
+      213: -2809626522203137560
+    second: EchoLava_Atlas_61
+  - first:
+      213: -4331097677036555304
+    second: EchoLava_Atlas_62
+  - first:
+      213: 1637136509287133658
+    second: EchoLava_Atlas_63
+  - first:
+      213: -4956709300579584131
+    second: EchoLava_Atlas_64
+  - first:
+      213: 4904791416318674220
+    second: EchoLava_Atlas_65
+  - first:
+      213: 6129623634572604860
+    second: EchoLava_Atlas_66
+  - first:
+      213: -2171403023399722988
+    second: EchoLava_Atlas_67
+  - first:
+      213: -7844835755124324946
+    second: EchoLava_Atlas_68
+  - first:
+      213: 6759526716900986735
+    second: EchoLava_Atlas_69
+  - first:
+      213: 4078793452512181303
+    second: EchoLava_Atlas_70
+  - first:
+      213: -374062482240267205
+    second: EchoLava_Atlas_71
+  - first:
+      213: -4161692565195909806
+    second: EchoLava_Atlas_72
+  - first:
+      213: -7046451025983661237
+    second: EchoLava_Atlas_73
+  - first:
+      213: -1743521984806575663
+    second: EchoLava_Atlas_74
+  - first:
+      213: -8954347320671071306
+    second: EchoLava_Atlas_75
+  - first:
+      213: 1781387393569971543
+    second: EchoLava_Atlas_76
+  - first:
+      213: -9046231217454268316
+    second: EchoLava_Atlas_77
+  - first:
+      213: -9033533933717371697
+    second: EchoLava_Atlas_78
+  - first:
+      213: 5596054313876578284
+    second: EchoLava_Atlas_79
+  - first:
+      213: -2829502143482656853
+    second: EchoLava_Atlas_80
+  - first:
+      213: -2949822299949160114
+    second: EchoLava_Atlas_81
+  - first:
+      213: -1454943834930461308
+    second: EchoLava_Atlas_82
+  - first:
+      213: -4594998079924357951
+    second: EchoLava_Atlas_83
+  - first:
+      213: -5970366131383199738
+    second: EchoLava_Atlas_84
+  - first:
+      213: 397148867605890232
+    second: EchoLava_Atlas_85
+  - first:
+      213: 6383858277936144820
+    second: EchoLava_Atlas_86
+  - first:
+      213: 5940356286992597034
+    second: EchoLava_Atlas_87
+  - first:
+      213: 1617094404798152212
+    second: EchoLava_Atlas_88
+  - first:
+      213: -1719389730887565600
+    second: EchoLava_Atlas_89
+  - first:
+      213: -3954240459019816731
+    second: EchoLava_Atlas_90
+  - first:
+      213: 1028132713274400654
+    second: EchoLava_Atlas_91
+  - first:
+      213: 2706962413729807592
+    second: EchoLava_Atlas_92
+  - first:
+      213: -1784401057249312181
+    second: EchoLava_Atlas_93
+  - first:
+      213: 8824041705250539080
+    second: EchoLava_Atlas_94
+  - first:
+      213: 2983491680463943341
+    second: EchoLava_Atlas_95
+  - first:
+      213: -1335594405988872429
+    second: EchoLava_Atlas_96
+  - first:
+      213: -7784648950034257902
+    second: EchoLava_Atlas_97
+  - first:
+      213: 701480583207233513
+    second: EchoLava_Atlas_98
+  - first:
+      213: -3723536130167963579
+    second: EchoLava_Atlas_99
+  - first:
+      213: 4302610968619609871
+    second: EchoLava_Atlas_100
+  - first:
+      213: -3061341997466195903
+    second: EchoLava_Atlas_101
+  - first:
+      213: 4422038376788690463
+    second: EchoLava_Atlas_102
+  - first:
+      213: 8503184527076025496
+    second: EchoLava_Atlas_103
+  - first:
+      213: -4197103485022828231
+    second: EchoLava_Atlas_104
+  - first:
+      213: -3336648535537338172
+    second: EchoLava_Atlas_105
+  - first:
+      213: 3449341843897191194
+    second: EchoLava_Atlas_106
+  - first:
+      213: 7318128408324057485
+    second: EchoLava_Atlas_107
+  - first:
+      213: 1471903968779080564
+    second: EchoLava_Atlas_108
+  - first:
+      213: 8787473875686768251
+    second: EchoLava_Atlas_109
+  - first:
+      213: 3671210434560195802
+    second: EchoLava_Atlas_110
+  - first:
+      213: -8121064141761309291
+    second: EchoLava_Atlas_111
+  - first:
+      213: -7890724207070851867
+    second: EchoLava_Atlas_112
+  - first:
+      213: -3496924189890236611
+    second: EchoLava_Atlas_113
+  - first:
+      213: -5229053466606117916
+    second: EchoLava_Atlas_114
+  - first:
+      213: -373652195706697504
+    second: EchoLava_Atlas_115
+  - first:
+      213: -7553965372362926026
+    second: EchoLava_Atlas_116
+  - first:
+      213: 7469244519152726926
+    second: EchoLava_Atlas_117
+  - first:
+      213: -1694688299856922937
+    second: EchoLava_Atlas_118
+  - first:
+      213: -8211631784168013455
+    second: EchoLava_Atlas_119
+  - first:
+      213: 722804676411472452
+    second: EchoLava_Atlas_120
+  - first:
+      213: 1748068128982578903
+    second: EchoLava_Atlas_121
+  - first:
+      213: -5307116276925078295
+    second: EchoLava_Atlas_122
+  - first:
+      213: -932313151777352079
+    second: EchoLava_Atlas_123
+  - first:
+      213: 6162554216133483900
+    second: EchoLava_Atlas_124
+  - first:
+      213: 205421790436652156
+    second: EchoLava_Atlas_125
+  - first:
+      213: -311686658197745236
+    second: EchoLava_Atlas_126
+  - first:
+      213: 7684540611018130955
+    second: EchoLava_Atlas_127
+  - first:
+      213: -6494726713439126025
+    second: EchoLava_Atlas_128
+  - first:
+      213: -402486662459587021
+    second: EchoLava_Atlas_129
+  - first:
+      213: -8614533425801461304
+    second: EchoLava_Atlas_130
+  - first:
+      213: 6040172856107846883
+    second: EchoLava_Atlas_131
+  - first:
+      213: -6784518248623696032
+    second: EchoLava_Atlas_132
+  - first:
+      213: -5350798985261555827
+    second: EchoLava_Atlas_133
+  - first:
+      213: -7656373478993120462
+    second: EchoLava_Atlas_134
+  - first:
+      213: 9020891016008939779
+    second: EchoLava_Atlas_135
+  - first:
+      213: 6116695461407751861
+    second: EchoLava_Atlas_136
+  - first:
+      213: -4430848993695705695
+    second: EchoLava_Atlas_137
+  - first:
+      213: 228508154571757174
+    second: EchoLava_Atlas_138
+  - first:
+      213: 6815669012141668065
+    second: EchoLava_Atlas_139
+  - first:
+      213: -8576247907453227375
+    second: EchoLava_Atlas_140
+  - first:
+      213: -1823635101450466675
+    second: EchoLava_Atlas_141
+  - first:
+      213: 1111872436909239148
+    second: EchoLava_Atlas_142
+  - first:
+      213: 6945343880691812581
+    second: EchoLava_Atlas_143
+  - first:
+      213: 6070288212636754969
+    second: EchoLava_Atlas_144
+  - first:
+      213: -4308459082019873584
+    second: EchoLava_Atlas_145
+  - first:
+      213: -380485126029587978
+    second: EchoLava_Atlas_146
+  - first:
+      213: -821122624726722821
+    second: EchoLava_Atlas_147
+  - first:
+      213: 703646102209978557
+    second: EchoLava_Atlas_148
+  - first:
+      213: -8967452759350128296
+    second: EchoLava_Atlas_149
+  - first:
+      213: 4466593888760358882
+    second: EchoLava_Atlas_150
+  - first:
+      213: -4961225797754043139
+    second: EchoLava_Atlas_151
+  - first:
+      213: -4611299236392866451
+    second: EchoLava_Atlas_152
+  - first:
+      213: -5368940446981327967
+    second: EchoLava_Atlas_153
+  - first:
+      213: -9076328088583107452
+    second: EchoLava_Atlas_154
+  - first:
+      213: 3537358989935451173
+    second: EchoLava_Atlas_155
+  - first:
+      213: 7667348979608444521
+    second: EchoLava_Atlas_156
+  - first:
+      213: -6642206203839873388
+    second: EchoLava_Atlas_157
+  - first:
+      213: 2325329756294752011
+    second: EchoLava_Atlas_158
+  - first:
+      213: 4085920937436910079
+    second: EchoLava_Atlas_159
+  - first:
+      213: 1775668266109538395
+    second: EchoLava_Atlas_160
+  - first:
+      213: -4405704001753882386
+    second: EchoLava_Atlas_161
+  - first:
+      213: 7379954363377369376
+    second: EchoLava_Atlas_162
+  - first:
+      213: 6990962288593012767
+    second: EchoLava_Atlas_163
+  - first:
+      213: 5520327265773784719
+    second: EchoLava_Atlas_164
+  - first:
+      213: -4760830842086214269
+    second: EchoLava_Atlas_165
+  - first:
+      213: 5968330442533415773
+    second: EchoLava_Atlas_166
+  - first:
+      213: -8014103948721093710
+    second: EchoLava_Atlas_167
+  - first:
+      213: 5615502835742666535
+    second: EchoLava_Atlas_168
+  - first:
+      213: -9214939920863319982
+    second: EchoLava_Atlas_169
+  - first:
+      213: -6555227250977561659
+    second: EchoLava_Atlas_170
+  - first:
+      213: -8422110322236085881
+    second: EchoLava_Atlas_171
+  - first:
+      213: 9117648283536595663
+    second: EchoLava_Atlas_172
+  - first:
+      213: 5878661021676926166
+    second: EchoLava_Atlas_173
+  - first:
+      213: -4881951015825817176
+    second: EchoLava_Atlas_174
+  - first:
+      213: -4670911855335510229
+    second: EchoLava_Atlas_175
+  - first:
+      213: 6158167639221584040
+    second: EchoLava_Atlas_176
+  - first:
+      213: -6008642633933407734
+    second: EchoLava_Atlas_177
+  - first:
+      213: 1099976756827150831
+    second: EchoLava_Atlas_178
+  - first:
+      213: -3426943304867577644
+    second: EchoLava_Atlas_179
+  - first:
+      213: -2465124837952107120
+    second: EchoLava_Atlas_180
+  - first:
+      213: 6876146012730392099
+    second: EchoLava_Atlas_181
+  - first:
+      213: 7256519830167386841
+    second: EchoLava_Atlas_182
+  - first:
+      213: 1323905094979796987
+    second: EchoLava_Atlas_183
+  - first:
+      213: -5105337899282839898
+    second: EchoLava_Atlas_184
+  - first:
+      213: -2884753593609911439
+    second: EchoLava_Atlas_185
+  - first:
+      213: 8745763847983983732
+    second: EchoLava_Atlas_186
+  - first:
+      213: -7053505716086429704
+    second: EchoLava_Atlas_187
+  - first:
+      213: -4430550882001177654
+    second: EchoLava_Atlas_188
+  - first:
+      213: -2645722202389086064
+    second: EchoLava_Atlas_189
+  - first:
+      213: -6705611289241332478
+    second: EchoLava_Atlas_190
+  - first:
+      213: -5156225482118537482
+    second: EchoLava_Atlas_191
+  - first:
+      213: -7779243995687998789
+    second: EchoLava_Atlas_192
+  - first:
+      213: -1013609216761457156
+    second: EchoLava_Atlas_193
+  - first:
+      213: 8303384545865408017
+    second: EchoLava_Atlas_194
+  - first:
+      213: 6488185324960525246
+    second: EchoLava_Atlas_195
+  - first:
+      213: -3503556569835979629
+    second: EchoLava_Atlas_196
+  - first:
+      213: 2923169667220751566
+    second: EchoLava_Atlas_197
+  - first:
+      213: -7799691068036367816
+    second: EchoLava_Atlas_198
+  - first:
+      213: 9177406312264398789
+    second: EchoLava_Atlas_199
+  - first:
+      213: 2375783008438361411
+    second: EchoLava_Atlas_200
+  - first:
+      213: -7495290650698555303
+    second: EchoLava_Atlas_201
+  - first:
+      213: -9052305243463898038
+    second: EchoLava_Atlas_202
+  - first:
+      213: 2906125559891415895
+    second: EchoLava_Atlas_203
+  - first:
+      213: 1189272345073427278
+    second: EchoLava_Atlas_204
+  - first:
+      213: -4312153215558149385
+    second: EchoLava_Atlas_205
+  - first:
+      213: -3593234157269137461
+    second: EchoLava_Atlas_206
+  - first:
+      213: -6753021888356027032
+    second: EchoLava_Atlas_207
+  - first:
+      213: 4153350774496063709
+    second: EchoLava_Atlas_208
+  - first:
+      213: 2717249343907266226
+    second: EchoLava_Atlas_209
+  - first:
+      213: -4347632824482249848
+    second: EchoLava_Atlas_210
+  - first:
+      213: -2409317928993881380
+    second: EchoLava_Atlas_211
+  - first:
+      213: 7387089504717418338
+    second: EchoLava_Atlas_212
+  - first:
+      213: -3234448880284384438
+    second: EchoLava_Atlas_213
+  - first:
+      213: 2235480698739360261
+    second: EchoLava_Atlas_214
+  - first:
+      213: -5950931379226028945
+    second: EchoLava_Atlas_215
+  - first:
+      213: -518197136839007963
+    second: EchoLava_Atlas_216
+  - first:
+      213: 8084004705823631610
+    second: EchoLava_Atlas_217
+  - first:
+      213: 4411123499844074151
+    second: EchoLava_Atlas_218
+  - first:
+      213: -409046956012762795
+    second: EchoLava_Atlas_219
+  - first:
+      213: 3325472868191368979
+    second: EchoLava_Atlas_220
+  - first:
+      213: -1547839556710290895
+    second: EchoLava_Atlas_221
+  - first:
+      213: 8587969587946872781
+    second: EchoLava_Atlas_222
+  - first:
+      213: -5457806217501286345
+    second: EchoLava_Atlas_223
+  - first:
+      213: -376000816596448538
+    second: EchoLava_Atlas_224
+  - first:
+      213: 8897108593543388916
+    second: EchoLava_Atlas_225
+  - first:
+      213: -8665972255564681559
+    second: EchoLava_Atlas_226
+  - first:
+      213: 3101358442890373151
+    second: EchoLava_Atlas_227
+  - first:
+      213: -367335312906934570
+    second: EchoLava_Atlas_228
+  - first:
+      213: -8066729223735513331
+    second: EchoLava_Atlas_229
+  - first:
+      213: -3307069021827952981
+    second: EchoLava_Atlas_230
+  - first:
+      213: -1247530952637485401
+    second: EchoLava_Atlas_231
+  - first:
+      213: 5041360921362046640
+    second: EchoLava_Atlas_232
+  - first:
+      213: 7824919510003440439
+    second: EchoLava_Atlas_233
+  - first:
+      213: -8135530033526050801
+    second: EchoLava_Atlas_234
+  - first:
+      213: -8254509280942770053
+    second: EchoLava_Atlas_235
+  - first:
+      213: 2581699243533709241
+    second: EchoLava_Atlas_236
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EchoLava_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 763
+        width: 1229
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793e13a7f4743d260800000000000000
+      internalID: 7121113842480964503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1237
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb28e3a9279b901e0800000000000000
+      internalID: -2231048238520171845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1221
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b3d1f0e9e88ea70800000000000000
+      internalID: 8856485476733631294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 1189
+        width: 59
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493bbabb198ecddd0800000000000000
+      internalID: -2459835583834639468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1020
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3a37716981fab90800000000000000
+      internalID: -7228531843988741156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1004
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e4a47972c8639b0800000000000000
+      internalID: -5100735426280665543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 994
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3dc40187a2e2a30800000000000000
+      internalID: 4192334998286423032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 972
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ea625a7bc10f710800000000000000
+      internalID: 1724910232358268523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 953
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b899c5bb5646780800000000000000
+      internalID: -8690709525531358352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 945
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03435b3408d4ee020800000000000000
+      internalID: 2372919266957931568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 909
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544823f1048b35970800000000000000
+      internalID: 8742533887197086789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 948
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abed13d4f0449d30800000000000000
+      internalID: 4437242953124932513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 948
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b623bcada11caf80800000000000000
+      internalID: -8094074992667187536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 917
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5712f5e6db787c0800000000000000
+      internalID: -4069075456565873180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 933
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895c1ac90023f40c0800000000000000
+      internalID: -4589394517058009704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 929
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bab9e5812db0a60800000000000000
+      internalID: 7641432194872486794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 921
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87b056b30f7fa8b0800000000000000
+      internalID: -5138748995886073971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 929
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c26da68d7b52340800000000000000
+      internalID: 4838475514812705934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 931
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93892cd5f4ae00100800000000000000
+      internalID: 72315220634277945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_19
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 917
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f2a3380e6fbcea0800000000000000
+      internalID: -5851311846703091869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 923
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34008857154250130800000000000000
+      internalID: 3532269415024820291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_21
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 907
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdb9550282759370800000000000000
+      internalID: 8328688988652682694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_22
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 939
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8763c4b59580de40800000000000000
+      internalID: 5679186008143521674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_23
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 920
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf483dccfc6fe60a0800000000000000
+      internalID: -6886295407847832324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_24
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 889
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f50b43830ea77b0800000000000000
+      internalID: -5225617885603274891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_25
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 926
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209e5b76bbd3778f0800000000000000
+      internalID: -542897354966701822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_26
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 914
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d685f033de61561a0800000000000000
+      internalID: -6817017252935673747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_27
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 931
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bde1541e9449b390800000000000000
+      internalID: -7802129433706238537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 196
+        width: 521
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8831d62e12294f80800000000000000
+      internalID: -8121922940090369905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_29
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 895
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3df00b01f8a8ec0800000000000000
+      internalID: -3563878853274250271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_30
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 918
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31cc6aa687413a60800000000000000
+      internalID: 7651975885589627196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_31
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 909
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86241236898bfa920800000000000000
+      internalID: 3003822441117074024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_32
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 891
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275b57c62da78d6b0800000000000000
+      internalID: -5271328319655791246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_33
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 899
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf920f1b118f09350800000000000000
+      internalID: 6021585456677792251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_34
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 882
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b2a302fb90b5b10800000000000000
+      internalID: 1971179978388810650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_35
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 899
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e62f63bd7584de40800000000000000
+      internalID: 5680311804948850402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_36
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 891
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee8d5800d7aeb6d0800000000000000
+      internalID: -2972754192082563352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_37
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 867
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871036915eb796a80800000000000000
+      internalID: -8473105000017231496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_38
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 592
+        width: 149
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6c5105f347b2450800000000000000
+      internalID: 6065069138459870966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_39
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 872
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850d50f7ee9d68080800000000000000
+      internalID: -9185414771619016616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_40
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 857
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2308b9f0845d6950800000000000000
+      internalID: 6443899554759181102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_41
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 831
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19eaa1a2c2ed18f0800000000000000
+      internalID: -568048652414949094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_42
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 857
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdad8556e6cecc40800000000000000
+      internalID: 5534579684665044424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_43
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 881
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6e254c7d9c70540800000000000000
+      internalID: 4974166242002921123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_44
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 883
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788ea9c841f4dc390800000000000000
+      internalID: -7796488430231558009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_45
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 857
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7566e27f521ba2340800000000000000
+      internalID: 4839875526181938775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_46
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 867
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd8448932005c540800000000000000
+      internalID: 5027424711907511774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_47
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 851
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a32118b89359d8d0800000000000000
+      internalID: -2821131776182639703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_48
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 869
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91f33a5c07a22820800000000000000
+      internalID: 2892057582220079517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_49
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 861
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5f7e965aeab2620800000000000000
+      internalID: 2750484022909466027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_50
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 845
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b824a5366d3ed17f0800000000000000
+      internalID: -640105062087376245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_51
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 865
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b6526ad6303e8e0800000000000000
+      internalID: -1665483667723162801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_52
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 829
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7738fc848354eb9b0800000000000000
+      internalID: -5062532823075814537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_53
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 840
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569408e3f289168e0800000000000000
+      internalID: -1701911855489857179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_54
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 853
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b716da349b882f7e0800000000000000
+      internalID: -1733172577298456197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_55
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 843
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272babcd2284170b0800000000000000
+      internalID: -5732721536096619918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_56
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 841
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dadcdbfc84fd0c0800000000000000
+      internalID: -4548837041541108472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_57
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 817
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570daa66017e461b0800000000000000
+      internalID: -5664148373697277835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_58
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 837
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd2d9ddd530545a0800000000000000
+      internalID: -6537815582373499469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_59
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 835
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a08afa31739f7e40800000000000000
+      internalID: 5656401771530715304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_60
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 795
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b774cbca458c97d10800000000000000
+      internalID: 2123948965282727803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_61
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 805
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9d09860933209d0800000000000000
+      internalID: -2809626522203137560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_62
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 602
+        width: 397
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d377b02c99d4e3c0800000000000000
+      internalID: -4331097677036555304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_63
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 777
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1f1e43bf648b610800000000000000
+      internalID: 1637136509287133658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_64
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 773
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d773414272b363bb0800000000000000
+      internalID: -4956709300579584131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_65
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 779
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c254f037ec1511440800000000000000
+      internalID: 4904791416318674220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_66
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 779
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5f981383cc01550800000000000000
+      internalID: 6129623634572604860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_67
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 716
+        width: 37
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410ec0e6470add1e0800000000000000
+      internalID: -2171403023399722988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_68
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 757
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea50886c17b812390800000000000000
+      internalID: -7844835755124324946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_69
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 754
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f45aa4cb9aecd50800000000000000
+      internalID: 6759526716900986735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_70
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 746
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c7d21e809ca9830800000000000000
+      internalID: 4078793452512181303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_71
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 736
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c944e77201fcaf0800000000000000
+      internalID: -374062482240267205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_72
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 710
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2551d1b59a2be36c0800000000000000
+      internalID: -4161692565195909806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_73
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 738
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b9e05202af53e90800000000000000
+      internalID: -7046451025983661237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_74
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 601
+        width: 5
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1258d0ef3cdc7e0800000000000000
+      internalID: -1743521984806575663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_75
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 623
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b31ee3dd84cbb380800000000000000
+      internalID: -8954347320671071306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_76
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 612
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dd8117562c8b810800000000000000
+      internalID: 1781387393569971543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_77
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 634
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460c69ff2a4557280800000000000000
+      internalID: -9046231217454268316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_78
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 629
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4c65ebfb072a280800000000000000
+      internalID: -9033533933717371697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_79
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 596
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefd762dfbd29ad40800000000000000
+      internalID: 5596054313876578284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_80
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 612
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba78286bac69bb8d0800000000000000
+      internalID: -2829502143482656853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_81
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 628
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49210d3f302017d0800000000000000
+      internalID: -2949822299949160114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_82
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 650
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48543de6a400fcbe0800000000000000
+      internalID: -1454943834930461308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_83
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 644
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4b18677994b30c0800000000000000
+      internalID: -4594998079924357951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_84
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 612
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60891e7c2aff42da0800000000000000
+      internalID: -5970366131383199738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_85
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 660
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b409987ac4f28500800000000000000
+      internalID: 397148867605890232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_86
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 634
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b122d8d745089850800000000000000
+      internalID: 6383858277936144820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_87
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 610
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20c375d192607250800000000000000
+      internalID: 5940356286992597034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_88
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 626
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ef34e1bc2117610800000000000000
+      internalID: 1617094404798152212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_89
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 650
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eefdf346208328e0800000000000000
+      internalID: -1719389730887565600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_90
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 634
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e075a3c047bf19c0800000000000000
+      internalID: -3954240459019816731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_91
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 610
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fdda46149a44e00800000000000000
+      internalID: 1028132713274400654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_92
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 602
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecf2b229ff019520800000000000000
+      internalID: 2706962413729807592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_93
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 644
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42c2dd41b88c37e0800000000000000
+      internalID: -1784401057249312181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_94
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 568
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846c0bcdd2b457a70800000000000000
+      internalID: 8824041705250539080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_95
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 618
+        width: 67
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6f26c40ed776920800000000000000
+      internalID: 2983491680463943341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_96
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 642
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fc80bc6f3077de0800000000000000
+      internalID: -1335594405988872429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_97
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 654
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2182718560f57f390800000000000000
+      internalID: -7784648950034257902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_98
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 644
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7a6e2bfd82cb900800000000000000
+      internalID: 701480583207233513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_99
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 602
+        width: 48
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54081052e97535cc0800000000000000
+      internalID: -3723536130167963579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_100
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 618
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f654731e1f5bb30800000000000000
+      internalID: 4302610968619609871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_101
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 628
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148ea094cade385d0800000000000000
+      internalID: -3061341997466195903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_102
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 560
+        width: 66
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1682a7897c3e5d30800000000000000
+      internalID: 4422038376788690463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_103
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 606
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894e6fb8641610670800000000000000
+      internalID: 8503184527076025496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_104
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 600
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93909a91e94e0c5c0800000000000000
+      internalID: -4197103485022828231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_105
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 588
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c838f2d5d7d1b1d0800000000000000
+      internalID: -3336648535537338172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_106
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 609
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b0262b1268edf20800000000000000
+      internalID: 3449341843897191194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_107
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 562
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89a9d6a3073f8560800000000000000
+      internalID: 7318128408324057485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_108
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 578
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47390927cd04d6410800000000000000
+      internalID: 1471903968779080564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_109
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 596
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7eb5519ee063f970800000000000000
+      internalID: 8787473875686768251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_110
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 214
+        width: 487
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcfaa77072c2f230800000000000000
+      internalID: 3671210434560195802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_111
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 580
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5959728b03f2c4f80800000000000000
+      internalID: -8121064141761309291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_112
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 381
+        width: 231
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec47f8f3248e7290800000000000000
+      internalID: -7890724207070851867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_113
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 578
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f2f1f0afd687fc0800000000000000
+      internalID: -3496924189890236611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_114
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 564
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebda6ba39bae67b0800000000000000
+      internalID: -5229053466606117916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_115
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 329
+        width: 237
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e88b55ce4580daf0800000000000000
+      internalID: -373652195706697504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_116
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 505
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638d4b6348cea2790800000000000000
+      internalID: -7553965372362926026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_117
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 509
+        width: 32
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83b1a0015618a760800000000000000
+      internalID: 7469244519152726926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_118
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 548
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6740a58f14b78e0800000000000000
+      internalID: -1694688299856922937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_119
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 529
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171cb5e366c6a0e80800000000000000
+      internalID: -8211631784168013455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_120
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 527
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a3f7b060be70a00800000000000000
+      internalID: 722804676411472452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_121
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 520
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6303f93b2624810800000000000000
+      internalID: 1748068128982578903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_122
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 527
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4ef2c4dd55956b0800000000000000
+      internalID: -5307116276925078295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_123
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 495
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176d2e8c022cf03f0800000000000000
+      internalID: -932313151777352079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_124
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 495
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dd8b1b86ac58550800000000000000
+      internalID: 6162554216133483900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_125
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 481
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74f910b70ec9d200800000000000000
+      internalID: 205421790436652156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_126
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 497
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca115e0c2aaacabf0800000000000000
+      internalID: -311686658197745236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_127
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 499
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b068cc5a8f8f4aa60800000000000000
+      internalID: 7684540611018130955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_128
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 473
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd7834f6781ed5a0800000000000000
+      internalID: -6494726713439126025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_129
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 443
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336834153841a6af0800000000000000
+      internalID: -402486662459587021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_130
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 449
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c10061bd77037880800000000000000
+      internalID: -8614533425801461304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_131
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 421
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecc34ed53103d350800000000000000
+      internalID: 6040172856107846883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_132
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 449
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06711aa499c88d1a0800000000000000
+      internalID: -6784518248623696032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_133
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 417
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fd6f23ca42eb5b0800000000000000
+      internalID: -5350798985261555827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_134
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 387
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233b4e4d2e81fb590800000000000000
+      internalID: -7656373478993120462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_135
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 417
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309b9b69594a03d70800000000000000
+      internalID: 9020891016008939779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_136
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 401
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bef3705d1ed2e450800000000000000
+      internalID: 6116695461407751861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_137
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 387
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5de5dd0567282c0800000000000000
+      internalID: -4430848993695705695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_138
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 377
+        width: 32
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6769785b4f2db2300800000000000000
+      internalID: 228508154571757174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_139
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 374
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e677570bde169e50800000000000000
+      internalID: 6815669012141668065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_140
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 359
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e209297fb0bf880800000000000000
+      internalID: -8576247907453227375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_141
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 353
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a8c1a898521b6e0800000000000000
+      internalID: -1823635101450466675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_142
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 351
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6be585271a2e6f00800000000000000
+      internalID: 1111872436909239148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_143
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 0
+        width: 310
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e881932671d26060800000000000000
+      internalID: 6945343880691812581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_144
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 353
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9146476b7fefd3450800000000000000
+      internalID: 6070288212636754969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_145
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 333
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc56e6ca474534c0800000000000000
+      internalID: -4308459082019873584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_146
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 308
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9cfa43bce38baf0800000000000000
+      internalID: -380485126029587978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_147
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 99
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf69024c259ca94f0800000000000000
+      internalID: -821122624726722821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_148
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 328
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db060d1e66ad3c900800000000000000
+      internalID: 703646102209978557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_149
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 328
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851d6da1a353d8380800000000000000
+      internalID: -8967452759350128296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_150
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 278
+        width: 25
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7ed7f0a778cfd30800000000000000
+      internalID: 4466593888760358882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_151
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 296
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4cd523c6f262bb0800000000000000
+      internalID: -4961225797754043139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_152
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 329
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6de5c5b6cf5100c0800000000000000
+      internalID: -4611299236392866451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_153
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 289
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3737dfb11bd75b0800000000000000
+      internalID: -5368940446981327967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_154
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 298
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c8a1f11b76a0280800000000000000
+      internalID: -9076328088583107452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_155
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 306
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c13267249371130800000000000000
+      internalID: 3537358989935451173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_156
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 303
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ed38a0645e76a60800000000000000
+      internalID: 7667348979608444521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_157
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 302
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e7a3746a422d3a0800000000000000
+      internalID: -6642206203839873388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_158
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 294
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07289dd71b354020800000000000000
+      internalID: 2325329756294752011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_159
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 306
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff11248c17b14b830800000000000000
+      internalID: 4085920937436910079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_160
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 294
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50946051e074a810800000000000000
+      internalID: 1775668266109538395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_161
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 276
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee061f58d8bcbd2c0800000000000000
+      internalID: -4405704001753882386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_162
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 248
+        width: 56
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021c3bf846dda6660800000000000000
+      internalID: 7379954363377369376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_163
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 278
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f180db96923e40160800000000000000
+      internalID: 6990962288593012767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_164
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 270
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e895876642c9c40800000000000000
+      internalID: 5520327265773784719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_165
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 261
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3853ab5b2912eedb0800000000000000
+      internalID: -4760830842086214269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_166
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 260
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5baa597ae4c3d250800000000000000
+      internalID: 5968330442533415773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_167
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 152
+        width: 50
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b38c6f4bee28c090800000000000000
+      internalID: -8014103948721093710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_168
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 255
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fe3afa3164eed40800000000000000
+      internalID: 5615502835742666535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_169
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 232
+        width: 38
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258206ef6f4fd1080800000000000000
+      internalID: -9214939920863319982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_170
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 208
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3a58bdb872705a0800000000000000
+      internalID: -6555227250977561659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_171
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 247
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789a7ffb847ae1b80800000000000000
+      internalID: -8422110322236085881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_172
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 226
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca16277ec4688e70800000000000000
+      internalID: 9117648283536595663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_173
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 224
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4fcff7d03359150800000000000000
+      internalID: 5878661021676926166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_174
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 228
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a148d2ba63df3cb0800000000000000
+      internalID: -4881951015825817176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_175
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 214
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fe0954a669d2fb0800000000000000
+      internalID: -4670911855335510229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_176
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 15
+        width: 108
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0cb1b27d4367550800000000000000
+      internalID: 6158167639221584040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_177
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 190
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ab12e0c530d9ca0800000000000000
+      internalID: -6008642633933407734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_178
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 214
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe95edb4807e34f00800000000000000
+      internalID: 1099976756827150831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_179
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 214
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d007ff883d0170d0800000000000000
+      internalID: -3426943304867577644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_180
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 200
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d4fda450e1acdd0800000000000000
+      internalID: -2465124837952107120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_181
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 0
+        width: 524
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e73800e5afc6f50800000000000000
+      internalID: 6876146012730392099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_182
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 152
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da74beb65654b460800000000000000
+      internalID: 7256519830167386841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_183
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 170
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffb9966ba47f5210800000000000000
+      internalID: 1323905094979796987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_184
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 132
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a648e6da323629b0800000000000000
+      internalID: -5105337899282839898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_185
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 79
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173895404eb47f7d0800000000000000
+      internalID: -2884753593609911439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_186
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 119
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ce988f1e13f5970800000000000000
+      internalID: 8745763847983983732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_187
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 113
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f72b7b1ce9ec1e90800000000000000
+      internalID: -7053505716086429704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_188
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 116
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3b60762758382c0800000000000000
+      internalID: -4430550882001177654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_189
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 41
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0900c30bca1884bd0800000000000000
+      internalID: -2645722202389086064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_190
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 85
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205dbee6f02e0f2a0800000000000000
+      internalID: -6705611289241332478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_191
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fed18c2e386178b0800000000000000
+      internalID: -5156225482118537482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_192
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 115
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba2de75dc29a0490800000000000000
+      internalID: -7779243995687998789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_193
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 19
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf51fd5a9cfeee1f0800000000000000
+      internalID: -1013609216761457156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_194
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 75
+        width: 37
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e96c1504c8b3370800000000000000
+      internalID: 8303384545865408017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_195
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 128
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbac2b5d2aaa0a50800000000000000
+      internalID: 6488185324960525246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_196
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 93
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cb074ccddd06fc0800000000000000
+      internalID: -3503556569835979629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_197
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 98
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4c3e0235f219820800000000000000
+      internalID: 2923169667220751566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_198
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 17
+        width: 88
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ab7e35c4ee1c390800000000000000
+      internalID: -7799691068036367816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_199
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 65
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c772f1ca62bc5f70800000000000000
+      internalID: 9177406312264398789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_200
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d90690f0a78f020800000000000000
+      internalID: 2375783008438361411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_201
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 75
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9506ecc6dd06bf790800000000000000
+      internalID: -7495290650698555303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_202
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 61
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cadec9750cf5280800000000000000
+      internalID: -9052305243463898038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_203
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 81
+        width: 57
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753d206acc1a45820800000000000000
+      internalID: 2906125559891415895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_204
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 62
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e432c4595e4218010800000000000000
+      internalID: 1189272345073427278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_205
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 8
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa19994f772824c0800000000000000
+      internalID: -4312153215558149385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_206
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 91
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc74c2d5294422ec0800000000000000
+      internalID: -3593234157269137461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_207
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 103
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865f9102f527842a0800000000000000
+      internalID: -6753021888356027032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_208
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 37
+        width: 42
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd07e65268aa3a930800000000000000
+      internalID: 4153350774496063709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_209
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 47
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be71c5b1eb95b520800000000000000
+      internalID: 2717249343907266226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_210
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 47
+        width: 49
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88348ea1bfa1aa3c0800000000000000
+      internalID: -4347632824482249848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_211
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 48
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd20753db12609ed0800000000000000
+      internalID: -2409317928993881380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_212
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 60
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fa2bc14c6348660800000000000000
+      internalID: 7387089504717418338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_213
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 43
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a434d7651edec13d0800000000000000
+      internalID: -3234448880284384438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_214
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 49
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5020a96f9d5060f10800000000000000
+      internalID: 2235480698739360261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_215
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 47
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64d182a07b0a6da0800000000000000
+      internalID: -5950931379226028945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_216
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 65
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5212617137efec8f0800000000000000
+      internalID: -518197136839007963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_217
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 55
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af82435f277203070800000000000000
+      internalID: 8084004705823631610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_218
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 47
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa7594b375773d30800000000000000
+      internalID: 4411123499844074151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_219
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5598762f5f5c25af0800000000000000
+      internalID: -409046956012762795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_220
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317feba54f3762e20800000000000000
+      internalID: 3325472868191368979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_221
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a2cfcbf18f48ae0800000000000000
+      internalID: -1547839556710290895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_222
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 49
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf5e67d6d89e2770800000000000000
+      internalID: 8587969587946872781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_223
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 13
+        width: 55
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730eae0792af144b0800000000000000
+      internalID: -5457806217501286345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_224
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 28
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea038bdf3d28caf0800000000000000
+      internalID: -376000816596448538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_225
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 27
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe9a3e7021e87b70800000000000000
+      internalID: 8897108593543388916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_226
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 13
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae2da9d5284cb780800000000000000
+      internalID: -8665972255564681559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_227
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 27
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18a3a5721d3a0b20800000000000000
+      internalID: 3101358442890373151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_228
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 17
+        width: 48
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6a9b8aa76f6eaf0800000000000000
+      internalID: -367335312906934570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_229
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 14
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f6bf7a2883d0090800000000000000
+      internalID: -8066729223735513331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_230
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 14
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae0f3a0f3eea12d0800000000000000
+      internalID: -3307069021827952981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_231
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 0
+        width: 100
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aeecb15531efaee0800000000000000
+      internalID: -1247530952637485401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_232
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 31
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be12563c0386f540800000000000000
+      internalID: 5041360921362046640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_233
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 25
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b57cd06d2b79c60800000000000000
+      internalID: 7824919510003440439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_234
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f007824d98ac81f80800000000000000
+      internalID: -8135530033526050801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_235
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 17
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78bd321b87127d80800000000000000
+      internalID: -8254509280942770053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EchoLava_Atlas_236
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 12
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfa8b798c904d320800000000000000
+      internalID: 2581699243533709241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EchoLava_Atlas_0: 7121113842480964503
+      EchoLava_Atlas_1: -2231048238520171845
+      EchoLava_Atlas_10: 8742533887197086789
+      EchoLava_Atlas_100: 4302610968619609871
+      EchoLava_Atlas_101: -3061341997466195903
+      EchoLava_Atlas_102: 4422038376788690463
+      EchoLava_Atlas_103: 8503184527076025496
+      EchoLava_Atlas_104: -4197103485022828231
+      EchoLava_Atlas_105: -3336648535537338172
+      EchoLava_Atlas_106: 3449341843897191194
+      EchoLava_Atlas_107: 7318128408324057485
+      EchoLava_Atlas_108: 1471903968779080564
+      EchoLava_Atlas_109: 8787473875686768251
+      EchoLava_Atlas_11: 4437242953124932513
+      EchoLava_Atlas_110: 3671210434560195802
+      EchoLava_Atlas_111: -8121064141761309291
+      EchoLava_Atlas_112: -7890724207070851867
+      EchoLava_Atlas_113: -3496924189890236611
+      EchoLava_Atlas_114: -5229053466606117916
+      EchoLava_Atlas_115: -373652195706697504
+      EchoLava_Atlas_116: -7553965372362926026
+      EchoLava_Atlas_117: 7469244519152726926
+      EchoLava_Atlas_118: -1694688299856922937
+      EchoLava_Atlas_119: -8211631784168013455
+      EchoLava_Atlas_12: -8094074992667187536
+      EchoLava_Atlas_120: 722804676411472452
+      EchoLava_Atlas_121: 1748068128982578903
+      EchoLava_Atlas_122: -5307116276925078295
+      EchoLava_Atlas_123: -932313151777352079
+      EchoLava_Atlas_124: 6162554216133483900
+      EchoLava_Atlas_125: 205421790436652156
+      EchoLava_Atlas_126: -311686658197745236
+      EchoLava_Atlas_127: 7684540611018130955
+      EchoLava_Atlas_128: -6494726713439126025
+      EchoLava_Atlas_129: -402486662459587021
+      EchoLava_Atlas_13: -4069075456565873180
+      EchoLava_Atlas_130: -8614533425801461304
+      EchoLava_Atlas_131: 6040172856107846883
+      EchoLava_Atlas_132: -6784518248623696032
+      EchoLava_Atlas_133: -5350798985261555827
+      EchoLava_Atlas_134: -7656373478993120462
+      EchoLava_Atlas_135: 9020891016008939779
+      EchoLava_Atlas_136: 6116695461407751861
+      EchoLava_Atlas_137: -4430848993695705695
+      EchoLava_Atlas_138: 228508154571757174
+      EchoLava_Atlas_139: 6815669012141668065
+      EchoLava_Atlas_14: -4589394517058009704
+      EchoLava_Atlas_140: -8576247907453227375
+      EchoLava_Atlas_141: -1823635101450466675
+      EchoLava_Atlas_142: 1111872436909239148
+      EchoLava_Atlas_143: 6945343880691812581
+      EchoLava_Atlas_144: 6070288212636754969
+      EchoLava_Atlas_145: -4308459082019873584
+      EchoLava_Atlas_146: -380485126029587978
+      EchoLava_Atlas_147: -821122624726722821
+      EchoLava_Atlas_148: 703646102209978557
+      EchoLava_Atlas_149: -8967452759350128296
+      EchoLava_Atlas_15: 7641432194872486794
+      EchoLava_Atlas_150: 4466593888760358882
+      EchoLava_Atlas_151: -4961225797754043139
+      EchoLava_Atlas_152: -4611299236392866451
+      EchoLava_Atlas_153: -5368940446981327967
+      EchoLava_Atlas_154: -9076328088583107452
+      EchoLava_Atlas_155: 3537358989935451173
+      EchoLava_Atlas_156: 7667348979608444521
+      EchoLava_Atlas_157: -6642206203839873388
+      EchoLava_Atlas_158: 2325329756294752011
+      EchoLava_Atlas_159: 4085920937436910079
+      EchoLava_Atlas_16: -5138748995886073971
+      EchoLava_Atlas_160: 1775668266109538395
+      EchoLava_Atlas_161: -4405704001753882386
+      EchoLava_Atlas_162: 7379954363377369376
+      EchoLava_Atlas_163: 6990962288593012767
+      EchoLava_Atlas_164: 5520327265773784719
+      EchoLava_Atlas_165: -4760830842086214269
+      EchoLava_Atlas_166: 5968330442533415773
+      EchoLava_Atlas_167: -8014103948721093710
+      EchoLava_Atlas_168: 5615502835742666535
+      EchoLava_Atlas_169: -9214939920863319982
+      EchoLava_Atlas_17: 4838475514812705934
+      EchoLava_Atlas_170: -6555227250977561659
+      EchoLava_Atlas_171: -8422110322236085881
+      EchoLava_Atlas_172: 9117648283536595663
+      EchoLava_Atlas_173: 5878661021676926166
+      EchoLava_Atlas_174: -4881951015825817176
+      EchoLava_Atlas_175: -4670911855335510229
+      EchoLava_Atlas_176: 6158167639221584040
+      EchoLava_Atlas_177: -6008642633933407734
+      EchoLava_Atlas_178: 1099976756827150831
+      EchoLava_Atlas_179: -3426943304867577644
+      EchoLava_Atlas_18: 72315220634277945
+      EchoLava_Atlas_180: -2465124837952107120
+      EchoLava_Atlas_181: 6876146012730392099
+      EchoLava_Atlas_182: 7256519830167386841
+      EchoLava_Atlas_183: 1323905094979796987
+      EchoLava_Atlas_184: -5105337899282839898
+      EchoLava_Atlas_185: -2884753593609911439
+      EchoLava_Atlas_186: 8745763847983983732
+      EchoLava_Atlas_187: -7053505716086429704
+      EchoLava_Atlas_188: -4430550882001177654
+      EchoLava_Atlas_189: -2645722202389086064
+      EchoLava_Atlas_19: -5851311846703091869
+      EchoLava_Atlas_190: -6705611289241332478
+      EchoLava_Atlas_191: -5156225482118537482
+      EchoLava_Atlas_192: -7779243995687998789
+      EchoLava_Atlas_193: -1013609216761457156
+      EchoLava_Atlas_194: 8303384545865408017
+      EchoLava_Atlas_195: 6488185324960525246
+      EchoLava_Atlas_196: -3503556569835979629
+      EchoLava_Atlas_197: 2923169667220751566
+      EchoLava_Atlas_198: -7799691068036367816
+      EchoLava_Atlas_199: 9177406312264398789
+      EchoLava_Atlas_2: 8856485476733631294
+      EchoLava_Atlas_20: 3532269415024820291
+      EchoLava_Atlas_200: 2375783008438361411
+      EchoLava_Atlas_201: -7495290650698555303
+      EchoLava_Atlas_202: -9052305243463898038
+      EchoLava_Atlas_203: 2906125559891415895
+      EchoLava_Atlas_204: 1189272345073427278
+      EchoLava_Atlas_205: -4312153215558149385
+      EchoLava_Atlas_206: -3593234157269137461
+      EchoLava_Atlas_207: -6753021888356027032
+      EchoLava_Atlas_208: 4153350774496063709
+      EchoLava_Atlas_209: 2717249343907266226
+      EchoLava_Atlas_21: 8328688988652682694
+      EchoLava_Atlas_210: -4347632824482249848
+      EchoLava_Atlas_211: -2409317928993881380
+      EchoLava_Atlas_212: 7387089504717418338
+      EchoLava_Atlas_213: -3234448880284384438
+      EchoLava_Atlas_214: 2235480698739360261
+      EchoLava_Atlas_215: -5950931379226028945
+      EchoLava_Atlas_216: -518197136839007963
+      EchoLava_Atlas_217: 8084004705823631610
+      EchoLava_Atlas_218: 4411123499844074151
+      EchoLava_Atlas_219: -409046956012762795
+      EchoLava_Atlas_22: 5679186008143521674
+      EchoLava_Atlas_220: 3325472868191368979
+      EchoLava_Atlas_221: -1547839556710290895
+      EchoLava_Atlas_222: 8587969587946872781
+      EchoLava_Atlas_223: -5457806217501286345
+      EchoLava_Atlas_224: -376000816596448538
+      EchoLava_Atlas_225: 8897108593543388916
+      EchoLava_Atlas_226: -8665972255564681559
+      EchoLava_Atlas_227: 3101358442890373151
+      EchoLava_Atlas_228: -367335312906934570
+      EchoLava_Atlas_229: -8066729223735513331
+      EchoLava_Atlas_23: -6886295407847832324
+      EchoLava_Atlas_230: -3307069021827952981
+      EchoLava_Atlas_231: -1247530952637485401
+      EchoLava_Atlas_232: 5041360921362046640
+      EchoLava_Atlas_233: 7824919510003440439
+      EchoLava_Atlas_234: -8135530033526050801
+      EchoLava_Atlas_235: -8254509280942770053
+      EchoLava_Atlas_236: 2581699243533709241
+      EchoLava_Atlas_24: -5225617885603274891
+      EchoLava_Atlas_25: -542897354966701822
+      EchoLava_Atlas_26: -6817017252935673747
+      EchoLava_Atlas_27: -7802129433706238537
+      EchoLava_Atlas_28: -8121922940090369905
+      EchoLava_Atlas_29: -3563878853274250271
+      EchoLava_Atlas_3: -2459835583834639468
+      EchoLava_Atlas_30: 7651975885589627196
+      EchoLava_Atlas_31: 3003822441117074024
+      EchoLava_Atlas_32: -5271328319655791246
+      EchoLava_Atlas_33: 6021585456677792251
+      EchoLava_Atlas_34: 1971179978388810650
+      EchoLava_Atlas_35: 5680311804948850402
+      EchoLava_Atlas_36: -2972754192082563352
+      EchoLava_Atlas_37: -8473105000017231496
+      EchoLava_Atlas_38: 6065069138459870966
+      EchoLava_Atlas_39: -9185414771619016616
+      EchoLava_Atlas_4: -7228531843988741156
+      EchoLava_Atlas_40: 6443899554759181102
+      EchoLava_Atlas_41: -568048652414949094
+      EchoLava_Atlas_42: 5534579684665044424
+      EchoLava_Atlas_43: 4974166242002921123
+      EchoLava_Atlas_44: -7796488430231558009
+      EchoLava_Atlas_45: 4839875526181938775
+      EchoLava_Atlas_46: 5027424711907511774
+      EchoLava_Atlas_47: -2821131776182639703
+      EchoLava_Atlas_48: 2892057582220079517
+      EchoLava_Atlas_49: 2750484022909466027
+      EchoLava_Atlas_5: -5100735426280665543
+      EchoLava_Atlas_50: -640105062087376245
+      EchoLava_Atlas_51: -1665483667723162801
+      EchoLava_Atlas_52: -5062532823075814537
+      EchoLava_Atlas_53: -1701911855489857179
+      EchoLava_Atlas_54: -1733172577298456197
+      EchoLava_Atlas_55: -5732721536096619918
+      EchoLava_Atlas_56: -4548837041541108472
+      EchoLava_Atlas_57: -5664148373697277835
+      EchoLava_Atlas_58: -6537815582373499469
+      EchoLava_Atlas_59: 5656401771530715304
+      EchoLava_Atlas_6: 4192334998286423032
+      EchoLava_Atlas_60: 2123948965282727803
+      EchoLava_Atlas_61: -2809626522203137560
+      EchoLava_Atlas_62: -4331097677036555304
+      EchoLava_Atlas_63: 1637136509287133658
+      EchoLava_Atlas_64: -4956709300579584131
+      EchoLava_Atlas_65: 4904791416318674220
+      EchoLava_Atlas_66: 6129623634572604860
+      EchoLava_Atlas_67: -2171403023399722988
+      EchoLava_Atlas_68: -7844835755124324946
+      EchoLava_Atlas_69: 6759526716900986735
+      EchoLava_Atlas_7: 1724910232358268523
+      EchoLava_Atlas_70: 4078793452512181303
+      EchoLava_Atlas_71: -374062482240267205
+      EchoLava_Atlas_72: -4161692565195909806
+      EchoLava_Atlas_73: -7046451025983661237
+      EchoLava_Atlas_74: -1743521984806575663
+      EchoLava_Atlas_75: -8954347320671071306
+      EchoLava_Atlas_76: 1781387393569971543
+      EchoLava_Atlas_77: -9046231217454268316
+      EchoLava_Atlas_78: -9033533933717371697
+      EchoLava_Atlas_79: 5596054313876578284
+      EchoLava_Atlas_8: -8690709525531358352
+      EchoLava_Atlas_80: -2829502143482656853
+      EchoLava_Atlas_81: -2949822299949160114
+      EchoLava_Atlas_82: -1454943834930461308
+      EchoLava_Atlas_83: -4594998079924357951
+      EchoLava_Atlas_84: -5970366131383199738
+      EchoLava_Atlas_85: 397148867605890232
+      EchoLava_Atlas_86: 6383858277936144820
+      EchoLava_Atlas_87: 5940356286992597034
+      EchoLava_Atlas_88: 1617094404798152212
+      EchoLava_Atlas_89: -1719389730887565600
+      EchoLava_Atlas_9: 2372919266957931568
+      EchoLava_Atlas_90: -3954240459019816731
+      EchoLava_Atlas_91: 1028132713274400654
+      EchoLava_Atlas_92: 2706962413729807592
+      EchoLava_Atlas_93: -1784401057249312181
+      EchoLava_Atlas_94: 8824041705250539080
+      EchoLava_Atlas_95: 2983491680463943341
+      EchoLava_Atlas_96: -1335594405988872429
+      EchoLava_Atlas_97: -7784648950034257902
+      EchoLava_Atlas_98: 701480583207233513
+      EchoLava_Atlas_99: -3723536130167963579
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -26,7 +26,8 @@ MonoBehaviour:
     probeVolumeBlendStatesCS: {fileID: 0}
   m_RendererFeatures:
   - {fileID: 7118826008972815833}
-  m_RendererFeatureMap: d9eda2ba8926cb62
+  - {fileID: 1685099160442376719}
+  m_RendererFeatureMap: d9eda2ba8926cb620f127a25c2ac6217
   m_UseNativeRenderPass: 0
   m_LayerMask:
     serializedVersion: 2
@@ -57,6 +58,26 @@ MonoBehaviour:
   m_PostProcessData: {fileID: 11400000, guid: 41439944d30ece34e96484bdb6645b55, type: 2}
   m_DefaultMaterialType: 0
   m_DefaultCustomMaterial: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+--- !u!114 &1685099160442376719
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbff90310fff67c47bb6871e79604dfe, type: 3}
+  m_Name: BossRoarSpaceDistortion
+  m_EditorClassIdentifier: Assembly-CSharp::BossRoarDistortionFeature
+  m_Active: 1
+  injectionPoint: 550
+  fetchColorBuffer: 1
+  requirements: 0
+  passMaterial: {fileID: 2100000, guid: f97ab17c5ff05c044830f1b1bd580212, type: 2}
+  passIndex: 0
+  bindDepthStencilAttachment: 0
+  m_Version: 1
 --- !u!114 &7118826008972815833
 MonoBehaviour:
   m_ObjectHideFlags: 0

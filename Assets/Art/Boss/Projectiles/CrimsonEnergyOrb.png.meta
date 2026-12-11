@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: bfde8b0d5aecd4b48830d5668af8a70d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8731462231912239987
+    second: CrimsonEnergyOrb_0
+  - first:
+      213: 8690244445968326908
+    second: CrimsonEnergyOrb_1
+  - first:
+      213: -3515953689965850974
+    second: CrimsonEnergyOrb_2
+  - first:
+      213: -4543646319419531495
+    second: CrimsonEnergyOrb_3
+  - first:
+      213: 336992891733443684
+    second: CrimsonEnergyOrb_4
+  - first:
+      213: -3111358859656970299
+    second: CrimsonEnergyOrb_5
+  - first:
+      213: 6266781608330196224
+    second: CrimsonEnergyOrb_6
+  - first:
+      213: -468733712160262027
+    second: CrimsonEnergyOrb_7
+  - first:
+      213: -7874005954372776539
+    second: CrimsonEnergyOrb_8
+  - first:
+      213: -6621428693198651505
+    second: CrimsonEnergyOrb_9
+  - first:
+      213: 2452495342591428092
+    second: CrimsonEnergyOrb_10
+  - first:
+      213: -7599497424587208591
+    second: CrimsonEnergyOrb_11
+  - first:
+      213: 5732573220000543251
+    second: CrimsonEnergyOrb_12
+  - first:
+      213: 2922016632379134910
+    second: CrimsonEnergyOrb_13
+  - first:
+      213: 2615255454795337618
+    second: CrimsonEnergyOrb_14
+  - first:
+      213: -7223945045134072640
+    second: CrimsonEnergyOrb_15
+  - first:
+      213: 4420841317324049714
+    second: CrimsonEnergyOrb_16
+  - first:
+      213: 5501183746831160793
+    second: CrimsonEnergyOrb_17
+  - first:
+      213: 4726994637473890687
+    second: CrimsonEnergyOrb_18
+  - first:
+      213: 5216745891946251813
+    second: CrimsonEnergyOrb_19
+  - first:
+      213: 9142116158393862966
+    second: CrimsonEnergyOrb_20
+  - first:
+      213: 5958789434052997258
+    second: CrimsonEnergyOrb_21
+  - first:
+      213: 5748212439521932411
+    second: CrimsonEnergyOrb_22
+  - first:
+      213: -6742827292748981780
+    second: CrimsonEnergyOrb_23
+  - first:
+      213: -4949664464327847243
+    second: CrimsonEnergyOrb_24
+  - first:
+      213: -8597197428831473546
+    second: CrimsonEnergyOrb_25
+  - first:
+      213: -8145567222758828139
+    second: CrimsonEnergyOrb_26
+  - first:
+      213: -8436003372527966059
+    second: CrimsonEnergyOrb_27
+  - first:
+      213: -2084932801416189435
+    second: CrimsonEnergyOrb_28
+  - first:
+      213: 2063112974686943864
+    second: CrimsonEnergyOrb_29
+  - first:
+      213: 7054825597542073443
+    second: CrimsonEnergyOrb_30
+  - first:
+      213: 2849595957290972579
+    second: CrimsonEnergyOrb_31
+  - first:
+      213: -8666455030826253114
+    second: CrimsonEnergyOrb_32
+  - first:
+      213: -2344439599150495891
+    second: CrimsonEnergyOrb_33
+  - first:
+      213: 187002369657950876
+    second: CrimsonEnergyOrb_34
+  - first:
+      213: 8802807561993492186
+    second: CrimsonEnergyOrb_35
+  - first:
+      213: -4202254219035994779
+    second: CrimsonEnergyOrb_36
+  - first:
+      213: 5447904468513463950
+    second: CrimsonEnergyOrb_37
+  - first:
+      213: 1285385875255334642
+    second: CrimsonEnergyOrb_38
+  - first:
+      213: 4841444391813353677
+    second: CrimsonEnergyOrb_39
+  - first:
+      213: -3703123147523666185
+    second: CrimsonEnergyOrb_40
+  - first:
+      213: 2188504194514731783
+    second: CrimsonEnergyOrb_41
+  - first:
+      213: 7309505528998493413
+    second: CrimsonEnergyOrb_42
+  - first:
+      213: -4944022159447298607
+    second: CrimsonEnergyOrb_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 81
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3735ede73a26c2970800000000000000
+      internalID: 8731462231912239987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_1
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 83
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0e04dd743f99870800000000000000
+      internalID: 8690244445968326908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_2
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 80
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae8cde4fb2d43fc0800000000000000
+      internalID: -3515953689965850974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_3
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 77
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fdcf9eeb9b1f0c0800000000000000
+      internalID: -4543646319419531495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_4
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 77
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4648a93ef3d3da400800000000000000
+      internalID: 336992891733443684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_5
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 73
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfb1611a9b32d4d0800000000000000
+      internalID: -3111358859656970299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_6
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 7
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005f8718ba418f650800000000000000
+      internalID: 6266781608330196224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_7
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 83
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578ff681c29be79f0800000000000000
+      internalID: -468733712160262027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_8
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 8
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adcc428d49e9b290800000000000000
+      internalID: -7874005954372776539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_9
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 79
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fb0547fa5fb14a0800000000000000
+      internalID: -6621428693198651505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_10
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 80
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5467c2583090220800000000000000
+      internalID: 2452495342591428092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_11
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 5
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178cbff2b59298690800000000000000
+      internalID: -7599497424587208591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_12
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 73
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312bc0b98f03e8f40800000000000000
+      internalID: 5732573220000543251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_13
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 87
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3ddb845a61d8820800000000000000
+      internalID: 2922016632379134910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_14
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 77
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f8afbdaf04b4420800000000000000
+      internalID: 2615255454795337618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_15
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 9
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c427db61446fbb90800000000000000
+      internalID: -7223945045134072640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_16
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 84
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d487761cbf95d30800000000000000
+      internalID: 4420841317324049714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_17
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 87
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d51602a871285c40800000000000000
+      internalID: 5501183746831160793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 13
+        width: 92
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71cecdf398a99140800000000000000
+      internalID: 4726994637473890687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_19
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 15
+        width: 76
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5264feccfba956840800000000000000
+      internalID: 5216745891946251813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_20
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 59
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bcc6485325fde70800000000000000
+      internalID: 9142116158393862966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_21
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 62
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8074145b6fd1b250800000000000000
+      internalID: 5958789434052997258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_22
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 61
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74bf2722c0c5cf40800000000000000
+      internalID: 5748212439521932411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_23
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 59
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce953e16d4aac62a0800000000000000
+      internalID: -6742827292748981780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 47
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b25d56e4624f4bb0800000000000000
+      internalID: -4949664464327847243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_25
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 47
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67039960d7e90b880800000000000000
+      internalID: -8597197428831473546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_26
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 47
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597156994c125fe80800000000000000
+      internalID: -8145567222758828139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_27
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 47
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5982978e0ab4dea80800000000000000
+      internalID: -8436003372527966059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_28
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 47
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a270fd9a4d013e0800000000000000
+      internalID: -2084932801416189435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_29
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 47
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87af6b3d156a1ac10800000000000000
+      internalID: 2063112974686943864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_30
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 47
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36404ddb086c7e160800000000000000
+      internalID: 7054825597542073443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_31
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 47
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5b7b3ec6ccb8720800000000000000
+      internalID: 2849595957290972579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_32
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 26
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c444b9f0119ab780800000000000000
+      internalID: -8666455030826253114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_33
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 12
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67864f1b90e67fd0800000000000000
+      internalID: -2344439599150495891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_34
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 28
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c925e971aad589200800000000000000
+      internalID: 187002369657950876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_35
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 24
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad69ebe96dad92a70800000000000000
+      internalID: 8802807561993492186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_36
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 10
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56519726d089ea5c0800000000000000
+      internalID: -4202254219035994779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_37
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 2
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e1208ff38da9b40800000000000000
+      internalID: 5447904468513463950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_38
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 6
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f616eda4ab96d110800000000000000
+      internalID: 1285385875255334642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_39
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 0
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc097d5f504403340800000000000000
+      internalID: 4841444391813353677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_40
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 2
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe43580e1ddb9cc0800000000000000
+      internalID: -3703123147523666185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_41
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 9
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703c08f38f02f5e10800000000000000
+      internalID: 2188504194514731783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_42
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 4
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec75bb1d84907560800000000000000
+      internalID: 7309505528998493413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrimsonEnergyOrb_43
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 12
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddeb706a0e436bb0800000000000000
+      internalID: -4944022159447298607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CrimsonEnergyOrb_0: 8731462231912239987
+      CrimsonEnergyOrb_1: 8690244445968326908
+      CrimsonEnergyOrb_10: 2452495342591428092
+      CrimsonEnergyOrb_11: -7599497424587208591
+      CrimsonEnergyOrb_12: 5732573220000543251
+      CrimsonEnergyOrb_13: 2922016632379134910
+      CrimsonEnergyOrb_14: 2615255454795337618
+      CrimsonEnergyOrb_15: -7223945045134072640
+      CrimsonEnergyOrb_16: 4420841317324049714
+      CrimsonEnergyOrb_17: 5501183746831160793
+      CrimsonEnergyOrb_18: 4726994637473890687
+      CrimsonEnergyOrb_19: 5216745891946251813
+      CrimsonEnergyOrb_2: -3515953689965850974
+      CrimsonEnergyOrb_20: 9142116158393862966
+      CrimsonEnergyOrb_21: 5958789434052997258
+      CrimsonEnergyOrb_22: 5748212439521932411
+      CrimsonEnergyOrb_23: -6742827292748981780
+      CrimsonEnergyOrb_24: -4949664464327847243
+      CrimsonEnergyOrb_25: -8597197428831473546
+      CrimsonEnergyOrb_26: -8145567222758828139
+      CrimsonEnergyOrb_27: -8436003372527966059
+      CrimsonEnergyOrb_28: -2084932801416189435
+      CrimsonEnergyOrb_29: 2063112974686943864
+      CrimsonEnergyOrb_3: -4543646319419531495
+      CrimsonEnergyOrb_30: 7054825597542073443
+      CrimsonEnergyOrb_31: 2849595957290972579
+      CrimsonEnergyOrb_32: -8666455030826253114
+      CrimsonEnergyOrb_33: -2344439599150495891
+      CrimsonEnergyOrb_34: 187002369657950876
+      CrimsonEnergyOrb_35: 8802807561993492186
+      CrimsonEnergyOrb_36: -4202254219035994779
+      CrimsonEnergyOrb_37: 5447904468513463950
+      CrimsonEnergyOrb_38: 1285385875255334642
+      CrimsonEnergyOrb_39: 4841444391813353677
+      CrimsonEnergyOrb_4: 336992891733443684
+      CrimsonEnergyOrb_40: -3703123147523666185
+      CrimsonEnergyOrb_41: 2188504194514731783
+      CrimsonEnergyOrb_42: 7309505528998493413
+      CrimsonEnergyOrb_43: -4944022159447298607
+      CrimsonEnergyOrb_5: -3111358859656970299
+      CrimsonEnergyOrb_6: 6266781608330196224
+      CrimsonEnergyOrb_7: -468733712160262027
+      CrimsonEnergyOrb_8: -7874005954372776539
+      CrimsonEnergyOrb_9: -6621428693198651505
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

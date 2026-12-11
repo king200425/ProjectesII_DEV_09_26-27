@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: beaac8c8f305a6d468a7008c610028d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1817121907917736187
+    second: fx_explosion_sharp_flat_3x3_06_0
+  - first:
+      213: 9174005473359241346
+    second: fx_explosion_sharp_flat_3x3_06_1
+  - first:
+      213: 4017487646096750413
+    second: fx_explosion_sharp_flat_3x3_06_2
+  - first:
+      213: 3012369637179204956
+    second: fx_explosion_sharp_flat_3x3_06_3
+  - first:
+      213: -1044160982326032261
+    second: fx_explosion_sharp_flat_3x3_06_4
+  - first:
+      213: 8990516413077812245
+    second: fx_explosion_sharp_flat_3x3_06_5
+  - first:
+      213: 3705190083535192859
+    second: fx_explosion_sharp_flat_3x3_06_6
+  - first:
+      213: -7219214861057255988
+    second: fx_explosion_sharp_flat_3x3_06_7
+  - first:
+      213: -2714188039440599028
+    second: fx_explosion_sharp_flat_3x3_06_8
+  - first:
+      213: -5678496644187846569
+    second: fx_explosion_sharp_flat_3x3_06_9
+  - first:
+      213: 1019992977302789809
+    second: fx_explosion_sharp_flat_3x3_06_10
+  - first:
+      213: -1165640243631113205
+    second: fx_explosion_sharp_flat_3x3_06_11
+  - first:
+      213: 5050824267402371946
+    second: fx_explosion_sharp_flat_3x3_06_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.49590164, y: 0.027027028}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 30
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8440b6fb6b73910800000000000000
+      internalID: 1817121907917736187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 35
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280211f3f5d905f70800000000000000
+      internalID: 9174005473359241346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_2
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 28
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47fd138abbf0c730800000000000000
+      internalID: 4017487646096750413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_3
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 20
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c552d3c89361ec920800000000000000
+      internalID: 3012369637179204956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_4
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 17
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7842286e156281f0800000000000000
+      internalID: -1044160982326032261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 12
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51472dc3b0bb4cc70800000000000000
+      internalID: 8990516413077812245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_6
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 11
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b134a6200ca7b6330800000000000000
+      internalID: 3705190083535192859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_7
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 18
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc51679355230db90800000000000000
+      internalID: -7219214861057255988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_8
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 11
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c087787cb54455ad0800000000000000
+      internalID: -2714188039440599028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_9
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 11
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7588fe8536de131b0800000000000000
+      internalID: -5678496644187846569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be968d653eb72e00800000000000000
+      internalID: 1019992977302789809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 5
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cb77ecf50d2dfe0800000000000000
+      internalID: -1165640243631113205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx_explosion_sharp_flat_3x3_06_12
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63e07929e1281640800000000000000
+      internalID: 5050824267402371946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx_explosion_sharp_flat_3x3_06_0: 1817121907917736187
+      fx_explosion_sharp_flat_3x3_06_1: 9174005473359241346
+      fx_explosion_sharp_flat_3x3_06_10: 1019992977302789809
+      fx_explosion_sharp_flat_3x3_06_11: -1165640243631113205
+      fx_explosion_sharp_flat_3x3_06_12: 5050824267402371946
+      fx_explosion_sharp_flat_3x3_06_2: 4017487646096750413
+      fx_explosion_sharp_flat_3x3_06_3: 3012369637179204956
+      fx_explosion_sharp_flat_3x3_06_4: -1044160982326032261
+      fx_explosion_sharp_flat_3x3_06_5: 8990516413077812245
+      fx_explosion_sharp_flat_3x3_06_6: 3705190083535192859
+      fx_explosion_sharp_flat_3x3_06_7: -7219214861057255988
+      fx_explosion_sharp_flat_3x3_06_8: -2714188039440599028
+      fx_explosion_sharp_flat_3x3_06_9: -5678496644187846569
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

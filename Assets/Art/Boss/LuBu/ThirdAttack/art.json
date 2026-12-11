@@ -1,0 +1,87 @@
+{"sprites":[
+  {
+    "name": "LuBu_Third_Hold",
+    "w": 50,
+    "h": 61,
+    "pivotX": 0.5625,
+    "pivotY": 0.022540983606557378
+  },
+  {
+    "name": "LuBu_Third_Raise",
+    "w": 43,
+    "h": 67,
+    "pivotX": 0.49709302325581395,
+    "pivotY": 0.016044776119403026
+  },
+  {
+    "name": "LuBu_Third_Impact",
+    "w": 45,
+    "h": 59,
+    "pivotX": 0.49500000000000005,
+    "pivotY": 0.01991525423728809
+  },
+  {
+    "name": "LuBu_LongAxe",
+    "w": 40,
+    "h": 104,
+    "pivotX": 0.5,
+    "pivotY": 0.4
+  },
+  {
+    "name": "LuBu_Third_Plume_0",
+    "w": 87,
+    "h": 76,
+    "pivotX": 0.655172414,
+    "pivotY": 0.026315789
+  },
+  {
+    "name": "LuBu_Third_Plume_1",
+    "w": 87,
+    "h": 77,
+    "pivotX": 0.655172414,
+    "pivotY": 0.025974026
+  },
+  {
+    "name": "LuBu_Third_Plume_2",
+    "w": 86,
+    "h": 76,
+    "pivotX": 0.651162791,
+    "pivotY": 0.026315789
+  },
+  {
+    "name": "LuBu_Third_Plume_3",
+    "w": 82,
+    "h": 74,
+    "pivotX": 0.634146341,
+    "pivotY": 0.027027027
+  },
+  {
+    "name": "LuBu_Third_Plume_4",
+    "w": 75,
+    "h": 71,
+    "pivotX": 0.6,
+    "pivotY": 0.028169014
+  },
+  {
+    "name": "LuBu_Third_Plume_5",
+    "w": 77,
+    "h": 73,
+    "pivotX": 0.61038961,
+    "pivotY": 0.02739726
+  },
+  {
+    "name": "LuBu_Third_Plume_6",
+    "w": 80,
+    "h": 74,
+    "pivotX": 0.625,
+    "pivotY": 0.027027027
+  },
+  {
+    "name": "LuBu_Third_Plume_7",
+    "w": 81,
+    "h": 73,
+    "pivotX": 0.62962963,
+    "pivotY": 0.02739726
+  }
+]
+}
